@@ -1,5 +1,161 @@
 [
   {
+    "id": "ce4701315f",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How 300 Roman Senators Murdered Their Own Hero",
+    "idea": {
+      "title": "How 300 Roman Senators Murdered Their Own Hero",
+      "hook": "When Tiberius Gracchus attempted to rescue Rome’s starving war veterans, three hundred senators beat him to death using wooden bench legs.",
+      "beats": [
+        "Tiberius noticed returning Roman legionnaires were homeless while wealthy elites illegally hoarded conquered land.",
+        "He bypassed the corrupt Senate and passed a radical law redistributing public land to poor citizens.",
+        "Terrified of losing power and wealth, elite senators falsely claimed Tiberius was trying to crown himself king.",
+        "A mob of armed politicians stormed the forum, slaughtered Tiberius and 300 supporters, and dumped his body into the Tiber River."
+      ],
+      "keywords": [
+        "Tiberius Gracchus bust",
+        "Roman Senate engraving",
+        "Roman forum painting",
+        "Ancient Rome historical portrait",
+        "Roman legionary vintage artwork"
+      ],
+      "tags": [
+        "#ancientrome",
+        "#romanempire",
+        "#historyfacts",
+        "#historyshorts",
+        "#documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Three hundred Roman senators once murdered their own war hero.",
+        "search": "tiberius gracchus marble bust statue close up",
+        "caption": "300 Roman senators murdered their own hero"
+      },
+      {
+        "narration": "In 133 BC, Rome faced an internal crisis that threatened to tear the Republic apart.",
+        "search": "ancient rome forum painting historical artwork",
+        "caption": "Rome 133 BC: A crisis threatening the Republic"
+      },
+      {
+        "narration": "Returning legionnaires found themselves homeless while wealthy elites illegally seized vast public lands.",
+        "search": "roman legionary vintage artwork oil painting",
+        "caption": "Returning war veterans lost their lands to elites"
+      },
+      {
+        "narration": "Tribune Tiberius Gracchus proposed a radical reform law to redistribute public territory to impoverished citizens.",
+        "search": "tiberius gracchus portrait painting history",
+        "caption": "Tiberius proposed radical land reform laws"
+      },
+      {
+        "narration": "Knowing the aristocratic Senate would block him, Tiberius bypassed traditional law and took his vote directly to the popular assembly.",
+        "search": "roman senate engraving historical vintage illustration",
+        "caption": "Bypassing the Senate, he took reforms to the citizens"
+      },
+      {
+        "narration": "Terrified of losing vast fortunes, elite senators accused Tiberius of seeking illegal tyranny and a royal crown.",
+        "search": "roman senators arguing oil painting",
+        "caption": "Elites falsely accused Tiberius of crowning himself king"
+      },
+      {
+        "narration": "Led by Scipio Nasica, a furious mob of senators armed with wooden bench legs stormed the forum.",
+        "search": "roman forum riot historical engraving artwork",
+        "caption": "Armed politicians stormed the forum with bench legs"
+      },
+      {
+        "narration": "They slaughtered Tiberius alongside three hundred supporters, dumping their bodies into the Tiber River and ending century-old political peace.",
+        "search": "tiber river rome historical oil painting",
+        "caption": "Tiberius and 300 supporters dumped into the Tiber"
+      },
+      {
+        "narration": "In 133 BC, the elite class fractured Rome's constitutional norms, introducing political violence to the republic.",
+        "search": "Roman forum painting",
+        "caption": "Political violence shatters the Roman Republic."
+      },
+      {
+        "narration": "This brutal assassination set a dangerous precedent, plunging Rome into a century of civil wars that ultimately destroyed the republic.",
+        "search": "Roman Senate engraving",
+        "caption": "A century of civil war begins."
+      },
+      {
+        "narration": "When three hundred senators beat their own hero to death, they proved that protecting elite wealth mattered more than Rome's laws.",
+        "search": "Tiberius Gracchus bust",
+        "caption": "Greed killed Rome's greatest reformer."
+      },
+      {
+        "narration": "In 133 BC, three hundred Roman senators bludgeoned their own hero to death.",
+        "search": "Tiberius Gracchus bust statue museum lighting",
+        "caption": "Rome's senators murdered their own hero in 133 BC."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-28T22:55:21.267729+00:00",
+    "updated_at": "2026-11-28T22:58:41.936887+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-28T22:56:13.143093+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "422 chars (cat 310 de vua 55s)",
+        "at": "2026-11-28T22:56:44.986895+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.6s en-US-GuyNeural 5 cau",
+        "at": "2026-11-28T22:56:47.327834+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-28T22:56:48.084126+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-28T22:58:00.383342+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-28T22:58:00.454661+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.6s 15418360 bytes",
+        "at": "2026-11-28T22:58:41.745265+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-28T22:58:41.936858+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/6714856/pexels-photo-6714856.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34565989/pexels-photo-34565989.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33827797/pexels-photo-33827797.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34341383/pexels-photo-34341383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12467845/pexels-photo-12467845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16615236/pexels-photo-16615236.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38119183/pexels-photo-38119183.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38151689/pexels-photo-38151689.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35839690/pexels-photo-35839690.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38422294/pexels-photo-38422294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34148349/pexels-photo-34148349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18088638/pexels-photo-18088638.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "81f1d5cb3d",
     "kind": "short",
     "channel": "Channel3",
