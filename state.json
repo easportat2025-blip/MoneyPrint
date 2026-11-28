@@ -1,5 +1,167 @@
 [
   {
+    "id": "219a403081",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Lý do dùng túi chống nước vẫn làm hỏng điện thoại",
+    "idea": {
+      "title": "Lý do dùng túi chống nước vẫn làm hỏng điện thoại",
+      "hook": "Bạn tưởng cho điện thoại vào túi chống nước là an toàn khi đi bơi? Thực ra, chính hơi ẩm ngưng tụ bên trong mới là kẻ thù âm thầm làm mốc mainboard.",
+      "beats": [
+        "Không khí nhốt bên trong túi chống nước luôn chứa một lượng độ ẩm tự nhiên.",
+        "Khi thả xuống nước lạnh, sự chênh lệch nhiệt độ khiến hơi nước ngưng tụ thành các hạt đọng trực tiếp lên vỏ máy.",
+        "Ẩm ướt tích tụ lặn sâu vào màng loa và cổng sạc mà bạn không hề hay biết.",
+        "Mẹo đơn giản: Hãy thả một gói hút ẩm nhỏ vào túi trước khi khóa kín."
+      ],
+      "keywords": [
+        "waterproof phone bag",
+        "swimming pool smartphone",
+        "water drops condensation",
+        "phone water damage",
+        "moisture inside glass"
+      ],
+      "tags": [
+        "#meodienthoai",
+        "#congnghe",
+        "#meohay",
+        "#channel3",
+        "#kienthucboich"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Túi chống nước vẫn làm hỏng điện thoại của bạn.",
+        "search": "phone waterproof bag swimming pool 3d animation",
+        "caption": "Túi chống nước vẫn làm hỏng điện thoại?"
+      },
+      {
+        "narration": "Rất nhiều người chủ quan khi bọc máy thật kín rồi tự tin thả xuống hồ bơi.",
+        "search": "smartphone inside plastic pouch underwater motion graphics",
+        "caption": "Bọc kín nhưng máy vẫn hỏng vì sao?"
+      },
+      {
+        "narration": "Nhưng bạn đã quên mất một điều: không khí bị nhốt bên trong túi luôn chứa độ ẩm.",
+        "search": "trapped air moisture humidity inside bag 3d explainer",
+        "caption": "Không khí bên trong túi luôn chứa độ ẩm"
+      },
+      {
+        "narration": "Khi điện thoại tỏa nhiệt gặp nước hồ bơi bên ngoài lạnh hơn, phản ứng ngưng tụ xuất hiện.",
+        "search": "hot phone cooling down temperature difference animation",
+        "caption": "Chênh lệch nhiệt độ gây ra ngưng tụ"
+      },
+      {
+        "narration": "Hơi nước đọng thành từng hạt li ti ngay trên kính và thân máy chứ không từ ngoài vào.",
+        "search": "water droplets forming glass surface motion graphic",
+        "caption": "Hơi nước đọng trực tiếp lên vỏ máy"
+      },
+      {
+        "narration": "Lượng ẩm này bắt đầu âm thầm len lỏi vào cổng sạc, khe loa và màng micro.",
+        "search": "liquid entering phone speaker port close up 3d",
+        "caption": "Ẩm ướt len lỏi vào cổng sạc và màng loa"
+      },
+      {
+        "narration": "Nó tích tụ lâu ngày gây rỉ sét linh kiện và mốc hỏng bo mạch chính.",
+        "search": "damaged motherboard circuit corrosion 3d animation",
+        "caption": "Gây chập mạch và mốc hỏng mainboard"
+      },
+      {
+        "narration": "Tuy nhiên, chỉ cần một vật nhỏ bé này là bạn có thể triệt tiêu hoàn toàn rủi ro.",
+        "search": "silica gel packet desiccant 3d isometric render",
+        "caption": "Mẹo cực dễ giúp bảo vệ máy hoàn toàn"
+      },
+      {
+        "narration": "Hãy thả ngay một gói hút ẩm nhỏ vào bên trong túi trước khi kéo khóa.",
+        "search": "goi hut am silisagel 3d animation",
+        "caption": "Thả một gói hút ẩm nhỏ vào túi chống nước"
+      },
+      {
+        "narration": "Các hạt silica gel sẽ hút sạch hơi ẩm trong không khí trước khi nó kịp ngưng tụ thành nước.",
+        "search": "chuyen dong phan tu hoi nuoc bi hut 3d render",
+        "caption": "Gói hút ẩm triệt tiêu hơi nước đọng"
+      },
+      {
+        "narration": "Đồng thời, hãy miết chặt để ép hết lượng không khí thừa ra ngoài túi.",
+        "search": "ep khong khi khoi tui chong nuoc dien thoai hoat hoa",
+        "caption": "Miết chặt ép sạch không khí thừa ra ngoài"
+      },
+      {
+        "narration": "Sự kết hợp này giúp bo mạch và linh kiện an toàn tuyệt đối suốt buổi bơi.",
+        "search": "dien thoai hoan toan kho rao 3d animation",
+        "caption": "Điện thoại an toàn tuyệt đối khi bơi"
+      },
+      {
+        "narration": "Kẻ thù làm hỏng máy không phải nước bể bơi, mà chính là không khí bạn vô tình khóa lại.",
+        "search": "khong khi va hoi nuoc ben trong tui dien thoai isometric",
+        "caption": "Sự thật: Kẻ thù là không khí bên trong"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-28T20:42:03.390139+00:00",
+    "updated_at": "2026-11-28T20:48:41.221619+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-11-28T20:45:09.980427+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "482 chars (cat 195 de vua 55s)",
+        "at": "2026-11-28T20:47:06.993315+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "31.7s vi-VN-NamMinhNeural 7 cau",
+        "at": "2026-11-28T20:47:28.219398+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-28T20:47:29.132886+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-11-28T20:47:47.103241+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-11-28T20:47:47.144564+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 31.7s 22904341 bytes",
+        "at": "2026-11-28T20:48:41.030724+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-28T20:48:41.221601+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/8050097/uhd_25fps.mp4",
+      "https://videos.pexels.com/video-files/7346489/7346489-uhd_1440_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/7250242/7250242-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/6650635/6650635-uhd_1440_2732_30fps.mp4",
+      "https://videos.pexels.com/video-files/37925058/16092799_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7231674/7231674-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/6755168/6755168-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/16727477/16727477-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/16655802/16655802-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/41167473/17632624_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/30153517/12930141_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/41306007/17702891_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40624760/17355628_1080_1920_60fps.mp4"
+    ]
+  },
+  {
     "id": "91c92bddde",
     "kind": "short",
     "channel": "Channel3",
