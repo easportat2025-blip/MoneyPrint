@@ -1,5 +1,598 @@
 [
   {
+    "id": "9e3ad9511f",
+    "kind": "long",
+    "channel": "seigh",
+    "slot": "2",
+    "status": "failed",
+    "title": "Did Pope Gregory IX Accidentally Cause the Black Death?",
+    "idea": {
+      "title": "Did Pope Gregory IX Accidentally Cause the Black Death?",
+      "hook": "In 1233, Pope Gregory IX issued an official decree declaring black cats to be agents of Satan, sparking a continent-wide extermination that inadvertently set the stage for Europe's deadliest pandemic.",
+      "beats": [
+        "Introduction: The staggering toll of the Black Death and the bizarre 13th-century papal decree connected to its spread.",
+        "Historical Context: Europe in the early 1200s, the height of papal authority, and the rising obsession with rooting out heresy.",
+        "The Papal Bull 'Vox in Rama': Inquisitor Conrad of Marburg's sensational claims of secret satanic rituals involving a black cat.",
+        "From Sacred to Satanic: How cats transformed from valued pest controllers into symbols of witchcraft and evil.",
+        "The Great Cat Slaughter: Devout Christians across Western Europe systematically torture and exterminate hundreds of thousands of felines.",
+        "Ecological Collapse: The sudden absence of natural predators causing rat populations to explode in filthy medieval cities.",
+        "The Arrival of Yersinia Pestis: 1347 Genoese trading ships dock in Sicily, carrying infected black rats and fleas.",
+        "The Perfect Storm: How unchecked rodent populations allowed the plague to spread at an unprecedented, catastrophic speed.",
+        "Historical Debate: Separating medieval myth from modern consensus—did the cat slaughter directly worsen the pandemic?",
+        "The Devastation of Europe: 75 to 200 million lives lost, societal breakdown, and the apocalyptic atmosphere of the 14th century.",
+        "Conclusion: The dangerous power of scapegoating and the terrifying ripple effects of medieval superstition."
+      ],
+      "keywords": [
+        "Pope Gregory IX",
+        "Vox in Rama",
+        "Black Death",
+        "Bubonic Plague",
+        "Medieval History",
+        "Cat Extermination History",
+        "Middle Ages Documentary",
+        "Yersinia pestis",
+        "History Mysteries",
+        "European History"
+      ],
+      "tags": [
+        "BlackDeath",
+        "PopeGregoryIX",
+        "HistoryDocumentary",
+        "MedievalHistory",
+        "VoxInRama",
+        "BubonicPlague",
+        "MiddleAges",
+        "EuropeanHistory",
+        "DarkAges",
+        "HistoricalMysteries"
+      ],
+      "kind": "long",
+      "thumbnail_text": "HE BANNED CATS. MILLIONS DIED."
+    },
+    "scenes": [
+      {
+        "narration": "Did Pope Gregory IX accidentally cause the Black Death?",
+        "search": "medieval illuminated manuscript devil black cat",
+        "caption": "Did Pope Gregory IX Cause the Black Death?"
+      },
+      {
+        "narration": "In June 1233, Pope Gregory IX issued the papal decree Vox in Rama to suppress suspected heresy.",
+        "search": "Pope Gregory IX portrait painting",
+        "caption": "Pope Gregory IX Issued Vox in Rama in June 1233"
+      },
+      {
+        "narration": "Inquisitor Conrad of Marburg claimed heretics engaged in secret rituals involving black cats as satanic symbols.",
+        "search": "Conrad of Marburg engraving",
+        "caption": "Inquisitor Conrad of Marburg Alleged Satanic Cat Rituals"
+      },
+      {
+        "narration": "Devout Christians across Western Europe systematically exterminated hundreds of thousands of domestic cats over the following century.",
+        "search": "medieval village scene woodcut print",
+        "caption": "Mass Feline Extermination Spread Across Medieval Europe"
+      },
+      {
+        "narration": "Without natural feline predators, urban rat populations multiplied exponentially inside unsanitary 14th-century European towns.",
+        "search": "medieval city street life engraving",
+        "caption": "Decimated Cat Populations Caused a Massive Rodent Explosion"
+      },
+      {
+        "narration": "In October 1347, Genoese trading ships docked in Messina, Sicily, carrying black rats infected with Yersinia pestis.",
+        "search": "14th century merchant ship harbor oil painting",
+        "caption": "Infected Rodents Arrived in Sicily in October 1347"
+      },
+      {
+        "narration": "The unchecked rodent abundance enabled fleas carrying the bubonic plague to spread across trade routes at unprecedented speeds.",
+        "search": "black death plague victim medieval illuminated manuscript",
+        "caption": "Unchecked Rodent Populations Accelerated Bubonic Plague Spread"
+      },
+      {
+        "narration": "By 1351, up to two hundred million people were dead, demonstrating the tragic consequences of medieval religious scapegoating.",
+        "search": "dance of death medieval woodcut print",
+        "caption": "Superstition Fueled Europe's Deadliest Medieval Pandemic"
+      },
+      {
+        "narration": "In June 1233, Pope Gregory IX issued Vox in Rama, the first official papal document officially declaring black cats to be Satanic incarnations.",
+        "search": "Pope Gregory IX medieval manuscript illumination portrait",
+        "caption": "June 1233: Pope Gregory IX issues Vox in Rama"
+      },
+      {
+        "narration": "Inquisitor Conrad of Marburg used confessions extracted under severe torture to convince the Papacy that heretics worshipped devilish cats during secret rites.",
+        "search": "Conrad of Marburg heresy trial medieval engraving",
+        "caption": "Inquisitor Conrad extracts confessions under severe torture"
+      },
+      {
+        "narration": "For centuries, European farmers relied on felines to protect stored harvests, but papal condemnation swiftly transformed these domestic predators into targets of terror.",
+        "search": "medieval farm manuscript painting grain harvest cat rodent",
+        "caption": "Cats transformed from pest controllers to symbols of heresy"
+      },
+      {
+        "narration": "Across France, Germany, and England, thousands of cats were systematically burned or thrown from church towers during religious purging rituals.",
+        "search": "medieval cat slaughter religious ritual engraving",
+        "caption": "Mass cat exterminations sweep across Western Europe"
+      },
+      {
+        "narration": "With feline populations decimated, black rat populations exploded completely unchecked throughout the cramped, filthy streets of 14th-century European cities.",
+        "search": "14th century medieval city street sewage woodcut print",
+        "caption": "Rodent populations surge inside unsanitary medieval cities"
+      },
+      {
+        "narration": "In October 1347, twelve Genoese merchant galleys docked in Messina, Sicily, carrying black rats infested with deadly Yersinia pestis fleas.",
+        "search": "Genoese galley ship Messina Sicily 14th century map engraving",
+        "caption": "October 1347: Infected Genoese ships dock in Sicily"
+      },
+      {
+        "narration": "Modern epidemiologists continue to analyze whether reduced feline predation directly compounded the rat-borne transmission rate of the bacteria.",
+        "search": "Yersinia pestis bacteria microscope illustration 14th century medical manuscript",
+        "caption": "Modern scientists analyze the impact of feline extermination"
+      },
+      {
+        "narration": "By 1351, over twenty-five million Europeans had perished, leaving a stark legacy of how religious paranoia escalated a biological catastrophe.",
+        "search": "Black Death plague doctor dance of death medieval woodcut",
+        "caption": "Over 25 million lives lost to medieval pandemic"
+      },
+      {
+        "narration": "Did a 1233 papal decree accidentally slaughter half of Europe?",
+        "search": "medieval illuminated manuscript black cat satanic ritual drawing",
+        "caption": "Did a 1233 papal decree cause fifty million deaths?"
+      },
+      {
+        "narration": "In 1233, fanatic inquisitor Conrad of Marburg presented Pope Gregory IX with sensational accounts of heretical rituals involving black cats.",
+        "search": "pope gregory ix medieval portrait painting",
+        "caption": "Pope Gregory IX received claims of secret satanic rituals in 1233."
+      },
+      {
+        "narration": "Gregory IX issued Vox in Rama, the first official papal bull to explicitly denounce felines as instruments of Satan.",
+        "search": "vox in rama papal decree parchment manuscript detail",
+        "caption": "The papal bull Vox in Rama formally vilified black cats."
+      },
+      {
+        "narration": "Devout medieval populations executed hundreds of thousands of cats, unintentionally removing the primary natural predator of urban rodents.",
+        "search": "medieval city street garbage rats engraving illustration",
+        "caption": "Exterminating cats allowed medieval rat populations to surge unchecked."
+      },
+      {
+        "narration": "In October 1347, Genoese galleys docked in Sicily carrying black rats infested with Yersinia pestis fleas into predator-depleted ports.",
+        "search": "medieval merchant ship harbor sicily 14th century engraving",
+        "caption": "Genoese trading ships brought plague-infected rodents to Sicily in 1347."
+      },
+      {
+        "narration": "Epidemiologists debate whether rat flea density alone drove the explosion, or if missing feline predators accelerated transmission along trade routes.",
+        "search": "yersinia pestis bacteria microscope laboratory medical illustration",
+        "caption": "Historians debate the exact impact of reduced feline predation rates."
+      },
+      {
+        "narration": "Between 1347 and 1351, the unchecked bacterial surge claimed an estimated seventy-five to two hundred million lives across Eurasia.",
+        "search": "black death plague victims burial mass grave medieval painting",
+        "caption": "The Black Death claimed up to two hundred million lives across Eurasia."
+      },
+      {
+        "narration": "The tragic legacy of Vox in Rama demonstrates how religious paranoia dismantled natural ecosystems and amplified humanity's deadliest pandemic.",
+        "search": "medieval church altar cross interior oil painting",
+        "caption": "Medieval superstition inadvertently dismantled natural biological defenses against disease."
+      },
+      {
+        "narration": "In June 1233, a single papal document transformed domestic cats into sworn enemies of the Christian church.",
+        "search": "Pope Gregory IX papal bull decree 1233 medieval illuminated manuscript detail",
+        "caption": "June 1233: Papal decree targets Europe's feline population"
+      },
+      {
+        "narration": "Driven by inquisitor Conrad of Marburg, Church authorities investigated reports of secret, satanic rituals across the Holy Roman Empire.",
+        "search": "Conrad of Marburg inquisitor medieval manuscript illumination portrait",
+        "caption": "Inquisitor Conrad of Marburg reported demonic cults in Germany"
+      },
+      {
+        "narration": "Conrad claimed that initiates to these heretical sects were required to kiss the hindquarters of a black cat during dark midnight gatherings.",
+        "search": "Medieval demon satanic ritual woodcut engraving illustration",
+        "caption": "Vox in Rama described bizarre satanic initiation rituals"
+      },
+      {
+        "narration": "Pope Gregory IX endorsed these lurid testimonies, sending the bull Vox in Rama to King Henry VII of Germany.",
+        "search": "Pope Gregory IX portrait painting medieval Vatican archives",
+        "caption": "Pope Gregory IX officially endorsed inquisitorial torture reports"
+      },
+      {
+        "narration": "Prior to 1233, medieval households valued cats as essential protectors of grain stores against invasive rodents.",
+        "search": "Medieval farm granary cat mousing illuminated manuscript drawing",
+        "caption": "Cats were previously valued for protecting vital grain supplies"
+      },
+      {
+        "narration": "Fear of excommunication caused entire communities to view every feline as a potential vessel for Lucifer himself.",
+        "search": "Medieval European village peasants medieval painting detail",
+        "caption": "Hysteria transformed household pets into demonic threats"
+      },
+      {
+        "narration": "Across towns in France and Germany, citizens began burning and hanging thousands of cats to prove their religious devotion.",
+        "search": "Medieval town square public execution woodcut engraving",
+        "caption": "Thousands of cats were systematically slaughtered in public rituals"
+      },
+      {
+        "narration": "By removing their primary natural predator, European towns unknowingly created an ideal breeding ground for millions of disease-carrying rats.",
+        "search": "Medieval city street garbage rats copperplate engraving",
+        "caption": "Exterminating cats allowed urban rat populations to multiply unchecked"
+      },
+      {
+        "narration": "By the early 1300s, overflowing waste in cities like Paris allowed black rat populations to explode without natural feline predators.",
+        "search": "medieval city street black rat infestation oil painting",
+        "caption": "Black rat populations surged in 14th-century European cities."
+      },
+      {
+        "narration": "In October 1347, twelve Genoese merchant galleys docked at Messina, Sicily, carrying flea-infested rats inside their cargo holds.",
+        "search": "14th century merchant ship messina harbor medieval engraving",
+        "caption": "In October 1347, Genoese galleys brought the plague to Sicily."
+      },
+      {
+        "narration": "The bacterium Yersinia pestis multiplied inside rat fleas, forcing the insects to bite humans once their rodent hosts perished.",
+        "search": "xenopsylla cheopis flea scientific archival diagram",
+        "caption": "Fleas infected with Yersinia pestis shifted from dead rats to humans."
+      },
+      {
+        "narration": "Between 1347 and 1351, the plague tore through Western Europe, devastating overcrowded towns where cats were virtually non-existent.",
+        "search": "black death victims funeral procession medieval manuscript illumination",
+        "caption": "Overcrowded cities without cats suffered catastrophic mortality rates."
+      },
+      {
+        "narration": "Historian Philip Daileader points out that while feline extermination exacerbated urban infestations, trade routes were the primary vector.",
+        "search": "14th century trade route map of europe engraving",
+        "caption": "Modern historians analyze trade routes alongside ecological factors."
+      },
+      {
+        "narration": "The pandemic ultimately killed between seventy-five and two hundred million people across Eurasia, shattering the feudal labor system.",
+        "search": "danse macabre death mass burial 14th century woodcut",
+        "caption": "The Black Death killed up to 200 million people across Eurasia."
+      },
+      {
+        "narration": "Medieval Europe's war on cats demonstrated how religious hysteria could disrupt ecological balance with lethal speed.",
+        "search": "medieval trial of witches and cats 15th century engraving",
+        "caption": "Hysteria broke ecological balances, accelerating biological disaster."
+      },
+      {
+        "narration": "Pope Gregory IX died in 1241, but his 1233 decree remains a chilling testament to the terrifying ripple effects of medieval superstition.",
+        "search": "Pope Gregory IX portrait painting medieval manuscript",
+        "caption": "Gregory IX's 1233 papal bull remains a warning on superstition."
+      },
+      {
+        "narration": "Over the century following 1233, European urban centers expanded rapidly while unchecked garbage accumulation created ideal breeding grounds for vermin.",
+        "search": "medieval city street waste medieval manuscript illumination",
+        "caption": "Urban expansion and poor sanitation fueled medieval vermin populations."
+      },
+      {
+        "narration": "Deprived of feline predators, populations of Rattus rattus, the Asiatic black rat, proliferated rapidly in port cities across the Mediterranean.",
+        "search": "black rat rodent 16th century engraving",
+        "caption": "Black rat populations surged in ports without natural feline predators."
+      },
+      {
+        "narration": "In October 1347, twelve Genoese galleys docked in Messina, Sicily, carrying dying sailors infected with an unknown pestilence.",
+        "search": "medieval merchant ship docked port 14th century manuscript miniature",
+        "caption": "Genoese trading ships brought the deadly contagion to Sicily in 1347."
+      },
+      {
+        "narration": "The deadly bacterium Yersinia pestis traveled aboard these vessels, living inside oriental rat fleas harbored by black rats.",
+        "search": "rat flea vector illustration historical medical diagram",
+        "caption": "Yersinia pestis bacteria spread via fleas infesting black rats."
+      },
+      {
+        "narration": "As infected rats jumped ship into port warehouses, the absence of urban cats allowed the rodent population to transmit fleas to humans unchecked.",
+        "search": "medieval warehouse trade market painting 14th century",
+        "caption": "Unchecked rat populations brought infected fleas directly to humans."
+      },
+      {
+        "narration": "Modern historians continue to debate whether Pope Gregory IX's papal bull led to uniform cat extermination or varied significantly by region.",
+        "search": "medieval pope decree parchment document wax seal museum artifact",
+        "caption": "Historians question the exact reach of Pope Gregory's 1233 decree."
+      },
+      {
+        "narration": "Skeptics note that rural agrarian zones maintained working farm cats, while dense ecclesiastical and urban centers saw the highest cat culls.",
+        "search": "medieval farm life harvest manuscript illumination 14th century",
+        "caption": "Farm cats survived in rural areas while urban cat populations plummeted."
+      },
+      {
+        "narration": "Yet in major trading hubs where urban cats were systematically targeted, rodent density reached critical levels just as the plague arrived.",
+        "search": "medieval port city map 14th century engraving",
+        "caption": "Trade hubs suffered catastrophic rat density prior to plague outbreak."
+      },
+      {
+        "narration": "In October 1347, twelve Genoese merchant galleys docked in Messina, Sicily, carrying dying sailors and a microscopic killer that would alter history.",
+        "search": "medieval merchant ship arrival port messina sicily 14th century manuscript illumination",
+        "caption": "October 1347: Genoese galleys carry the pestilence into Sicily."
+      },
+      {
+        "narration": "The bacterium Yersinia pestis traveled inside oriental rat fleas, finding ideal hosts in the unchecked black rat populations of urban ports.",
+        "search": "black rat flea vector yersinia pestis 14th century medical illustration manuscript",
+        "caption": "Black rats and fleas provided the perfect vector for infection."
+      },
+      {
+        "narration": "Had domestic cats maintained their natural numbers in port cities, rat infestations could have been suppressed before reaching epidemic thresholds.",
+        "search": "medieval city street black death victims 14th century woodcut engraving",
+        "caption": "The absence of natural predators allowed rodent populations to explode."
+      },
+      {
+        "narration": "By early 1348, the infection surged north to Genoa, Venice, and Florence, moving faster than any documented disease in medieval history.",
+        "search": "map of 14th century Italy trade routes engraving",
+        "caption": "By 1348, the contagion engulfed major Northern Italian trade hubs."
+      },
+      {
+        "narration": "Within months, urban centers recorded mortality rates exceeding sixty percent, as high rodent density turned local markets into plague incubators.",
+        "search": "medieval Florence black death mass grave 14th century painting",
+        "caption": "Urban mortality soared as crowded cities turned into plague incubators."
+      },
+      {
+        "narration": "Over a century after Pope Gregory IX issued Vox in Rama, the institutionalized fear of felines continued to suppress cat populations across Europe.",
+        "search": "Pope Gregory IX portrait papal bull manuscript 13th century detail",
+        "caption": "Decades of feline persecution left European cities uniquely vulnerable."
+      },
+      {
+        "narration": "Chroniclers of the period noted an inexplicable absence of street predators precisely where the mortality rate hit its most devastating peaks.",
+        "search": "medieval chronicler writing history manuscript 14th century illumination",
+        "caption": "Medieval chroniclers noted a complete collapse of urban pest control."
+      },
+      {
+        "narration": "Yet modern epidemiologists question whether rat fleas alone could cause such rapid transmission, raising new doubts about the cat narrative.",
+        "search": "plague doctor medieval quarantine 14th century manuscript engraving",
+        "caption": "Modern epidemiologists debate the true primary vector of the pandemic."
+      },
+      {
+        "narration": "Did a papal decree cause the Black Death?",
+        "search": "black death plague medieval manuscript illustration",
+        "caption": "Did a 13th-century papal decree cause the Black Death?"
+      },
+      {
+        "narration": "In June 1233, Pope Gregory IX issued the papal bull Vox in Rama to combat alleged satanic cults in Germany.",
+        "search": "pope gregory ix portrait painting wide shot",
+        "caption": "In June 1233, Pope Gregory IX issued the decree Vox in Rama."
+      },
+      {
+        "narration": "Based on reports from inquisitor Conrad of Marburg, the decree claimed heretics worshipped black cats during secret nocturnal rituals.",
+        "search": "conrad of marburg inquisitor medieval manuscript engraving",
+        "caption": "Inquisitor Conrad of Marburg claimed heretics worshipped black cats in secret rituals."
+      },
+      {
+        "narration": "Across Western Europe, widespread feline extermination followed, severely reducing urban cat populations over the subsequent decades.",
+        "search": "medieval cat extermination manuscript painting",
+        "caption": "Decades of feline extermination severely reduced urban predator populations."
+      },
+      {
+        "narration": "When Genoese merchant ships brought the bacterium Yersinia pestis to Messina in October 1347, black rats encountered minimal natural predators.",
+        "search": "genoese ship 14th century harbor oil painting",
+        "caption": "In October 1347, Genoese ships brought Yersinia pestis to Messina."
+      },
+      {
+        "narration": "While unchecked rat populations accelerated transmission, modern historians point to a century-long gap between the papal bull and the pandemic.",
+        "search": "black rat flea medieval plague vectors drawing",
+        "caption": "Historians debate the direct link due to a century-long time gap."
+      },
+      {
+        "narration": "Epidemiological studies also reveal human ectoparasites like body lice drove much of the spread, challenging the cat-scarcity theory.",
+        "search": "bubonic plague victims medieval illumination manuscript",
+        "caption": "Recent epidemiological research suggests human parasites played a primary role."
+      },
+      {
+        "narration": "Pope Gregory IX did not single-handedly cause the Black Death, yet religious hysteria permanently altered human-ecological dynamics before fifty million died.",
+        "search": "black death mortality statistics 14th century map engraving",
+        "caption": "While not the sole cause, religious superstition exacerbated medieval ecological vulnerabilities."
+      },
+      {
+        "narration": "In the decades following the 1347 outbreak, entire European villages vanished, leaving fields unplowed and local economies completely shattered.",
+        "search": "medieval European village abandoned manuscript illustration",
+        "caption": "Abandoned medieval villages marked the aftermath of societal collapse."
+      },
+      {
+        "narration": "Desperate populations turned to fanatical religious movements, including the Flagellants who roamed German states in 1349 seeking divine mercy.",
+        "search": "flagellants black death 1349 woodcut engraving",
+        "caption": "Fanatical sects sought divine intervention as institutions crumbled."
+      },
+      {
+        "narration": "Pope Gregory IX's establishment of the Papal Inquisition in 1231 laid institutional frameworks that outlived the plague by centuries.",
+        "search": "Pope Gregory IX medieval manuscript illumination portrait created",
+        "caption": "Pope Gregory IX created institutional structures of inquisitorial power."
+      },
+      {
+        "narration": "Beyond cats, the medieval urge to assign moral causes to biological catastrophes led to violent pogroms against Jewish communities across Strasbourg in 1349.",
+        "search": "Strasbourg pogrom 1349 medieval chronicle woodcut",
+        "caption": "Persecution expanded as populations sought human scapegoats for pestilence."
+      },
+      {
+        "narration": "By the fifteenth century, domestic cat populations slowly recovered as urban centers recognized their essential role in protecting grain stores.",
+        "search": "15th century domestic cat mouse medieval manuscript detail",
+        "caption": "Felines regained value as essential protectors of urban food supplies."
+      },
+      {
+        "narration": "Modern genomic sequencing of fourteenth-century teeth from London burial pits confirms Yersinia pestis mutated rapidly during the initial outbreak.",
+        "search": "Black Death mass grave London excavation archival photo",
+        "caption": "Modern DNA analysis reveals rapid evolution of the plague pathogen."
+      },
+      {
+        "narration": "The massive loss of labor forced surviving peasants to demand higher wages, permanently weakening the rigid structure of European feudalism by 1381.",
+        "search": "Peasants Revolt 1381 medieval illuminated manuscript",
+        "caption": "Labor shortages permanently altered the economic balance of feudal Europe."
+      },
+      {
+        "narration": "The tragic convergence of papal decrees, rodent vectors, and bacterial mutation reveals how medieval dogma exacerbated biological vulnerability.",
+        "search": "medieval death dance danse macabre 15th century engraving",
+        "caption": "Superstition and ecology intertwined to shape Europe's deadliest century."
+      },
+      {
+        "narration": "Modern epidemiologists note that while Yersinia pestis was primarily transmitted by rat fleas, human body lice also accelerated the contagion across Europe.",
+        "search": "medieval manuscript illustration pestilence victims sick bed 14th century",
+        "caption": "Scientific debate surrounds the exact vectors of the 1347 plague."
+      },
+      {
+        "narration": "Over a century elapsed between Pope Gregory IX’s 1233 decree and the 1347 outbreak, allowing feline populations in rural areas time to partially recover.",
+        "search": "medieval map engraving Europe 13th century geographical document",
+        "caption": "Over a century passed between Gregory IX's decree and the pandemic."
+      },
+      {
+        "narration": "Between 1347 and 1351, the pandemic wiped out an estimated thirty to sixty percent of Europe's entire population, claiming up to two hundred million lives globally.",
+        "search": "triumph of death painting 14th century medieval fresco skeleton",
+        "caption": "The Black Death wiped out up to 60 percent of Europe."
+      },
+      {
+        "narration": "As millions perished despite devout prayer, public confidence in ecclesiastical infallibility collapsed throughout the mid-fourteenth century.",
+        "search": "medieval cathedral exterior fresco 14th century gothic architecture",
+        "caption": "Unanswered prayers eroded public trust in the medieval Church."
+      },
+      {
+        "narration": "Desperate populations turned to extreme fanatical movements, including the Flagellants of 1349, who whipped themselves to appease divine wrath.",
+        "search": "flagellants procession woodcut engraving 14th century medieval art",
+        "caption": "Fanatical flagellant sects emerged as desperate attempt to stop plague."
+      },
+      {
+        "narration": "The disruption of local ecosystems demonstrated how religious dogma could inadvertently dismantle natural pest control mechanisms.",
+        "search": "medieval woodcut engraving rat black rat 14th century illustration",
+        "caption": "Altering natural ecosystems created catastrophic vulnerabilities across urban centers."
+      },
+      {
+        "narration": "While Pope Gregory IX did not directly engineer the bacteria, his papal bull created urban conditions uniquely suited for ecological imbalance.",
+        "search": "Pope Gregory IX portrait painting manuscript illumination 13th century",
+        "caption": "Gregory IX created conditions that magnified Europe's biological vulnerability."
+      },
+      {
+        "narration": "Pope Gregory IX did not cause the Black Death, but by demonizing felines in 1233, he stripped Europe of its greatest natural defense against the coming apocalypse.",
+        "search": "medieval illuminations black cat manuscript illustration 13th century",
+        "caption": "Superstition removed Europe's natural defense against the deadly pandemic."
+      },
+      {
+        "narration": "Did a papal decree accidentally unleash the Black Death?",
+        "search": "pope gregory ix medieval illuminated manuscript",
+        "caption": "Did a papal decree trigger Europe's deadliest pandemic?"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-28T21:30:15.113730+00:00",
+    "updated_at": "2026-11-28T21:52:12.988859+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "80 scenes",
+        "at": "2026-11-28T21:40:22.463838+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "1652 chars",
+        "at": "2026-11-28T21:40:44.581036+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "105.7s en-US-GuyNeural 16 cau",
+        "at": "2026-11-28T21:40:52.476552+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-28T21:40:55.606900+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 81 images",
+        "at": "2026-11-28T21:48:43.972375+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-28T21:48:44.014087+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1920x1080 105.7s 105206512 bytes",
+        "at": "2026-11-28T21:52:12.711055+00:00"
+      },
+      "chapters": {
+        "ok": true,
+        "detail": "3 chapters",
+        "at": "2026-11-28T21:52:12.825766+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-28T21:52:12.988847+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/7978043/pexels-photo-7978043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7381232/pexels-photo-7381232.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7209984/pexels-photo-7209984.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8733515/pexels-photo-8733515.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14361939/pexels-photo-14361939.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29547031/pexels-photo-29547031.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6720998/pexels-photo-6720998.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8009664/pexels-photo-8009664.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41017675/pexels-photo-41017675.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/22801580/pexels-photo-22801580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19064987/pexels-photo-19064987.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34656319/pexels-photo-34656319.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39618021/pexels-photo-39618021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37358242/pexels-photo-37358242.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5841751/pexels-photo-5841751.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6769022/pexels-photo-6769022.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7978251/pexels-photo-7978251.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33059328/pexels-photo-33059328.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8957701/pexels-photo-8957701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26800635/pexels-photo-26800635.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33678879/pexels-photo-33678879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11516498/pexels-photo-11516498.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11563478/pexels-photo-11563478.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33120745/pexels-photo-33120745.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39221699/pexels-photo-39221699.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9588729/pexels-photo-9588729.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18569515/pexels-photo-18569515.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38934432/pexels-photo-38934432.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30385635/pexels-photo-30385635.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13022240/pexels-photo-13022240.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27001286/pexels-photo-27001286.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7635129/pexels-photo-7635129.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18297352/pexels-photo-18297352.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11139096/pexels-photo-11139096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5905502/pexels-photo-5905502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8414306/pexels-photo-8414306.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30812649/pexels-photo-30812649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38576649/pexels-photo-38576649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6769739/pexels-photo-6769739.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32559955/pexels-photo-32559955.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6626468/pexels-photo-6626468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10398545/pexels-photo-10398545.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38819721/pexels-photo-38819721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30539345/pexels-photo-30539345.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18882060/pexels-photo-18882060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5425649/pexels-photo-5425649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14547691/pexels-photo-14547691.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27151473/pexels-photo-27151473.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10419744/pexels-photo-10419744.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26923456/pexels-photo-26923456.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39386155/pexels-photo-39386155.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7634698/pexels-photo-7634698.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37726618/pexels-photo-37726618.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35669873/pexels-photo-35669873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13843997/pexels-photo-13843997.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15498615/pexels-photo-15498615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12998904/pexels-photo-12998904.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35804024/pexels-photo-35804024.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10513243/pexels-photo-10513243.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39648803/pexels-photo-39648803.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38624991/pexels-photo-38624991.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14399486/pexels-photo-14399486.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14816330/pexels-photo-14816330.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3970329/pexels-photo-3970329.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29271996/pexels-photo-29271996.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30736641/pexels-photo-30736641.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38050541/pexels-photo-38050541.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32553572/pexels-photo-32553572.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8778143/pexels-photo-8778143.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18416979/pexels-photo-18416979.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37697014/pexels-photo-37697014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5547059/pexels-photo-5547059.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3769151/pexels-photo-3769151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13823446/pexels-photo-13823446.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35624251/pexels-photo-35624251.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14325824/pexels-photo-14325824.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15858549/pexels-photo-15858549.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36158468/pexels-photo-36158468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29797815/pexels-photo-29797815.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12457884/pexels-photo-12457884.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26872531/pexels-photo-26872531.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "219a403081",
     "kind": "short",
     "channel": "Channel3",
