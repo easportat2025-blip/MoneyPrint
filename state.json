@@ -1,5 +1,161 @@
 [
   {
+    "id": "cb20d1ca8d",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a Blind 90-Year-Old Doge Sacked Constantinople",
+    "idea": {
+      "title": "How a Blind 90-Year-Old Doge Sacked Constantinople",
+      "hook": "In 1204, a 90-year-old blind leader executed a shocking betrayal that unexpectedly shattered the ancient Byzantine Empire.",
+      "beats": [
+        "Enrico Dandolo was blinded decades earlier during a tense diplomatic mission in Constantinople.",
+        "When European Crusaders couldn't pay Venice for passage, Dandolo cleverly manipulated them to attack his personal enemies.",
+        "Despite total darkness, the elderly Doge stood at the prow of his warship, personally ordering the amphibious assault.",
+        "The legendary city fell, resulting in one of the most tragic sacks in medieval history."
+      ],
+      "keywords": [
+        "Enrico Dandolo portrait",
+        "Fourth Crusade historical painting",
+        "Siege of Constantinople engraving",
+        "Venetian galley medieval map",
+        "Byzantine Empire history artwork"
+      ],
+      "tags": [
+        "history",
+        "byzantineempire",
+        "crusades",
+        "venice",
+        "ancienthistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 1204, a blind ninety-year-old conquered Constantinople.",
+        "search": "Enrico Dandolo doge of venice portrait painting",
+        "caption": "A blind ninety-year-old destroyed an empire in 1204."
+      },
+      {
+        "narration": "The Fourth Crusade was meant to reclaim Jerusalem, but ended in the catastrophic destruction of the Byzantine Empire.",
+        "search": "Fourth Crusade medieval manuscript illumination",
+        "caption": "The Fourth Crusade targeted Jerusalem, not Byzantium."
+      },
+      {
+        "narration": "By 1201, French Crusaders owed the Republic of Venice tens of thousands of silver marks for war fleets they could not afford.",
+        "search": "Medieval Venice galley fleet painting",
+        "caption": "Crusaders fell deep into debt to Venetian merchants."
+      },
+      {
+        "narration": "Doge Enrico Dandolo, who had lost his sight decades earlier during a diplomatic mission to Constantinople, seized total control of the debt.",
+        "search": "Doge Enrico Dandolo historical portrait painting",
+        "caption": "Doge Enrico Dandolo lost his sight decades earlier."
+      },
+      {
+        "narration": "Instead of cancelling the debt, Dandolo demanded the Crusaders attack Christian cities along the Adriatic coast to serve Venetian interests.",
+        "search": "Siege of Zara 1202 historical painting",
+        "caption": "Dandolo forced Crusaders to attack rival Christian cities."
+      },
+      {
+        "narration": "In 1203, an exiled Byzantine prince offered vast wealth to redirect the entire holy army straight to the walls of Constantinople.",
+        "search": "Siege of Constantinople 1204 engraving",
+        "caption": "A Byzantine prince offered fortunes to redirect the crusade."
+      },
+      {
+        "narration": "Despite total blindness, ninety-year-old Dandolo stood at the prow of his flagship, personally ordering the naval assault on the harbor.",
+        "search": "Venetian warship storming Constantinople historical artwork",
+        "caption": "Blind Dandolo led the naval assault from his flagship."
+      },
+      {
+        "narration": "Venetian galleys rammed the harbor walls, breaching the ancient defenses and unleashing thousands of armed Crusaders into the capital.",
+        "search": "Sack of Constantinople 1204 medieval painting",
+        "caption": "Venetian ships breached Constantinople's ancient sea walls."
+      },
+      {
+        "narration": "In April 1204, the invaders subjected Constantinople to three brutal days of looting, torching ancient libraries and destroying centuries of classical culture.",
+        "search": "Sack of Constantinople 1204 historical painting",
+        "caption": "Three days of fires, looting, and utter devastation."
+      },
+      {
+        "narration": "Dandolo systematically stripped the imperial capital of its wealth, shipping golden relics and the famous Bronze Horses of Saint Mark back to Venice.",
+        "search": "Horses of Saint Mark Basilica Venice oil painting",
+        "caption": "Priceless imperial treasures were stripped and shipped to Venice."
+      },
+      {
+        "narration": "The conquest fatally crippled the Byzantine Empire, proving how a single blind, ninety-year-old Doge permanently altered the course of human history.",
+        "search": "Enrico Dandolo Doge of Venice portrait painting permanently",
+        "caption": "A blind ninety-year-old Doge permanently shattered the Byzantine Empire."
+      },
+      {
+        "narration": "In 1204, a 90-year-old blind leader executed a shocking betrayal that unexpectedly shattered the ancient Byzantine Empire.",
+        "search": "Enrico Dandolo portrait oil painting",
+        "caption": "The blind Doge who shattered an empire"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T23:18:16.199177+00:00",
+    "updated_at": "2026-11-29T23:21:11.429968+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-29T23:18:48.572028+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "290 chars (cat 638 de vua 55s)",
+        "at": "2026-11-29T23:19:20.435381+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "19.3s en-US-GuyNeural 4 cau",
+        "at": "2026-11-29T23:19:24.632318+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T23:19:25.262636+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-29T23:20:38.301976+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T23:20:38.337715+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 19.3s 14915774 bytes",
+        "at": "2026-11-29T23:21:11.228211+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T23:21:11.429956+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/33572788/pexels-photo-33572788.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9968878/pexels-photo-9968878.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36446181/pexels-photo-36446181.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36528767/pexels-photo-36528767.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36927594/pexels-photo-36927594.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35750901/pexels-photo-35750901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19440012/pexels-photo-19440012.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8348227/pexels-photo-8348227.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40843092/pexels-photo-40843092.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36420349/pexels-photo-36420349.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33565040/pexels-photo-33565040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7885589/pexels-photo-7885589.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "fda16bda5d",
     "kind": "short",
     "channel": "Channel3",
