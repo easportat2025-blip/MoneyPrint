@@ -1,5 +1,605 @@
 [
   {
+    "id": "74001dd270",
+    "kind": "long",
+    "channel": "seigh",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Drunken Execution of Thomas Cromwell: Henry VIII's Most Gruesome Mistake",
+    "idea": {
+      "title": "The Drunken Execution of Thomas Cromwell: Henry VIII's Most Gruesome Mistake",
+      "hook": "In 1540, King Henry VIII ordered the execution of his top advisor, Thomas Cromwell, but the headsman arrived completely drunk.",
+      "beats": [
+        "Thomas Cromwell rises from humble origins to become King Henry VIII's chief minister and architect of the English Reformation.",
+        "Cromwell orchestrates the Dissolution of the Monasteries, building Henry's religious empire and filling the royal treasury.",
+        "To secure a Protestant alliance, Cromwell arranges Henry's marriage to Anne of Cleves, which turns into a catastrophic personal disaster for the King.",
+        "Conservative noble rivals, led by the Duke of Norfolk, exploit Henry's fury to turn the King against his closest councilor.",
+        "Cromwell is dramatically arrested at a Privy Council meeting, stripped of his titles, and imprisoned in the Tower of London.",
+        "From his cell, Cromwell writes frantic letters begging Henry for mercy, ending with the famous plea: 'Mercy, Mercy, Mercy!'",
+        "On July 28, 1540, Cromwell is led to Tower Hill on the very day King Henry VIII marries his fifth wife, Catherine Howard.",
+        "On the scaffold, Cromwell delivers a dignified speech forgiving his enemies and reaffirming his Christian faith.",
+        "The crowd realizes in horror that the chosen executioner is absent, leaving an inexperienced and heavily intoxicated substitute on the block.",
+        "The drunken headsman raises the axe, but the first strike lands wildly off-target, inflicting agonizing non-fatal trauma.",
+        "The botched execution devolves into a nightmare, taking three horrific, misaligned strikes to finally sever Cromwell's head.",
+        "The crowd stands stunned as Cromwell's head is displayed on London Bridge, marking one of the most brutal deaths in Tudor history.",
+        "Within weeks, Henry VIII falls into deep regret, raging at his councilors for tricking him into executing his most loyal servant.",
+        "Cromwell's bloody demise leaves Henry without a capable minister, permanently fracturing the stability of the late Tudor court."
+      ],
+      "keywords": [
+        "Thomas Cromwell",
+        "King Henry VIII",
+        "Tudor history",
+        "Tower of London",
+        "botched execution",
+        "Anne of Cleves",
+        "English Reformation",
+        "Tower Hill",
+        "Tudor dynasty",
+        "British monarchy",
+        "famous executions",
+        "history documentary"
+      ],
+      "tags": [
+        "Thomas Cromwell",
+        "Henry VIII",
+        "Tudor History",
+        "Tower Hill Execution",
+        "Botched Execution",
+        "British History Documentary",
+        "House of Tudor",
+        "Executioner Drunk",
+        "Medieval History",
+        "English Monarchy",
+        "Anne of Cleves",
+        "Tudor Court"
+      ],
+      "kind": "long",
+      "thumbnail_text": "EXECUTIONER WAS DRUNK!"
+    },
+    "scenes": [
+      {
+        "narration": "A drunken headsman took three brutal strikes to execute Thomas Cromwell on July 28, 1540. The botched death of King Henry VIII's chief minister became the Tudor era's most regretted execution.",
+        "search": "thomas cromwell portrait oil painting",
+        "caption": "A drunken headsman botched Thomas Cromwell's execution in 1540."
+      },
+      {
+        "narration": "Decades earlier, Cromwell rose from humble origins to become Henry VIII's chief advisor, orchestrating the Dissolution of the Monasteries to fill the royal treasury.",
+        "search": "dissolution of the monasteries tudor engraving",
+        "caption": "Cromwell transformed England by closing Catholic monasteries for King Henry VIII."
+      },
+      {
+        "narration": "In January 1540, Cromwell arranged Henry VIII's ill-fated marriage to Anne of Cleves, a personal failure that conservative rivals used to turn the king against him.",
+        "search": "anne of cleves portrait painting hans holbein",
+        "caption": "The failed marriage to Anne of Cleves ignited King Henry's wrath."
+      },
+      {
+        "narration": "Arrested on June 10, 1540, during a Privy Council meeting, Cromwell was stripped of his titles and imprisoned in the Tower of London, where he wrote desperate letters begging for mercy.",
+        "search": "tower of london 16th century engraving",
+        "caption": "Imprisoned in the Tower of London, Cromwell begged for mercy."
+      },
+      {
+        "narration": "On July 28, 1540, as Henry VIII married Catherine Howard, Cromwell was brought to Tower Hill, where an inexperienced, heavily intoxicated executioner awaited him.",
+        "search": "tower hill execution scaffold historical engraving",
+        "caption": "On Henry VIII's wedding day, Cromwell faced a drunken executioner."
+      },
+      {
+        "narration": "The drunken headsman struck wildly on his first attempt, inflicting agonizing trauma before requiring three botched strikes to sever the former minister's head.",
+        "search": "tudor executioner axe historical illustration",
+        "caption": "Three horrific strikes were required to sever Cromwell's head."
+      },
+      {
+        "narration": "Crowds watched in shock as Cromwell's severed head was impaled on London Bridge, marking one of the most violent spectacles in English history.",
+        "search": "london bridge pikes historical engraving",
+        "caption": "Cromwell's severed head was displayed on London Bridge."
+      },
+      {
+        "narration": "Within months, Henry VIII publicly regretted the execution, accusing his councillors of tricking him into killing his most capable administrator.",
+        "search": "king henry viii portrait oil painting",
+        "caption": "Henry VIII deeply regretted executing his most loyal minister."
+      },
+      {
+        "narration": "In 1534, the Act of Supremacy recognized Henry VIII as the supreme head of the Church of England, a constitutional shift engineered by Thomas Cromwell.",
+        "search": "King Henry VIII portrait painting Hans Holbein 1530s",
+        "caption": "1534 Act of Supremacy altered English crown authority."
+      },
+      {
+        "narration": "Between 1536 and 1540, Cromwell directed the Dissolution of the Monasteries, transferring extensive monastic wealth directly into the royal treasury.",
+        "search": "medieval abbey ruins engraving England 16th century",
+        "caption": "Monastic lands were seized to fund royal coffers."
+      },
+      {
+        "narration": "Thomas Howard, the third Duke of Norfolk, mobilized conservative Catholic nobles to actively undermine Cromwell's political standing at court.",
+        "search": "Thomas Howard Duke of Norfolk portrait painting 16th century",
+        "caption": "Duke of Norfolk led conservative opposition against Cromwell."
+      },
+      {
+        "narration": "Cromwell's arrangement of Henry's marriage to Anne of Cleves in January 1540 alienated the King and created a vulnerability his rivals exploited.",
+        "search": "Anne of Cleves portrait painting Hans Holbein 1539",
+        "caption": "1540 Cleves marriage damaged Cromwell's standing with Henry."
+      },
+      {
+        "narration": "On June 10, 1540, Cromwell was arrested during a Privy Council meeting and stripped of his office as Lord Privy Seal.",
+        "search": "Privy Council room historical engraving Tudor era",
+        "caption": "Cromwell was arrested at Privy Council in June 1540."
+      },
+      {
+        "narration": "Imprisoned in the Tower of London, Cromwell composed written appeals to Henry VIII, ending his final letter with a plea for mercy.",
+        "search": "Tower of London engraving 16th century Tudor manuscript",
+        "caption": "Cromwell sent written pleas from Tower of London."
+      },
+      {
+        "narration": "On July 28, 1540, Cromwell was brought to Tower Hill for execution on the same day Henry married Catherine Howard.",
+        "search": "Tower Hill London execution block historical engraving",
+        "caption": "Execution took place on July 28, 1540."
+      },
+      {
+        "narration": "With the primary executioner unavailable, authorities brought in an intoxicated substitute to carry out the sentence on Tower Hill.",
+        "search": "executioner axe block medieval engraving historical artwork",
+        "caption": "An intoxicated substitute executioner took the block."
+      },
+      {
+        "narration": "Standing before the assembled crowd on July 28, 1540, Thomas Cromwell delivered a final speech professing his Christian faith and offering forgiveness to his enemies.",
+        "search": "Thomas Cromwell portrait painting Hans Holbein",
+        "caption": "Cromwell delivers his final scaffold speech on Tower Hill in 1540."
+      },
+      {
+        "narration": "As Cromwell knelt at the block, onlookers realized the primary headsman was missing, leaving an inexperienced and heavily intoxicated substitute in his place.",
+        "search": "executioner axe block Tudor England 16th century engraving",
+        "caption": "An intoxicated substitute executioner steps up to the block."
+      },
+      {
+        "narration": "The drunken executioner raised the heavy blade, but the initial swing landed wildly off-target, inflicting horrific non-fatal trauma to Cromwell's head and shoulder.",
+        "search": "Tower Hill execution 16th century illustration engraving",
+        "caption": "The first strike lands wildly off-target, severely wounding Cromwell."
+      },
+      {
+        "narration": "Horror swept through the crowd as the blundering executioner struck repeatedly, taking three brutal blows to finally sever Cromwell's head.",
+        "search": "Tower of London execution block historical engraving",
+        "caption": "Three violent strikes were required to complete the horrific execution."
+      },
+      {
+        "narration": "Following the botched decapitation, authorities boiled Cromwell's severed head and mounted it on a spike atop London Bridge.",
+        "search": "London Bridge 16th century pike heads engraving",
+        "caption": "Cromwell's head was impaled on a pike atop London Bridge."
+      },
+      {
+        "narration": "Within months of the execution, King Henry VIII realized that none of his surviving councilors possessed Cromwell's administrative genius or political skill.",
+        "search": "King Henry VIII portrait painting Hans Holbein",
+        "caption": "King Henry VIII quickly realized no councilor could replace Cromwell."
+      },
+      {
+        "narration": "Tudor court records document Henry raging at Thomas Howard, Duke of Norfolk, blaming his conservative advisors for deceitfully orchestrating Cromwell's demise.",
+        "search": "Thomas Howard Duke of Norfolk portrait painting",
+        "caption": "Henry accused his Privy Council of tricking him into Cromwell's execution."
+      },
+      {
+        "narration": "The brutal death of Thomas Cromwell permanently destabilized the late Tudor government, leaving Henry VIII without his most effective minister for the remainder of his reign.",
+        "search": "Tudor court Privy Council 16th century oil painting",
+        "caption": "Cromwell's death permanently fractured the governance of the Tudor realm."
+      },
+      {
+        "narration": "In 1540, a drunken headsman botched Thomas Cromwell's execution. It became King Henry VIII's most catastrophic mistake.",
+        "search": "Thomas Cromwell execution Tower Hill 16th century engraving",
+        "caption": "A botched execution in 1540"
+      },
+      {
+        "narration": "Thomas Cromwell rose from humble origins in Putney to become Henry VIII's chief minister, engineering the English Reformation in 1534.",
+        "search": "Thomas Cromwell portrait painting Hans Holbein architect",
+        "caption": "Architect of the English Reformation"
+      },
+      {
+        "narration": "Between 1536 and 1541, Cromwell managed the Dissolution of the Monasteries, stripping monastic lands to fill the royal treasury.",
+        "search": "Dissolution of the Monasteries ruin 16th century engraving",
+        "caption": "Seizing wealth for the Crown"
+      },
+      {
+        "narration": "In January 1540, Cromwell negotiated Henry's marriage to Anne of Cleves, a diplomatic gamble that revolted the King and shattered Cromwell's standing.",
+        "search": "Anne of Cleves portrait painting Hans Holbein handheld",
+        "caption": "The failed Cleves marriage"
+      },
+      {
+        "narration": "Conservative rivals led by Thomas Howard, Duke of Norfolk, capitalized on the feud, securing Cromwell's arrest for treason at the Privy Council on June 10, 1540.",
+        "search": "Thomas Howard Duke of Norfolk portrait painting treason",
+        "caption": "Arrested for treason, June 10"
+      },
+      {
+        "narration": "From his cell in the Tower of London, Cromwell wrote desperate pleas to the monarch, closing with the words: \"Most gracious Prince, cry mercy, mercy, mercy!\"",
+        "search": "Tower of London medieval fortress 16th century engraving",
+        "caption": "Desperate pleas from the Tower"
+      },
+      {
+        "narration": "On July 28, 1540, as Henry married Catherine Howard, an intoxicated executioner took three gruesome, misaligned blows on Tower Hill to decapitate Cromwell.",
+        "search": "Tower Hill execution scaffold Tudor period engraving",
+        "caption": "Three brutal strikes on Tower Hill"
+      },
+      {
+        "narration": "Cromwell's head was spiked on London Bridge, but within months a repentant Henry VIII accused his ministers of tricking him into executing his finest servant.",
+        "search": "King Henry VIII portrait painting Hans Holbein permanent",
+        "caption": "Henry VIII's permanent regret"
+      },
+      {
+        "narration": "Did King Henry VIII unwittingly destroy the only administrator capable of solvency in late 1540? Following Thomas Cromwell's execution on July 28, 1540, the royal finances descended into immediate mismanagement.",
+        "search": "henry viii royal treasury ledger manuscript illustration 16th century",
+        "caption": "Cromwell's execution triggered immediate financial chaos in late 1540."
+      },
+      {
+        "narration": "Conservative rivals led by Thomas Howard, Duke of Norfolk, celebrated their triumph, yet lacked Cromwell's administrative genius. Without a unified chief minister, Privy Council meetings devolved into paralyzing factional feud.",
+        "search": "thomas howard duke of norfolk oil painting portrait",
+        "caption": "Conservative rivals lacked Cromwell's administrative competence."
+      },
+      {
+        "narration": "By March 1541, during a private council session, a furious Henry VIII openly accused his advisors of fabricating charges against Cromwell. The King realized too late that deceitful gossip had driven him to eliminate his most loyal servant.",
+        "search": "king henry viii tudor court oil painting portrait",
+        "caption": "In March 1541, Henry VIII raged at his deceitful councillors."
+      },
+      {
+        "narration": "The royal marriage to Catherine Howard engineered by Norfolk unravelled in November 1541 under allegations of treasonous adultery. The downfall of the new Queen shattered the conservative faction's brief ascendancy.",
+        "search": "catherine howard tudor queen portrait painting",
+        "caption": "The collapse of the Howard marriage crippled the conservative faction."
+      },
+      {
+        "narration": "Eyewitness records confirmed that the intoxicated executioner required three misaligned strikes to sever Cromwell's head on Tower Hill. Reports of the gruesome butcher work horrified London residents and damaged royal prestige.",
+        "search": "tower hill london execution engraving 16th century",
+        "caption": "Reports of the bloody botched execution horrified Tudor London."
+      },
+      {
+        "narration": "Across Europe, Holy Roman Emperor Charles V noted in diplomatic dispatches that Henry VIII had execute the wisest head in England. Foreign courts viewed the death of the English reformer as a profound strategic blunder.",
+        "search": "emperor charles v oil painting portrait",
+        "caption": "European monarchs viewed Cromwell's execution as a fatal blunder."
+      },
+      {
+        "narration": "Between 1536 and 1541, Cromwell had funneled immense monastic wealth directly into royal coffers through the Dissolution of the Monasteries. Deprived of his fiscal management, Henry rapidly squandered these assets on futile military campaigns in France.",
+        "search": "dissolution of the monasteries ruined abbey engraving",
+        "caption": "Henry squandered monastic wealth following Cromwell's demise."
+      },
+      {
+        "narration": "Until his death in 1547, Henry VIII never found another statesman possessing Cromwell's ruthless efficiency. The botched execution on Tower Hill remained the ultimate self-inflicted disaster of the Tudor monarchy.",
+        "search": "thomas cromwell portrait oil painting hans holbein",
+        "caption": "Henry VIII never recovered from executing his most capable minister."
+      },
+      {
+        "narration": "A drunk executioner botched Thomas Cromwell's 1540 beheading.",
+        "search": "thomas cromwell portrait painting 16th century holbein",
+        "caption": "A drunk executioner botched Thomas Cromwell's 1540 beheading"
+      },
+      {
+        "narration": "Cromwell had risen from humble origins to become Henry's chief minister, engineering the Dissolution of the Monasteries to enrich the royal treasury.",
+        "search": "dissolution of the monasteries 16th century engraving",
+        "caption": "Cromwell engineered the English Reformation and enriched royal coffers"
+      },
+      {
+        "narration": "His downfall began in 1540 when he arranged Henry's ill-fated marriage to Anne of Cleves, triggering the King's personal fury.",
+        "search": "anne of cleves portrait painting holbein 1539",
+        "caption": "The failed marriage to Anne of Cleves enraged King Henry VIII"
+      },
+      {
+        "narration": "Exploiting Henry's rage, the Duke of Norfolk and conservative rivals framed Cromwell, securing his arrest at a Privy Council meeting on June 10, 1540.",
+        "search": "thomas howard duke of norfolk oil painting 16th century",
+        "caption": "Rival nobles arrested Cromwell for treason on June 10, 1540"
+      },
+      {
+        "narration": "Imprisoned in the Tower of London, Cromwell sent desperate letters begging the monarch for mercy, ending with the plea: 'Mercy, Mercy, Mercy!'",
+        "search": "tower of london 16th century manuscript illustration",
+        "caption": "Cromwell wrote desperate letters begging Henry for mercy"
+      },
+      {
+        "narration": "On July 28, 1540, as Henry married Catherine Howard, Cromwell was led to Tower Hill where an inexperienced, heavily intoxicated headsman awaited him.",
+        "search": "tower hill execution 16th century engraving london",
+        "caption": "Cromwell faced a drunken headsman on Tower Hill"
+      },
+      {
+        "narration": "The drunken executioner's first blow landed wildly off-target, turning the scaffold into a nightmare that took three horrific strikes to sever Cromwell's head.",
+        "search": "tudor execution axe block historical artifact museum",
+        "caption": "The botched execution required three agonizing axe strikes"
+      },
+      {
+        "narration": "Within months, Henry VIII deeply regretted the execution, raging at his advisors for tricking him into destroying his most loyal minister.",
+        "search": "king henry viii oil painting hans holbein 1540",
+        "caption": "Henry VIII deeply regretted executing his most loyal minister"
+      },
+      {
+        "narration": "Did King Henry VIII accidentally execute his most essential minister?",
+        "search": "king henry viii oil painting portrait close up",
+        "caption": "Henry VIII's Most Catastrophic Execution"
+      },
+      {
+        "narration": "By 1534, Thomas Cromwell had engineered the English Reformation and seized church wealth to enrich the royal treasury.",
+        "search": "thomas cromwell oil painting portrait hans holbein",
+        "caption": "Architect of the English Reformation"
+      },
+      {
+        "narration": "In January 1540, Cromwell arranged Henry's marriage to Anne of Cleves, a political alliance that revolted the monarch.",
+        "search": "anne of cleves oil painting portrait holbein",
+        "caption": "The Fatal Royal Marriage"
+      },
+      {
+        "narration": "Duke Thomas Howard exploited the King's fury, orchestrating Cromwell's sudden arrest at the Privy Council on June 10, 1540.",
+        "search": "thomas howard duke of norfolk oil painting",
+        "caption": "Arrest at the Privy Council"
+      },
+      {
+        "narration": "Imprisoned in the Tower of London, Cromwell penned desperate appeals, concluding his final letter with the plea: Mercy, Mercy, Mercy.",
+        "search": "tower of london 16th century engraving map",
+        "caption": "Desperate Letters from the Tower"
+      },
+      {
+        "narration": "On July 28, 1540, an intoxicated substitute headsman took the scaffold on Tower Hill while Henry married Catherine Howard.",
+        "search": "tower hill execution 16th century engraving",
+        "caption": "An Intoxicated Headsman"
+      },
+      {
+        "narration": "The drunken executioner's first blow struck Cromwell's neck wide, requiring three agonizing strikes to complete the decapitation.",
+        "search": "tudor executioner axe 16th century woodcut engraving",
+        "caption": "Three Horrific Strikes"
+      },
+      {
+        "narration": "Within months, Henry VIII publicly cursed his counselors for executing his most capable servant, permanently destabilizing the Tudor court.",
+        "search": "old london bridge spike heads 16th century engraving",
+        "caption": "Henry's Permanent Regret"
+      },
+      {
+        "narration": "A drunken executioner took three agony-filled strikes to behead Thomas Cromwell in 1540.",
+        "search": "thomas cromwell portrait painting hans holbein close up",
+        "caption": "July 28, 1540: Thomas Cromwell's botched execution."
+      },
+      {
+        "narration": "Rising from humble origins in Putney, Cromwell engineered the Dissolution of the Monasteries in 1536 to enrich King Henry VIII.",
+        "search": "dissolution of monasteries 16th century engraving",
+        "caption": "Cromwell seized monastic wealth to enrich King Henry VIII."
+      },
+      {
+        "narration": "To secure a German Protestant alliance, Cromwell arranged Henry's fateful marriage to Anne of Cleves in January 1540.",
+        "search": "anne of cleves portrait painting hans holbein january",
+        "caption": "January 1540: The catastrophic alliance with Anne of Cleves."
+      },
+      {
+        "narration": "The Duke of Norfolk exploited Henry's anger, triggering Cromwell's sudden arrest at a Privy Council meeting on June 10, 1540.",
+        "search": "tower of london 16th century engraving detail",
+        "caption": "June 10, 1540: Arrested and imprisoned in the Tower."
+      },
+      {
+        "narration": "Imprisoned in the Tower of London, Cromwell sent desperate pleas to the King, ending his final letter with a cry for mercy.",
+        "search": "16th century royal letter manuscript Tudor document",
+        "caption": "Cromwell wrote desperate letters begging the King for mercy."
+      },
+      {
+        "narration": "On July 28, 1540, Cromwell faced an intoxicated headsman on Tower Hill while Henry VIII married Catherine Howard.",
+        "search": "tower hill execution block 16th century engraving",
+        "caption": "An intoxicated executioner delivered three brutal strikes on Tower Hill."
+      },
+      {
+        "narration": "It required three horrific axe strikes to sever Cromwell's head before it was mounted on London Bridge.",
+        "search": "old london bridge 16th century engraving",
+        "caption": "Cromwell's head displayed on London Bridge as a warning."
+      },
+      {
+        "narration": "Within months, Henry VIII raged at his councilors for tricking him into executing his most loyal chief minister.",
+        "search": "king henry viii oil painting workshop of hans holbein",
+        "caption": "Henry VIII regretted executing his most efficient chief minister."
+      },
+      {
+        "narration": "Did King Henry VIII execute his greatest minister by mistake?",
+        "search": "king henry viii oil painting portrait holbein",
+        "caption": "Did Henry VIII execute his greatest minister by mistake?"
+      },
+      {
+        "narration": "By July 1540, Thomas Cromwell went from controlling England's finances to awaiting execution in the Tower of London.",
+        "search": "thomas cromwell portrait oil painting hans holbein wide shot",
+        "caption": "Thomas Cromwell faced execution in July 1540"
+      },
+      {
+        "narration": "Rival nobles, led by the Duke of Norfolk, exploited Henry's anger over the Anne of Cleves marriage to frame Cromwell for treason.",
+        "search": "thomas howard duke of norfolk oil painting portrait framed",
+        "caption": "Rival nobles framed Cromwell following the Cleves marriage"
+      },
+      {
+        "narration": "Imprisoned without trial, Cromwell wrote desperate letters from his cell, begging the King for mercy.",
+        "search": "tower of london 16th century engraving handheld",
+        "caption": "Cromwell begged Henry VIII for mercy from his cell"
+      },
+      {
+        "narration": "On July 28, 1540, an inexperienced, heavily intoxicated headsman stepped onto Tower Hill to perform the execution.",
+        "search": "tower hill execution block 16th century engraving low angle",
+        "caption": "A drunken executioner took the scaffold on Tower Hill"
+      },
+      {
+        "narration": "The executioner took three gruesome axe strikes to sever Cromwell's head, while Henry married Catherine Howard that very day.",
+        "search": "catherine howard portrait oil painting tudor",
+        "caption": "Three strikes ended Cromwell as Henry married Catherine Howard"
+      },
+      {
+        "narration": "Months later, Henry VIII flew into rages, accusing his councilors of lying to destroy his most effective statesman.",
+        "search": "tudor privy council meeting manuscript illumination",
+        "caption": "Henry VIII condemned his council for tricking him"
+      },
+      {
+        "narration": "Without Cromwell's administrative genius, the remainder of the Tudor government fractured into political instability and financial chaos.",
+        "search": "england 16th century map engraving",
+        "caption": "Cromwell's execution permanently destabilized late Tudor government"
+      },
+      {
+        "narration": "In 1540, a drunk executioner botched Thomas Cromwell’s fatal beheading.",
+        "search": "thomas cromwell portrait painting hans holbein close up",
+        "caption": "1540: Cromwell's Botched Execution"
+      },
+      {
+        "narration": "From blacksmith roots, Cromwell reshaped England during the 1530s by orchestrating the Dissolution of the Monasteries.",
+        "search": "english monastery ruin 16th century engraving",
+        "caption": "Rising from obscurity to royal power"
+      },
+      {
+        "narration": "To secure a Protestant alliance in 1540, Cromwell arranged Henry VIII's catastrophic marriage to Anne of Cleves.",
+        "search": "anne of cleves portrait painting holbein",
+        "caption": "The catastrophic Anne of Cleves alliance"
+      },
+      {
+        "narration": "Thomas Howard, Duke of Norfolk, exploited Henry's fury to arrest Cromwell for treason at a June 1540 council meeting.",
+        "search": "thomas howard duke of norfolk portrait painting orchestrates",
+        "caption": "Norfolk orchestrates Cromwell's council arrest"
+      },
+      {
+        "narration": "Imprisoned in the Tower of London, Cromwell wrote frantic letters to the King ending with the plea, Mercy, Mercy, Mercy.",
+        "search": "tower of london 16th century engraving frantic",
+        "caption": "Frantic pleas from the Tower cell"
+      },
+      {
+        "narration": "On July 28, 1540, an intoxicated substitute headsman took three agonizing, misaligned strikes on Tower Hill.",
+        "search": "execution block tower hill 16th century woodcut",
+        "caption": "Three agonizing blows on Tower Hill"
+      },
+      {
+        "narration": "Cromwell's head was mounted on London Bridge on the exact day Henry VIII married Catherine Howard.",
+        "search": "london bridge head on spike historical engraving",
+        "caption": "Impaled on London Bridge on Henry's wedding day"
+      },
+      {
+        "narration": "Within months, Henry VIII openly raged against his councilors for tricking him into executing his most loyal statesman.",
+        "search": "king henry viii portrait painting hans holbein ultimate",
+        "caption": "Henry's ultimate regret fractures Tudor stability"
+      },
+      {
+        "narration": "A drunken headsman horribly botched Thomas Cromwell's 1540 execution.",
+        "search": "Thomas Cromwell portrait painting Hans Holbein 1533",
+        "caption": "A Drunken Execution in 1540"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T21:34:33.185013+00:00",
+    "updated_at": "2026-11-29T22:00:16.526648+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "80 scenes",
+        "at": "2026-11-29T21:43:23.902546+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "2543 chars",
+        "at": "2026-11-29T21:45:04.288824+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "159.7s en-US-GuyNeural 26 cau",
+        "at": "2026-11-29T21:45:23.063447+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T21:45:25.356933+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 81 images",
+        "at": "2026-11-29T21:57:29.638568+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T21:57:29.664746+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1920x1080 159.7s 131777731 bytes",
+        "at": "2026-11-29T22:00:16.312937+00:00"
+      },
+      "chapters": {
+        "ok": true,
+        "detail": "5 chapters",
+        "at": "2026-11-29T22:00:16.399338+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T22:00:16.526639+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/6432802/pexels-photo-6432802.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10282519/pexels-photo-10282519.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6920236/pexels-photo-6920236.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1796720/pexels-photo-1796720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38607943/pexels-photo-38607943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/203553/pexels-photo-203553.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41234367/pexels-photo-41234367.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7718453/pexels-photo-7718453.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37662124/pexels-photo-37662124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19237502/pexels-photo-19237502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37836882/pexels-photo-37836882.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39899224/pexels-photo-39899224.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37663122/pexels-photo-37663122.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/2157226/pexels-photo-2157226.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37072814/pexels-photo-37072814.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31350042/pexels-photo-31350042.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6200202/pexels-photo-6200202.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12665341/pexels-photo-12665341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37047721/pexels-photo-37047721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38161318/pexels-photo-38161318.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6398528/pexels-photo-6398528.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17189033/pexels-photo-17189033.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37555289/pexels-photo-37555289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20458600/pexels-photo-20458600.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18752879/pexels-photo-18752879.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17046790/pexels-photo-17046790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16601476/pexels-photo-16601476.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7885473/pexels-photo-7885473.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39625401/pexels-photo-39625401.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31026799/pexels-photo-31026799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16853020/pexels-photo-16853020.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41197115/pexels-photo-41197115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27631751/pexels-photo-27631751.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37150070/pexels-photo-37150070.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17249499/pexels-photo-17249499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3720778/pexels-photo-3720778.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32668275/pexels-photo-32668275.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10033363/pexels-photo-10033363.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35729135/pexels-photo-35729135.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36093732/pexels-photo-36093732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33634005/pexels-photo-33634005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/24206115/pexels-photo-24206115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20368142/pexels-photo-20368142.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36099787/pexels-photo-36099787.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/248193/pexels-photo-248193.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33737665/pexels-photo-33737665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40703263/pexels-photo-40703263.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6398418/pexels-photo-6398418.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6432802/pexels-photo-6432802.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37662179/pexels-photo-37662179.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37678949/pexels-photo-37678949.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36099777/pexels-photo-36099777.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16062009/pexels-photo-16062009.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36665344/pexels-photo-36665344.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12665340/pexels-photo-12665340.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9097414/pexels-photo-9097414.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4070403/pexels-photo-4070403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37419649/pexels-photo-37419649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1671016/pexels-photo-1671016.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8832262/pexels-photo-8832262.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10834122/pexels-photo-10834122.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35309866/pexels-photo-35309866.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15616180/pexels-photo-15616180.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31251945/pexels-photo-31251945.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13022953/pexels-photo-13022953.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4538276/pexels-photo-4538276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26605624/pexels-photo-26605624.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1055234/pexels-photo-1055234.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34342023/pexels-photo-34342023.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8189106/pexels-photo-8189106.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30525643/pexels-photo-30525643.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5302808/pexels-photo-5302808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3090832/pexels-photo-3090832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10215352/pexels-photo-10215352.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36713870/pexels-photo-36713870.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37150068/pexels-photo-37150068.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4547728/pexels-photo-4547728.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19851265/pexels-photo-19851265.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40322336/pexels-photo-40322336.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4588829/pexels-photo-4588829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12568128/pexels-photo-12568128.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "74ce20af20",
     "kind": "short",
     "channel": "Channel3",
