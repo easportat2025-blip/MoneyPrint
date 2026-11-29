@@ -1,5 +1,168 @@
 [
   {
+    "id": "fda16bda5d",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao nhai kẹo cao su liên tục âm thầm hại dạ dày?",
+    "idea": {
+      "title": "Tại sao nhai kẹo cao su liên tục âm thầm hại dạ dày?",
+      "hook": "Bạn tưởng nhai kẹo cao su giúp sạch miệng và tỉnh táo, nhưng dạ dày bạn lại đang bị đánh lừa để tự tàn phá chính nó.",
+      "beats": [
+        "Khi bạn nhai, não phát tín hiệu báo rằng thức ăn sắp xuống, kích thích dạ dày tiết ra lượng lớn axit dịch vị.",
+        "Vì không có thức ăn thật để tiêu hóa, lượng axit thừa này bắt đầu bào mòn lớp niêm mạc bảo vệ dạ dày.",
+        "Thói quen này kéo dài dễ dẫn đến viêm loét dạ dày, trào ngược axit và cảm giác ợ chua dai dẳng.",
+        "Không chỉ vậy, việc nuốt liên tục không khí thừa khi nhai kẹo còn làm bụng bạn luôn trong trạng thái phình to, đầy hơi."
+      ],
+      "keywords": [
+        "chewing gum stomach acid",
+        "human digestive system animation",
+        "acid reflux stomach illustration",
+        "brain signaling stomach icon",
+        "bloated stomach graphic"
+      ],
+      "tags": [
+        "nhai kẹo cao su",
+        "dạ dày",
+        "sức khỏe đời sống",
+        "thói quen hại sức khỏe",
+        "mẹo sống khỏe",
+        "channel3"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Bạn tưởng nhai kẹo cao su giúp sạch miệng, nhưng dạ dày đang tự tàn phá.",
+        "search": "3d animation chewing gum in mouth close up",
+        "caption": "Nhai kẹo cao su tàn phá dạ dày bạn?"
+      },
+      {
+        "narration": "Khi bạn nhai liên tục, não bộ bị đánh lừa rằng thức ăn sắp sửa được đưa xuống.",
+        "search": "brain signaling stomach icon motion graphics",
+        "caption": "Não bộ bị đánh lừa như thế nào?"
+      },
+      {
+        "narration": "Tín hiệu này kích thích dạ dày lập tức tiết ra một lượng lớn axit dịch vị.",
+        "search": "human digestive system animation stomach acid",
+        "caption": "Dạ dày tiết ra lượng lớn axit"
+      },
+      {
+        "narration": "Nhưng hoàn toàn không có thức ăn thật nào được nuốt xuống để tiêu hóa cả.",
+        "search": "empty stomach 3d render isometric",
+        "caption": "Hoàn toàn không có thức ăn thật"
+      },
+      {
+        "narration": "Lượng axit dư thừa không có việc gì làm bắt đầu quay sang bào mòn chính niêm mạc dạ dày.",
+        "search": "acid reflux stomach illustration 3d",
+        "caption": "Axi t tự bào mòn niêm mạc"
+      },
+      {
+        "narration": "Thói quen tưởng vô hại này kéo dài sẽ dẫn đến viêm loét và trào ngược axit.",
+        "search": "stomach pain medical animation loop",
+        "caption": "Nguy cơ viêm loét dạ dày"
+      },
+      {
+        "narration": "Không những thế, việc nuốt liên tục không khí thừa còn khiến bụng bạn luôn đầy hơi.",
+        "search": "bloated stomach graphic animation",
+        "caption": "Nuốt không khí gây đầy bụng"
+      },
+      {
+        "narration": "Cảm giác ợ chua dai dẳng sẽ đeo bám bạn suốt cả ngày dài làm việc.",
+        "search": "person having acid reflux chest pain cartoon",
+        "caption": "Ợ chua dai dẳng mỗi ngày"
+      },
+      {
+        "narration": "Thói quen này kéo dài dễ dẫn đến viêm loét dạ dày và trào ngược axit.",
+        "search": "3d animation acid reflux stomach illustration",
+        "caption": "Nguy cơ viêm loét dạ dày và trào ngược"
+      },
+      {
+        "narration": "Cảm giác ợ chua dai dẳng sẽ đeo bám bạn suốt cả ngày dài làm việc.",
+        "search": "human digestive system animation burning throat",
+        "caption": "Ợ chua dai dẳng ảnh hưởng công việc"
+      },
+      {
+        "narration": "Không chỉ vậy, việc nuốt liên tục không khí thừa còn làm bụng bạn luôn trong trạng thái phình to, đầy hơi.",
+        "search": "bloated stomach graphic cartoon animation",
+        "caption": "Nuốt không khí gây đầy hơi phình bụng"
+      },
+      {
+        "narration": "Bộ não của bạn bị đánh lừa liên tục, tiết ra axit vô ích tàn phá chính cơ thể mình.",
+        "search": "brain signaling stomach icon motion graphics handheld",
+        "caption": "Não bộ bị đánh lừa tiết axit vô ích"
+      },
+      {
+        "narration": "Hãy dừng ngay việc nhai kẹo liên tục để bảo vệ lớp niêm mạc dạ dày khỏe mạnh mỗi ngày.",
+        "search": "healthy human stomach 3d render loop animation",
+        "caption": "Dừng nhai kẹo liên tục để bảo vệ dạ dày"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T22:14:38.353306+00:00",
+    "updated_at": "2026-11-29T22:18:22.614219+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-11-29T22:15:42.492801+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "531 chars (cat 49 de vua 55s)",
+        "at": "2026-11-29T22:16:56.327331+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "35.1s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-11-29T22:17:13.955625+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T22:17:14.835442+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-11-29T22:17:28.260236+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-11-29T22:17:28.293946+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 35.1s 43086069 bytes",
+        "at": "2026-11-29T22:18:22.440288+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T22:18:22.614201+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/38665539/16423718_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/7280674/7280674-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/9668541/9668541-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/16561467/16561467-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15283131/15283131-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/35012151/14832323_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/39373173/16762114_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6801310/6801310-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/9667671/9667671-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/5839080/5839080-hd_1080_1920_24fps.mp4",
+      "https://videos.pexels.com/video-files/5809647/5809647-hd_1080_1920_24fps.mp4",
+      "https://videos.pexels.com/video-files/9666938/9666938-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/15283173/15283173-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "74001dd270",
     "kind": "long",
     "channel": "seigh",
