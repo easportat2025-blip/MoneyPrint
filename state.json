@@ -1,5 +1,162 @@
 [
   {
+    "id": "4bc820f80e",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Desert Queen Who Defied Rome and Lost Everything",
+    "idea": {
+      "title": "The Desert Queen Who Defied Rome and Lost Everything",
+      "hook": "Queen Zenobia built a vast Syrian empire right under Rome’s nose, but one fatal miscalculation transformed her golden crown into golden chains.",
+      "beats": [
+        "After her husband's suspicious assassination, Zenobia seized control of Palmyra and swiftly conquered Roman Egypt.",
+        "Taking advantage of Rome's internal chaos, she declared full independence and named her son Emperor.",
+        "Emperor Aurelian marched east, crushed her forces in two bloody battles, and placed Palmyra under siege.",
+        "Zenobia attempted a desperate escape on a swift camel toward Persia but was captured at the Euphrates River.",
+        "She was paraded through the streets of Rome bound in heavy golden chains, watching her empire vanish forever."
+      ],
+      "keywords": [
+        "Queen Zenobia",
+        "Palmyra Empire",
+        "Emperor Aurelian",
+        "Roman battle",
+        "ancient portrait painting"
+      ],
+      "tags": [
+        "history",
+        "romanempire",
+        "ancienthistory",
+        "queenzenobia",
+        "documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "How did one Syrian queen conquer Rome's richest province?",
+        "search": "Queen Zenobia portrait painting ancient Syria",
+        "caption": "How did one queen conquer Rome’s richest province?"
+      },
+      {
+        "narration": "In 267 AD, following the assassination of her husband Odaenathus, Queen Zenobia seized control of Palmyra.",
+        "search": "Palmyra ancient ruins oil painting 3rd century",
+        "caption": "In 267 AD, Queen Zenobia seized control of Palmyra."
+      },
+      {
+        "narration": "Exploiting Rome's internal crisis, Zenobia launched a sudden invasion of Roman Egypt in 270 AD.",
+        "search": "Ancient Roman Egypt battle oil painting",
+        "caption": "In 270 AD, Palmyrene forces invaded Roman Egypt."
+      },
+      {
+        "narration": "She severed ties with Rome, minting coins that declared her son Vaballathus emperor.",
+        "search": "Queen Zenobia ancient coin portrait silver",
+        "caption": "Zenobia minted coins declaring her son emperor."
+      },
+      {
+        "narration": "In 272 AD, Roman Emperor Aurelian marched east to crush the rebel empire.",
+        "search": "Emperor Aurelian marble bust statue Roman",
+        "caption": "Emperor Aurelian marched east in 272 AD."
+      },
+      {
+        "narration": "Aurelian defeated Zenobia's heavy cavalry at Emesa, trapping her forces inside Palmyra.",
+        "search": "Roman cavalry battle historical engraving",
+        "caption": "Defeated in battle, Palmyra was placed under siege."
+      },
+      {
+        "narration": "Fleeing on a swift camel toward Persia, Zenobia was captured at the Euphrates River.",
+        "search": "Ancient camel rider desert painting",
+        "caption": "Zenobia was captured fleeing toward the Euphrates."
+      },
+      {
+        "narration": "In 274 AD, the defeated queen was paraded through Rome bound in golden chains.",
+        "search": "Zenobia in chains triumph of Aurelian painting",
+        "caption": "In 274 AD, Zenobia was paraded through Rome."
+      },
+      {
+        "narration": "Emperor Aurelian spared Zenobia's life, but when Palmyra rebelled again in 273 AD, Roman legions razed the wealthy trading hub to ruins.",
+        "search": "palmyra ruins syria oil painting",
+        "caption": "Roman legions destroyed Palmyra in 273 AD following a second revolt."
+      },
+      {
+        "narration": "Stripped of her empire, Zenobia spent her final years exiled in a villa at Tibur, integrated into Roman aristocracy.",
+        "search": "queen zenobia in captivity oil painting",
+        "caption": "Zenobia lived out her final years in a villa near Rome."
+      },
+      {
+        "narration": "Though her golden crown turned to chains, the Syrian queen who challenged Rome remains an enduring icon of ancient royal ambition.",
+        "search": "queen zenobia palmyrenian coin silver",
+        "caption": "The Syrian queen remains a legendary symbol of defiance against Rome."
+      },
+      {
+        "narration": "One Syrian queen almost broke the Roman Empire forever.",
+        "search": "Queen Zenobia portrait painting",
+        "caption": "One queen almost broke the Roman Empire forever."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T03:08:46.898461+00:00",
+    "updated_at": "2026-11-29T03:11:13.794832+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-29T03:09:08.930190+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "403 chars (cat 145 de vua 55s)",
+        "at": "2026-11-29T03:09:21.599188+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "27.0s en-US-GuyNeural 5 cau",
+        "at": "2026-11-29T03:09:25.605660+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T03:09:26.348347+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-29T03:10:31.910513+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T03:10:31.944756+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 27.1s 15592874 bytes",
+        "at": "2026-11-29T03:11:13.581300+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T03:11:13.794819+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/18934673/pexels-photo-18934673.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39019730/pexels-photo-39019730.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34275849/pexels-photo-34275849.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29057028/pexels-photo-29057028.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31466235/pexels-photo-31466235.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16135118/pexels-photo-16135118.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35549789/pexels-photo-35549789.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36595934/pexels-photo-36595934.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34642759/pexels-photo-34642759.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39238586/pexels-photo-39238586.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38933861/pexels-photo-38933861.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6639567/pexels-photo-6639567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "53f4d427ec",
     "kind": "short",
     "channel": "Channel2",
