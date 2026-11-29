@@ -1,5 +1,161 @@
 [
   {
+    "id": "53f4d427ec",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman emperor who executed his own son for a stolen kiss",
+    "idea": {
+      "title": "The Roman emperor who executed his own son for a stolen kiss",
+      "hook": "Titus Manlius was Rome's greatest hero. Until his own son won a battle against orders—and paid with his life.",
+      "beats": [
+        "In 340 BC, Rome faced a deadly revolt by the Latins, prompting strict military laws.",
+        "The consul's son, young Titus, was openly challenged by an enemy commander in single combat and won.",
+        "Instead of celebrating, the father strictly enforced the law: disobedience to military orders meant execution.",
+        "In front of the entire Roman army, the hero father ordered his own son beheaded to preserve discipline."
+      ],
+      "keywords": [
+        "ancient roman sculpture",
+        "roman military general portrait",
+        "classical painting execution",
+        "ancient rome soldiers art",
+        "roman consul bust"
+      ],
+      "tags": [
+        "ancientrome",
+        "romanhistory",
+        "historyfacts",
+        "documentary",
+        "historicalfigures"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "A Roman general executed his own son for winning a battle.",
+        "search": "roman general bust statue close up",
+        "caption": "Executed for winning a battle"
+      },
+      {
+        "narration": "In 340 BC, this extreme sentence set the standard for brutal Roman discipline.",
+        "search": "ancient roman military battle oil painting",
+        "caption": "The brutal standard of Roman discipline"
+      },
+      {
+        "narration": "During the Latin War, Consul Titus Manlius Torquatus took command of the Roman legions in central Italy.",
+        "search": "titus manlius torquatus portrait engraving",
+        "caption": "Latin War, 340 BC"
+      },
+      {
+        "narration": "Facing a dangerous rebellion, Manlius issued a strict order: no soldier was to engage the enemy outside the formation.",
+        "search": "ancient roman soldiers armor relief sculpture",
+        "caption": "Strict ban on single combat"
+      },
+      {
+        "narration": "His son, young Titus Manlius, was scouting enemy lines when a Latin commander taunted him into single combat.",
+        "search": "roman cavalry commander oil painting",
+        "caption": "A deadly enemy challenge"
+      },
+      {
+        "narration": "Unable to resist defending his honor, young Titus killed the enemy leader and proudly brought the spoils back to camp.",
+        "search": "classical painting roman warrior victory",
+        "caption": "Victorious, yet disobedient"
+      },
+      {
+        "narration": "Instead of celebrating the young hero, Consul Manlius immediately summoned the entire legion to assemble.",
+        "search": "roman consul tribunal illustration painting",
+        "caption": "The Consul calls the tribunal"
+      },
+      {
+        "narration": "The consul declared that military order depended on absolute obedience, even if it cost his own blood.",
+        "search": "manlius torquatus executing son classical painting",
+        "caption": "Law over fatherly love"
+      },
+      {
+        "narration": "In 340 BC, despite his soldiers' desperate pleas for mercy, Consul Manlius ordered the lictors to bind his victorious son to the execution stake.",
+        "search": "titus manlius torquatus execution classical painting",
+        "caption": "Desperate pleas could not stay the consul's order."
+      },
+      {
+        "narration": "Before the stunned Roman army, the axe fell, executing the young officer for winning an unsanctioned duel.",
+        "search": "ancient roman lictor execution classical engraving",
+        "caption": "The hero son was publicly executed."
+      },
+      {
+        "narration": "The bloody act secured victory in the Latin War and gave birth to Manlian discipline—the ruthless law that forged the Roman Empire.",
+        "search": "consul titus manlius torquatus marble bust statue",
+        "caption": "Manlian discipline forged the Roman Empire."
+      },
+      {
+        "narration": "Titus Manlius was Rome's greatest hero. Until his own son won a battle against orders—and paid with his life.",
+        "search": "ancient roman sculpture marble bust museum lighting",
+        "caption": "Rome's greatest hero faced an unthinkable choice."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T00:54:07.561125+00:00",
+    "updated_at": "2026-11-29T00:56:51.890163+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-29T00:54:42.700520+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "352 chars (cat 163 de vua 55s)",
+        "at": "2026-11-29T00:55:14.338179+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "22.2s en-US-GuyNeural 4 cau",
+        "at": "2026-11-29T00:55:16.202112+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T00:55:17.038642+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-29T00:56:08.380450+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T00:56:08.422315+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 22.3s 16877434 bytes",
+        "at": "2026-11-29T00:56:51.686225+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T00:56:51.890150+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/20529526/pexels-photo-20529526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35709009/pexels-photo-35709009.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10386003/pexels-photo-10386003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13269289/pexels-photo-13269289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34902535/pexels-photo-34902535.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32875103/pexels-photo-32875103.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17063148/pexels-photo-17063148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31453504/pexels-photo-31453504.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35739484/pexels-photo-35739484.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37844692/pexels-photo-37844692.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/24951762/pexels-photo-24951762.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36149923/pexels-photo-36149923.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "ce4701315f",
     "kind": "short",
     "channel": "Channel2",
