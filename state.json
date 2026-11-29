@@ -1,5 +1,161 @@
 [
   {
+    "id": "77328b52a2",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a Fake Clock Trick Killed Emperor Domitian",
+    "idea": {
+      "title": "How a Fake Clock Trick Killed Emperor Domitian",
+      "hook": "Roman Emperor Domitian knew the exact hour he was prophesied to die, but a single lie about the time walked him straight into his assassins.",
+      "beats": [
+        "Astrologers warned Emperor Domitian that he would be murdered precisely at the fifth hour of the day.",
+        "Terrified of the prediction, he locked himself inside his bedchamber every day until the fatal hour passed.",
+        "His corrupt servants lied to him, claiming it was already the sixth hour and the danger had passed.",
+        "Relieved, Domitian stepped out to prepare for his bath, only for his servants to draw daggers and stab him."
+      ],
+      "keywords": [
+        "Emperor Domitian bust",
+        "ancient Roman palace engraving",
+        "Roman dagger illustration",
+        "ancient Rome map",
+        "Roman senators painting"
+      ],
+      "tags": [
+        "#history",
+        "#rome",
+        "#ancienthistory",
+        "#documentary",
+        "#shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "A single lied-about hour destroyed Rome's most paranoid emperor.",
+        "search": "emperor domitian bust statue close up",
+        "caption": "A fake clock reading brought down a Roman emperor in 96 AD."
+      },
+      {
+        "narration": "In September 96 AD, Emperor Domitian governed the Roman Empire under constant dread of betrayal.",
+        "search": "ancient roman palace engraving",
+        "caption": "Domitian ruled the Roman Empire under constant threat of conspiracy."
+      },
+      {
+        "narration": "Astrologers had repeatedly warned him that he was fated to die precisely at the fifth hour.",
+        "search": "ancient rome map engraving 18th century",
+        "caption": "Astrologers foretold Domitian would die precisely at the fifth hour."
+      },
+      {
+        "narration": "Consumed by fear, Domitian locked himself inside his bedchamber every morning until the hour elapsed.",
+        "search": "roman emperor bedchamber oil painting",
+        "caption": "Terrified, the emperor hid in his chamber until the hour passed."
+      },
+      {
+        "narration": "Members of his palace staff, conspiring with hostile Roman senators, realized they could exploit his routine.",
+        "search": "roman senators painting historical illustration",
+        "caption": "Corrupt court servants collaborated with senators to orchestrate a trap."
+      },
+      {
+        "narration": "On September 18, a servant falsely announced that the fifth hour was over and the sixth had begun.",
+        "search": "ancient roman sundial engraving",
+        "caption": "A servant falsely claimed the fatal fifth hour had already passed."
+      },
+      {
+        "narration": "Believing the dangerous astrological window was safely past, Domitian unbolted his heavy chamber doors.",
+        "search": "ancient roman doorway illustration",
+        "caption": "Relieved, Domitian stepped out of his locked room to prepare."
+      },
+      {
+        "narration": "The conspirators immediately ambushed Domitian with concealed daggers, ending the Flavian dynasty.",
+        "search": "roman dagger illustration ancient weapon",
+        "caption": "Assassins drew daggers, ending Domitian's life and the Flavian dynasty."
+      },
+      {
+        "narration": "On September 18, 96 AD, conspirators stabbed forty-four-year-old Domitian seven times inside his private Palatine bedchamber.",
+        "search": "ancient roman dagger illustration",
+        "caption": "September 18, 96 AD: Domitian assassinated inside his palace"
+      },
+      {
+        "narration": "Following his death, the Roman Senate immediately declared damnatio memoriae, tearing down his statues and erasing his name from public monuments.",
+        "search": "roman senators oil painting",
+        "caption": "The Senate erased Domitian's legacy from public record"
+      },
+      {
+        "narration": "The tyrant spent years dreading the fifth hour, only to be walked straight to his execution by a single lie about the time.",
+        "search": "emperor domitian marble bust statue",
+        "caption": "A lie about the time killed Rome's paranoid emperor"
+      },
+      {
+        "narration": "A false clock killed Roman Emperor Domitian in 96 AD.",
+        "search": "Emperor Domitian marble bust statue portrait",
+        "caption": "A fake time killed Roman Emperor Domitian in 96 AD."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T08:31:25.733878+00:00",
+    "updated_at": "2026-11-29T08:42:21.525829+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-29T08:39:23.506027+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "390 chars (cat 204 de vua 55s)",
+        "at": "2026-11-29T08:39:58.189688+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.8s en-US-GuyNeural 6 cau",
+        "at": "2026-11-29T08:40:01.453115+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T08:40:02.424624+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-29T08:41:29.182082+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T08:41:29.229219+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.8s 14779210 bytes",
+        "at": "2026-11-29T08:42:21.235852+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T08:42:21.525801+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/7907208/pexels-photo-7907208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31412670/pexels-photo-31412670.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/21550391/pexels-photo-21550391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31561949/pexels-photo-31561949.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7881612/pexels-photo-7881612.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14203567/pexels-photo-14203567.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38806576/pexels-photo-38806576.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11731108/pexels-photo-11731108.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33757813/pexels-photo-33757813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15895421/pexels-photo-15895421.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38237021/pexels-photo-38237021.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14146717/pexels-photo-14146717.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "1096863d81",
     "kind": "short",
     "channel": "Channel3",
