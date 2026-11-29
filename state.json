@@ -1,5 +1,167 @@
 [
   {
+    "id": "6defa24c65",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Mắt bạn thực sự nhìn thấy gì khi nhìn vào không gian sâu?",
+    "idea": {
+      "title": "Mắt bạn thực sự nhìn thấy gì khi nhìn vào không gian sâu?",
+      "hook": "Mỗi lần bạn ngước lên nhìn các vì sao lấp lánh ban đêm, bạn đang thực chất làm một việc phi thời gian: nhìn thấy quá khứ.",
+      "beats": [
+        "Ánh sáng không di chuyển tức thời mà có tốc độ giới hạn, dù nó là thứ nhanh nhất trong vũ trụ.",
+        "Ánh sáng từ ngôi sao gần nhất bạn thấy đã mất hơn 4 năm để bay được đến võng mạc mắt bạn.",
+        "Có những vì sao bạn nhìn thấy trên bầu trời tối nay thực ra đã chết từ hàng triệu năm trước.",
+        "Mắt bạn không chỉ nhìn không gian, bạn đang nhìn vào lịch sử cổ đại của vũ trụ."
+      ],
+      "keywords": [
+        "looking at stars animation",
+        "speed of light space concept",
+        "deep field telescope view",
+        "galaxy cluster background",
+        "starlight traveling through space"
+      ],
+      "tags": [
+        "Channel3",
+        "khoa học vũ trụ",
+        "nhìn về quá khứ",
+        "sự thật bất ngờ",
+        "thiên văn học"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Mắt bạn đang nhìn thấy quá khứ mỗi lần nhìn vào gương buổi sáng.",
+        "search": "3d animation human face looking in mirror reflection close up",
+        "caption": "Mắt bạn đang nhìn thấy quá khứ trong gương."
+      },
+      {
+        "narration": "Ánh sáng phản chiếu từ khuôn mặt bạn không di chuyển tức thời mà mất một khoảng thời gian cực ngắn.",
+        "search": "motion graphics light beam traveling from mirror to eye detail",
+        "caption": "Ánh sáng mất thời gian để truyền đi."
+      },
+      {
+        "narration": "Thực chất bạn đang thấy hình ảnh của chính mình từ một phần tỷ giây trước.",
+        "search": "isometric render digital clock ticking milliseconds fast loop",
+        "caption": "Thấy chính mình từ phần tỷ giây trước."
+      },
+      {
+        "narration": "Mắt con người không nhận thức được độ trễ cực nhỏ này vì não bộ tự động bù đắp.",
+        "search": "explainer animation human brain processing visual signal 3d",
+        "caption": "Não bộ tự động lừa dối thị giác."
+      },
+      {
+        "narration": "Khi bạn nhìn chiếc điện thoại trên tay, hình ảnh bạn thấy thực ra đã cũ hơn bạn tưởng.",
+        "search": "cartoony 3d person looking at smartphone screen glowing face",
+        "caption": "Nhìn màn hình điện thoại thực ra là quá khứ."
+      },
+      {
+        "narration": "Ánh sáng xanh từ màn hình phải vượt qua khoảng cách nhỏ trước khi chạm tới võng mạc.",
+        "search": "3d animation light waves bouncing off phone screen to eyes",
+        "caption": "Ánh sáng màn hình bay đến mắt."
+      },
+      {
+        "narration": "Bộ não con người luôn sống ở quá khứ khoảng 100 mili-giây so với hiện tại.",
+        "search": "loop animation neon clock spinning backwards fast speed",
+        "caption": "Bộ não luôn sống chậm hơn thực tế."
+      },
+      {
+        "narration": "Mắt bạn không bao giờ thực sự nhìn thấy được giây phút hiện tại đang xảy ra.",
+        "search": "motion graphics abstract time flowing past human silhouette",
+        "caption": "Không bao giờ nhìn thấy hiện tại."
+      },
+      {
+        "narration": "Khoảng cách từ mắt đến ngón tay mất một phần nghìn giây để tín hiệu truyền về não bộ.",
+        "search": "3d animation nguyen nhieu tay cham dien thoai",
+        "caption": "Chạm ngón tay lên màn hình điện thoại"
+      },
+      {
+        "narration": "Đó là lý do thế giới bạn đang trải nghiệm thực chất là một đoạn phim phát lại vô cùng ngắn.",
+        "search": "motion graphics do truyen tin hieu trong nao nguoi",
+        "caption": "Não bộ xử lý thông tin chuyển động"
+      },
+      {
+        "narration": "Khi bạn nhìn vào gương nhà tắm, hình ảnh phản chiếu cũng không phải là bạn của khoảnh khắc này.",
+        "search": "isometric render nguoi dung truoc guong nha tam",
+        "caption": "Nhìn hình ảnh phản chiếu trong gương"
+      },
+      {
+        "narration": "Ánh sáng phải dội từ mặt bạn ra gương rồi bay ngược lại mắt, tạo ra độ trễ rất nhỏ.",
+        "search": "explainer animation duong di cua anh sang phan chieu",
+        "caption": "Ánh sáng mất thời gian để phản chiếu"
+      },
+      {
+        "narration": "Thực tế, bạn chẳng bao giờ chạm hay nhìn thấy hiện tại; cơ thể bạn luôn sống trong quá khứ.",
+        "search": "cartoony 3d dong ho dem nguoc thoi gian tro lai",
+        "caption": "Toàn bộ cơ thể luôn sống trong quá khứ"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T13:52:38.920417+00:00",
+    "updated_at": "2026-11-29T13:56:33.640050+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-11-29T13:54:08.753629+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "524 chars",
+        "at": "2026-11-29T13:54:42.227518+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "33.4s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-11-29T13:55:09.422261+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T13:55:10.575250+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-11-29T13:55:22.838017+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: motion-first-frame, first-word-instant",
+        "at": "2026-11-29T13:55:22.885515+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 33.4s 27313659 bytes",
+        "at": "2026-11-29T13:56:33.431008+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T13:56:33.640029+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/6278929/6278929-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/39458386/16805855_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/16456775/16456775-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15283219/15283219-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/8165887/8165887-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/39620135/16888314_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/37652863/15961210_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/5647338/5647338-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/38410498/16310019_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/5217251/5217251-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6693709/6693709-uhd_1440_2732_30fps.mp4",
+      "https://videos.pexels.com/video-files/28115370/12303852_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/16456768/16456768-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "954b7bb5d6",
     "kind": "short",
     "channel": "Channel2",
