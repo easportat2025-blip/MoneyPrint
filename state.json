@@ -1,5 +1,161 @@
 [
   {
+    "id": "954b7bb5d6",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Emperor Whose Skull Became a Silver Wine Cup",
+    "idea": {
+      "title": "The Emperor Whose Skull Became a Silver Wine Cup",
+      "hook": "Emperor Nikephoros I rejected peace to conquer Bulgaria, but his arrogance ended with his skull turned into a silver drinking cup.",
+      "beats": [
+        "In 811 AD, Byzantine Emperor Nikephoros rejected Bulgarian peace offers and burned their capital.",
+        "Trapped in a narrow mountain pass during their retreat, the Byzantine army was completely ambushed.",
+        "Khan Krum decapitated Nikephoros, lined his skull with silver, and used it to toast his generals.",
+        "The terrifying defeat shattered Byzantium's power in the Balkans for generations."
+      ],
+      "keywords": [
+        "Byzantine emperor painting",
+        "Khan Krum portrait",
+        "medieval battle engraving",
+        "Bulgarian empire map",
+        "silver drinking cup vintage illustration"
+      ],
+      "tags": [
+        "ByzantineHistory",
+        "MedievalHistory",
+        "HistoryFacts",
+        "KhanKrum",
+        "Shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Can an emperor's skull become his enemy's wine goblet?",
+        "search": "silver drinking cup vintage illustration",
+        "caption": "The emperor whose skull became a wine cup"
+      },
+      {
+        "narration": "In July 811 AD, Byzantine Emperor Nikephoros the First launched a massive invasion to crush Bulgaria.",
+        "search": "Byzantine Emperor Nikephoros I portrait painting",
+        "caption": "July 811 AD: Emperor Nikephoros I invades Bulgaria"
+      },
+      {
+        "narration": "Khan Krum of Bulgaria repeatedly offered peace, but Nikephoros rejected every proposal and advanced.",
+        "search": "Khan Krum portrait engraving",
+        "caption": "Khan Krum's peace offer is arrogantly rejected"
+      },
+      {
+        "narration": "The imperial army captured and burned the Bulgarian capital of Pliska, destroying the royal palace.",
+        "search": "medieval battle city burning manuscript illumination",
+        "caption": "The Byzantines burn the Bulgarian capital of Pliska"
+      },
+      {
+        "narration": "Overconfident in victory, Nikephoros pursued the retreating Bulgarians directly into the Balkan Mountains.",
+        "search": "ninth century Bulgarian empire map engraving",
+        "caption": "Nikephoros pursues the enemy into narrow mountain passes"
+      },
+      {
+        "narration": "Khan Krum set a deadly trap, blocking both ends of the narrow Vrbitsa Pass with wooden palisades.",
+        "search": "medieval mountain pass trap engraving",
+        "caption": "Khan Krum traps the imperial army inside Vrbitsa Pass"
+      },
+      {
+        "narration": "Trapped inside the steep gorge, panic gripped the enclosed Byzantine forces as night fell.",
+        "search": "medieval military ambush night battle manuscript",
+        "caption": "Panic spreads among trapped Byzantine soldiers at night"
+      },
+      {
+        "narration": "At dawn on July 26, Bulgarian warriors charged down the cliffs into the helpless ranks.",
+        "search": "medieval battle massacre manuscript illustration",
+        "caption": "July 26, 811 AD: The fatal slaughter begins"
+      },
+      {
+        "narration": "Emperor Nikephoros I was cut down in the chaotic slaughter alongside his highest commanders on July 26, 811 AD.",
+        "search": "byzantine emperor nikephoros battle death medieval manuscript illumination",
+        "caption": "Emperor Nikephoros I died in the massacre on July 26, 811."
+      },
+      {
+        "narration": "Khan Krum decapitated the fallen ruler, lining Nikephoros's skull with silver to serve as a trophy cup for his generals.",
+        "search": "khan krum drinking from silver skull cup engraving",
+        "caption": "Khan Krum turned the emperor's skull into a silver drinking cup."
+      },
+      {
+        "narration": "The annihilation shattered Byzantine dominance in the Balkans for generations, serving as history's ultimate warning against imperial arrogance.",
+        "search": "medieval bulgarian empire historical map engraving",
+        "caption": "The catastrophic defeat broke Byzantine control over the Balkans for generations."
+      },
+      {
+        "narration": "A Byzantine emperor’s skull became his enemy's wine cup.",
+        "search": "silver drinking cup vintage illustration",
+        "caption": "A skull became a emperor's wine cup"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-29T12:19:27.674135+00:00",
+    "updated_at": "2026-11-29T12:22:24.037146+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-29T12:19:52.303928+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "416 chars (cat 163 de vua 55s)",
+        "at": "2026-11-29T12:20:02.485402+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "27.9s en-US-GuyNeural 6 cau",
+        "at": "2026-11-29T12:20:05.615775+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-29T12:20:06.340557+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-29T12:21:46.390998+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-29T12:21:46.422945+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 28.0s 18151280 bytes",
+        "at": "2026-11-29T12:22:23.855920+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-29T12:22:24.037131+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/8971499/pexels-photo-8971499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29820391/pexels-photo-29820391.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13922244/pexels-photo-13922244.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15983906/pexels-photo-15983906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14738436/pexels-photo-14738436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9674284/pexels-photo-9674284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34958015/pexels-photo-34958015.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41287574/pexels-photo-41287574.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30459568/pexels-photo-30459568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/897003/pexels-photo-897003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16283124/pexels-photo-16283124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/24818933/pexels-photo-24818933.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "77328b52a2",
     "kind": "short",
     "channel": "Channel2",
