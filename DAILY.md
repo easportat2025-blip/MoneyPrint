@@ -1,4 +1,4 @@
-# Daily ping 28/11/2026
+# Daily ping 29/11/2026
 
 _Refresh that bai - dung so lieu cu ngay 2026-10-24._
 
@@ -8,20 +8,16 @@ Total views (all tracked): **93105** (+5513 vs snapshot truoc)
 
 ## Video moi (0)
 
-## Fail (4)
-- Tại sao bạn luôn bị nghẹt đúng 1 bên mũi mà không biết? :: token refresh failed: 400 {
+## Fail (3)
+- Tại sao lướt điện thoại trên xe bus làm bạn thấy buồn n :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- The Roman emperor who married a gladiator :: token refresh failed: 400 {
+- The Desert Queen Who Defied Rome and Lost Everything :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- How Rome Betrayed Its Greatest Conqueror :: token refresh failed: 400 {
-  "error": "invalid_grant",
-  "error_description": "Bad Request"
-}
-- Majorian: The Emperor Rome Betrayed to Its Ruin :: token refresh failed: 400 {
+- The Roman emperor who executed his own son for a stolen :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
