@@ -1,5 +1,167 @@
 [
   {
+    "id": "5fbf9b9c58",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Sự thật rợn người về áp suất vũ trụ hút cạn cơ thể bạn",
+    "idea": {
+      "title": "Sự thật rợn người về áp suất vũ trụ hút cạn cơ thể bạn",
+      "hook": "Bạn nghĩ chân không vũ trụ sẽ làm cơ thể bạn phát nổ ngay lập tức? Sự thật khoa học lại hoàn toàn ngược lại và ám ảnh hơn nhiều.",
+      "beats": [
+        "Khám phá điều gì thực sự xảy ra với chất lỏng trong cơ thể khi không có áp suất khí quyển.",
+        "Làn da con người co giãn đáng kinh ngạc, giữ cho cơ thể không bị tan rã trong không gian ngắn ngủi.",
+        "Nguyên nhân thực sự khiến sự sống tắt ngấm không phải do nổ tung mà là do ngạt thở hoàn toàn.",
+        "Cách không gian sâu thẳm biến một cơ thể sống thành một thực thể khô cằn vĩnh cửu."
+      ],
+      "keywords": [
+        "space vacuum human body",
+        "deep space animation",
+        "astronaut floating cosmos",
+        "science animation background",
+        "universe dark void"
+      ],
+      "tags": [
+        "channel3",
+        "khoahoc",
+        "vutru",
+        "suthat",
+        "khampha"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Chỉ mất đúng 15 giây để cơ thể bạn bắt đầu cạn kiệt toàn bộ nước bọt và nước mắt.",
+        "search": "3d animation human mouth dry tongue saliva",
+        "caption": "Nuốt cạn nước bọt trong miệng"
+      },
+      {
+        "narration": "Khi áp suất ngoài đột ngột biến mất, toàn bộ chất lỏng bên trong da sẽ sôi lên sùng sục.",
+        "search": "explainer animation boiling water bubbles microscopic",
+        "caption": "Chất lỏng trong người sôi lên"
+      },
+      {
+        "narration": "May mắn là lớp da người có độ đàn hồi siêu đẳng, giữ bạn không bị tung tóe ngay lập tức.",
+        "search": "motion graphics human skin elastic stretch macro",
+        "caption": "Lớp da co giãn giữ chặt cơ thể"
+      },
+      {
+        "narration": "Nhưng đừng vội mừng, cơ thể bạn sẽ nhanh chóng phồng rồ lên gấp đôi kích thước thật.",
+        "search": "3d animation human body balloon swelling up",
+        "caption": "Cơ thể phồng to gấp đôi"
+      },
+      {
+        "narration": "Tuy nhiên, nguyên nhân chính khiến bạn tử vong không phải là do phát nổ hay xé rách.",
+        "search": "isometric render lungs struggling to breathe dark",
+        "caption": "Phổi ngừng hoạt động hoàn toàn"
+      },
+      {
+        "narration": "Phổi của bạn sẽ bắt đầu hút ngược oxy ra ngoài thay vì hít vào như bình thường.",
+        "search": "3d animation chest breathing failure inside view",
+        "caption": "Oxy bị hút ngược ra ngoài"
+      },
+      {
+        "narration": "Chỉ sau hai phút ngắn ngủi, não bộ hoàn toàn cạn kiệt dưỡng khí và bạn lịm đi vĩnh viễn.",
+        "search": "motion graphics brain losing power dark fade",
+        "caption": "Não bộ mất hoàn toàn dưỡng khí"
+      },
+      {
+        "narration": "Nhiệt độ cực đoan sẽ nhanh chóng biến phần còn lại thành một khối đóng băng khô cằn.",
+        "search": "explainer animation ice crystal forming on skin",
+        "caption": "Biến thành khối đóng băng khô cằn"
+      },
+      {
+        "narration": "Nước trong cơ thể bắt đầu sôi lên ở nhiệt độ cơ thể do không còn áp suất không khí giữ lại.",
+        "search": "3d animation human body internal fluid boiling animation",
+        "caption": "Nuoc trong co the soi vi khong co ap suat"
+      },
+      {
+        "narration": "Lớp da đàn hồi đáng kinh ngạc căng phồng gấp đôi bình thường để giữ các cơ quan không văng ra ngoài.",
+        "search": "motion graphics human skin elasticity stretching effect",
+        "caption": "Lieu da co the giu cho co the khong tan ra"
+      },
+      {
+        "narration": "Tuy nhiên, bạn hoàn toàn không phát nổ như trong các bộ phim khoa học viễn tưởng thường chiếu.",
+        "search": "explainer animation astronaut spacesuit floating in dark void",
+        "caption": "Su that la ban khong he phat no nhu phim"
+      },
+      {
+        "narration": "Nguyên nhân thực sự cướp đi mạng sống là do phổi bị hút cạn toàn bộ dưỡng khí chỉ trong tích tắc.",
+        "search": "isometric render lungs breathing oxygen depletion science",
+        "caption": "Phoi bi hut can sach duong khi lap tuc"
+      },
+      {
+        "narration": "Không gian sâu thẳm biến cơ thể sống thành một xác ướp khô cằn trôi dạt vĩnh viễn trong tĩnh lặng.",
+        "search": "loop animation mummified body floating in deep space cosmos",
+        "caption": "Bien co the thanh xac uop kho can vinh vien"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T16:23:24.707903+00:00",
+    "updated_at": "2026-11-30T16:26:51.444856+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-11-30T16:24:33.580322+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "466 chars (cat 536 de vua 55s)",
+        "at": "2026-11-30T16:25:08.162808+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "28.8s vi-VN-NamMinhNeural 6 cau",
+        "at": "2026-11-30T16:25:47.366848+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T16:25:48.187950+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-11-30T16:26:01.060628+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: motion-first-frame, first-word-instant",
+        "at": "2026-11-30T16:26:01.109359+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 28.8s 24712971 bytes",
+        "at": "2026-11-30T16:26:51.237396+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T16:26:51.444838+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/8731989/8731989-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/34631730/14677931_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7477515/7477515-uhd_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/8015067/8015067-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/34969813/14813404_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/8818317/8818317-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/9667669/9667669-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/6743124/6743124-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/34745269/14729595_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/34516349/14624276_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/7169902/7169902-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/7649293/7649293-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/39576931/16868648_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "00527fd009",
     "kind": "short",
     "channel": "Channel2",
