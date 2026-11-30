@@ -1,5 +1,161 @@
 [
   {
+    "id": "c72f5cdbf9",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The King Who Couldn't Poison Himself",
+    "idea": {
+      "title": "The King Who Couldn't Poison Himself",
+      "hook": "King Mithridates took micro-doses of poison for decades to prevent assassination, but when Roman legions breached his palace, his ultimate defense became a terrifying curse.",
+      "beats": [
+        "Fearing poisoned food, King Mithridates spent years swallowing tiny doses of deadly toxins to build immunity.",
+        "When Roman legions cornered him in 63 BC, he chose death over captured humiliation and drew his secret poison vial.",
+        "To his horror, his lifelong preparation worked too well—the deadly dose had zero effect on his body.",
+        "Desperate and trapped, he was forced to beg his own bodyguard to run him through with a sword."
+      ],
+      "keywords": [
+        "Mithridates bust",
+        "Roman legion attack engraving",
+        "ancient poison bottle painting",
+        "Roman empire map",
+        "gladius sword historical portrait"
+      ],
+      "tags": [
+        "history",
+        "ancientrome",
+        "mithridates",
+        "romanempire",
+        "historyfacts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "His ultimate defense against assassination became a terrifying death trap.",
+        "search": "Mithridates VI bust statue close-up",
+        "caption": "King Mithridates' legendary defense became his fatal curse."
+      },
+      {
+        "narration": "In 63 BC, King Mithridates VI of Pontus ruled a Mediterranean empire standing directly in Rome's path.",
+        "search": "ancient Pontus kingdom map engraving",
+        "caption": "In 63 BC, Mithridates VI challenged the Roman Republic."
+      },
+      {
+        "narration": "Obsessed with assassination, Mithridates spent decades consuming daily micro-doses of lethal toxins to build absolute immunity.",
+        "search": "ancient poison bottle painting",
+        "caption": "He consumed daily doses of toxins to build immunity."
+      },
+      {
+        "narration": "This practice, later named mithridatism, successfully shielded the king from dozens of deadly court plots.",
+        "search": "ancient Greek poison mixture illustration",
+        "caption": "The practice of mithridatism rendered political poison completely useless."
+      },
+      {
+        "narration": "When General Pompey's Roman legions finally breached his fortress walls, defeat was absolute.",
+        "search": "Roman legion attack battle engraving",
+        "caption": "Roman legions under Pompey breached the citadel walls."
+      },
+      {
+        "narration": "Refusing to be dragged through Rome in chains, Mithridates drew a secret vial of concentrated poison.",
+        "search": "ancient king with poison vial oil painting",
+        "caption": "Facing capture, Mithridates drew a deadly poison vial."
+      },
+      {
+        "narration": "He swallowed a dose powerful enough to kill a dozen men instantly and waited for death.",
+        "search": "dying king inside palace oil painting",
+        "caption": "He swallowed enough lethal toxin to kill a dozen men."
+      },
+      {
+        "narration": "Hours passed in silence, but his body refused to break—his lifelong preparation had worked too well.",
+        "search": "ancient Roman gladiator gladius sword portrait",
+        "caption": "To his horror, his immunity rendered the deadly dose powerless."
+      },
+      {
+        "narration": "As Roman soldiers smashed through the palace gates in 63 BC, Mithridates realized his greatest defense had become his ultimate curse.",
+        "search": "roman legion attack engraving",
+        "caption": "Trapped by his own ultimate immunity in 63 BC"
+      },
+      {
+        "narration": "Unable to perish by poison, the king turned to his bodyguard Bituitus and commanded him to pierce his heart with a sword.",
+        "search": "roman gladius sword antique engraving",
+        "caption": "He ordered his bodyguard to run him through"
+      },
+      {
+        "narration": "Mithridates VI died by the blade, leaving a legacy so profound that acquiring poison immunity is still called mithridatism today.",
+        "search": "Mithridates bust statue",
+        "caption": "His legendary defense gave birth to mithridatism"
+      },
+      {
+        "narration": "A king's poison defense became his terrifying downfall.",
+        "search": "Mithridates VI marble bust sculpture portrait",
+        "caption": "A king's poison defense became his downfall"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T01:42:05.962592+00:00",
+    "updated_at": "2026-11-30T01:46:15.856793+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-30T01:42:24.234193+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "390 chars (cat 221 de vua 55s)",
+        "at": "2026-11-30T01:42:39.251846+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.0s en-US-GuyNeural 5 cau",
+        "at": "2026-11-30T01:42:42.068302+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T01:42:42.925791+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-30T01:45:32.825959+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-30T01:45:32.869241+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.0s 13931557 bytes",
+        "at": "2026-11-30T01:46:15.627184+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T01:46:15.856778+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/37082420/pexels-photo-37082420.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38971089/pexels-photo-38971089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29946016/pexels-photo-29946016.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11731089/pexels-photo-11731089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6968386/pexels-photo-6968386.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4406715/pexels-photo-4406715.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3520333/pexels-photo-3520333.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10674609/pexels-photo-10674609.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41268081/pexels-photo-41268081.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32595949/pexels-photo-32595949.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30666573/pexels-photo-30666573.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14268797/pexels-photo-14268797.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "cb20d1ca8d",
     "kind": "short",
     "channel": "Channel2",
