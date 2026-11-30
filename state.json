@@ -1,5 +1,161 @@
 [
   {
+    "id": "cd8fb2a717",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Who Exiled His Own Daughter",
+    "idea": {
+      "title": "The Roman Emperor Who Exiled His Own Daughter",
+      "hook": "When Emperor Augustus created strict moral laws for Rome, his own daughter Julia secretly defied him—forcing him to make a horrifying choice.",
+      "beats": [
+        "Emperor Augustus passed harsh laws criminalizing adultery to enforce traditional Roman morality.",
+        "His only biological child, Julia the Elder, engaged in scandalous affairs with prominent Roman nobles.",
+        "Devastated by public shame and political treason, Augustus refused to grant his daughter an exception.",
+        "He stripped Julia of her royal status and exiled her to a desolate island, forbidding wine and male visitors until her death."
+      ],
+      "keywords": [
+        "Emperor Augustus bust",
+        "Roman Emperor painting",
+        "Julia the Elder portrait",
+        "Ancient Rome map",
+        "Roman ruin engraving"
+      ],
+      "tags": [
+        "#shorts",
+        "#history",
+        "#ancientrome",
+        "#romanempire",
+        "#augustus"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "When Emperor Augustus outlawed adultery, his own daughter rebelled.",
+        "search": "Emperor Augustus bust white marble sculpture museum",
+        "caption": "Emperor Augustus criminalized adultery in Ancient Rome."
+      },
+      {
+        "narration": "In 18 BC, the founder of the Roman Empire enacted sweeping moral legislation to restore traditional Roman values.",
+        "search": "Ancient Rome map parchment engraving 1st century BC",
+        "caption": "Augustus enforced strict moral laws across Rome."
+      },
+      {
+        "narration": "However, his only biological child, Julia the Elder, openly defied her father's decrees.",
+        "search": "Julia the Elder portrait marble relief sculpture",
+        "caption": "His daughter Julia secretly defied the new laws."
+      },
+      {
+        "narration": "By 2 BC, Julia had engaged in widespread scandalous affairs with prominent Roman nobles.",
+        "search": "Roman Emperor painting classical banquet gathering interior",
+        "caption": "Julia engaged in scandals with Roman nobles."
+      },
+      {
+        "narration": "Rome’s greatest emperor destroyed his only daughter for one crime.",
+        "search": "Emperor Augustus bust statue museum roman sculpture",
+        "caption": "Rome’s greatest emperor exiled his only child."
+      },
+      {
+        "narration": "In 18 BCE, Emperor Augustus passed strict moral laws criminalizing adultery across Rome.",
+        "search": "Ancient Rome map engraving historic illustration",
+        "caption": "In 18 BCE, Augustus criminalized moral corruption across Rome."
+      },
+      {
+        "narration": "His only biological child, Julia the Elder, was Rome’s most influential noblewoman.",
+        "search": "Julia the Elder portrait coin ancient roman currency",
+        "caption": "Julia the Elder was Rome’s most celebrated noblewoman."
+      },
+      {
+        "narration": "Behind palace doors, Julia secretly engaged in scandalous affairs with high-ranking nobles.",
+        "search": "Ancient Roman forum ruins oil painting historic",
+        "caption": "Secret scandals threatened the Emperor’s new moral regime."
+      },
+      {
+        "narration": "Among her lovers was Iullus Antonius, son of Augustus’s former enemy Mark Antony.",
+        "search": "Mark Antony bust statue roman sculpture",
+        "caption": "Her affairs involved the son of Mark Antony."
+      },
+      {
+        "narration": "In 2 BCE, evidence of her treasonous defiance was presented directly to the Emperor.",
+        "search": "Augustus Caesar statue imperial toga museum",
+        "caption": "In 2 BCE, Augustus discovered his daughter’s total defiance."
+      },
+      {
+        "narration": "To maintain his moral authority, Augustus refused to grant his daughter an exception.",
+        "search": "Roman Senate painting ancient historical artwork",
+        "caption": "Augustus enforced his strict laws without royal exception."
+      },
+      {
+        "narration": "He stripped her royal status and banished her to a barren island forever.",
+        "search": "Mediterranean island rocky coast vintage engraving",
+        "caption": "Julia was exiled to a desolate island until death."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T09:41:42.743182+00:00",
+    "updated_at": "2026-11-30T09:46:45.905253+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "4 scenes",
+        "at": "2026-11-30T09:44:13.345176+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "388 chars (cat 222 de vua 55s)",
+        "at": "2026-11-30T09:45:31.849161+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.9s en-US-GuyNeural 5 cau",
+        "at": "2026-11-30T09:45:37.096099+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T09:45:37.640199+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-30T09:46:17.882805+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-30T09:46:17.909093+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.9s 17303864 bytes",
+        "at": "2026-11-30T09:46:45.734519+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T09:46:45.905244+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/37861817/pexels-photo-37861817.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7966749/pexels-photo-7966749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17389788/pexels-photo-17389788.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20576916/pexels-photo-20576916.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3214598/pexels-photo-3214598.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27151509/pexels-photo-27151509.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8671545/pexels-photo-8671545.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37890615/pexels-photo-37890615.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30491872/pexels-photo-30491872.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18088652/pexels-photo-18088652.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19049686/pexels-photo-19049686.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14052543/pexels-photo-14052543.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "1240127729",
     "kind": "short",
     "channel": "Channel3",
