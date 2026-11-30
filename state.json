@@ -1,5 +1,161 @@
 [
   {
+    "id": "00527fd009",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Spartan King Who Sold His Soul for Gold",
+    "idea": {
+      "title": "The Spartan King Who Sold His Soul for Gold",
+      "hook": "Cleomenes III tried to save a dying Sparta by executing his own corrupt politicians, but one fatal act of greed turned his legendary kingdom into dust.",
+      "beats": [
+        "Cleomenes seizes absolute power in Sparta, cancels all citizen debts, and redistributes land to restore the ancient warrior code.",
+        "Desperate for foreign funding to fight the Achaean League, he makes a dangerous alliance with Egypt’s pharaoh, trading Spartan hostages for massive piles of gold.",
+        "When the money runs dry and betrayal sets in, the fierce Spartan king is thrown into a dark Egyptian prison with zero hope of escape.",
+        "In a final act of desperate defiance, he orchestrates a bloody prison break that ends in a tragic public suicide."
+      ],
+      "keywords": [
+        "spartan king sculpture",
+        "ancient greek art",
+        "classical marble bust",
+        "historical battle engraving",
+        "antique portrait painting"
+      ],
+      "tags": [
+        "sparta",
+        "greece",
+        "kings",
+        "ancient war",
+        "history shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Did a Spartan king trade his mother for Egyptian gold?",
+        "search": "spartan king classical marble bust sculpture",
+        "caption": "Trading blood for gold in Sparta."
+      },
+      {
+        "narration": "In 227 BC, ancient Sparta was collapsing under extreme debt and political corruption.",
+        "search": "ancient sparta ruins 18th century engraving",
+        "caption": "Sparta, 227 BC: Empire in decay."
+      },
+      {
+        "narration": "King Cleomenes III executed the ruling council, wiped out debts, and seized absolute authority.",
+        "search": "cleomenes iii coin portrait ancient greek",
+        "caption": "Cleomenes III seizes total power."
+      },
+      {
+        "narration": "To rebuild the military against the aggressive Achaean League, Cleomenes needed massive funding.",
+        "search": "achaean league battle ancient greek battle engraving",
+        "caption": "War with the Achaean League begins."
+      },
+      {
+        "narration": "He forged a desperate alliance with Ptolemy III, surrendering his mother and children as hostages.",
+        "search": "ptolemy iii pharaoh ancient coin profile",
+        "caption": "Ptolemy III demands royal hostages."
+      },
+      {
+        "narration": "In return, massive reserves of Egyptian gold poured into Sparta to finance the war machine.",
+        "search": "ancient greek gold stater coins illustration",
+        "caption": "Egyptian gold funds the Spartan army."
+      },
+      {
+        "narration": "When Pharaoh Ptolemy III died in 222 BC, his successor abruptly terminated the alliance.",
+        "search": "ptolemy iv ancient marble head sculpture",
+        "caption": "222 BC: Egyptian funding cut off."
+      },
+      {
+        "narration": "Trapped in Alexandria without gold or allies, King Cleomenes was dragged into an Egyptian dungeon.",
+        "search": "ancient alexandria egypt map 17th century engraving",
+        "caption": "Cleomenes imprisoned in Alexandria."
+      },
+      {
+        "narration": "In 219 BC, Cleomenes escaped his Egyptian dungeon alongside twelve loyal guards, attempting to incite a mass uprising in Alexandria.",
+        "search": "ancient spartan warrior sword engraving",
+        "caption": "In 219 BC, Cleomenes escaped his cell to spark a revolt"
+      },
+      {
+        "narration": "Terrified by the sudden violence, the citizens of Alexandria refused to rise up, leaving the Spartans trapped in the city streets.",
+        "search": "ancient alexandria city engraving map",
+        "caption": "Terrified citizens refused to join, leaving the Spartans stranded"
+      },
+      {
+        "narration": "Refusing to be captured alive, Cleomenes fell on his own sword, permanently ending Sparta's last era of ancient royal power.",
+        "search": "spartan king sculpture classical marble bust",
+        "caption": "Cleomenes died by his own blade, ending Spartan power forever"
+      },
+      {
+        "narration": "In 227 BC, a Spartan king traded his honor for gold.",
+        "search": "classical marble bust of ancient greek ruler",
+        "caption": "Sparta's final desperate gamble for survival."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T14:25:58.058833+00:00",
+    "updated_at": "2026-11-30T14:37:01.162853+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-30T14:29:11.319693+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "367 chars (cat 316 de vua 55s)",
+        "at": "2026-11-30T14:34:37.162427+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "23.0s en-US-GuyNeural 4 cau",
+        "at": "2026-11-30T14:34:40.408690+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T14:34:41.254564+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-30T14:36:15.366699+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-30T14:36:15.413938+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 23.1s 14662439 bytes",
+        "at": "2026-11-30T14:37:00.845352+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T14:37:01.162837+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/5095372/pexels-photo-5095372.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11039719/pexels-photo-11039719.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14814711/pexels-photo-14814711.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31487200/pexels-photo-31487200.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15537291/pexels-photo-15537291.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7267507/pexels-photo-7267507.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8828091/pexels-photo-8828091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5441912/pexels-photo-5441912.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3527089/pexels-photo-3527089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33713420/pexels-photo-33713420.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16130427/pexels-photo-16130427.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36496698/pexels-photo-36496698.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "cd8fb2a717",
     "kind": "short",
     "channel": "Channel2",
