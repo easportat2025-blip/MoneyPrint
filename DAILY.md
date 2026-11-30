@@ -1,4 +1,4 @@
-# Daily ping 29/11/2026
+# Daily ping 30/11/2026
 
 _Refresh that bai - dung so lieu cu ngay 2026-10-24._
 
@@ -9,15 +9,15 @@ Total views (all tracked): **93105** (+5513 vs snapshot truoc)
 ## Video moi (0)
 
 ## Fail (3)
-- Tại sao lướt điện thoại trên xe bus làm bạn thấy buồn n :: token refresh failed: 400 {
+- Lý do tắm ngay sau khi ăn đang âm thầm hại dạ dày bạn :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- The Desert Queen Who Defied Rome and Lost Everything :: token refresh failed: 400 {
+- The King Who Killed Alexander’s Lion Bare-Handed :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- The Roman emperor who executed his own son for a stolen :: token refresh failed: 400 {
+- The King Who Couldn't Poison Himself :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
