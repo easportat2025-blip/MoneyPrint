@@ -1,5 +1,167 @@
 [
   {
+    "id": "8f1bc0738c",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao bước ra nắng lại làm bạn hắt hơi liên tục?",
+    "idea": {
+      "title": "Tại sao bước ra nắng lại làm bạn hắt hơi liên tục?",
+      "hook": "Nhiều người vừa bước từ bóng râm ra ngoài nắng là hắt hơi ngay lập tức. Đây không phải dị ứng bụi, mà là một sự 'chập dây thần kinh' kỳ lạ trong não bạn.",
+      "beats": [
+        "Hiện tượng này gọi là hội chứng ACHOO, di truyền và ảnh hưởng tới 25% dân số thế giới.",
+        "Khi ánh sáng mạnh đột ngột chiếu vào mắt, dây thần kinh thị giác bị kích thích cực độ.",
+        "Tín hiệu ánh sáng này nằm quá gần dây thần kinh tam thoa - nơi điều khiển phản xạ hắt hơi của mũi.",
+        "Não bộ bị nhầm lẫn tín hiệu chói mắt thành có vật thể lạ trong mũi, lập tức kích hoạt phản xạ hắt hơi."
+      ],
+      "keywords": [
+        "person sneezing outdoors",
+        "bright sunlight eye glare",
+        "human brain nervous system",
+        "sun flare face close up",
+        "brain neurons animation"
+      ],
+      "tags": [
+        "mẹo sức khỏe",
+        "khoa học cơ thể",
+        "sự thật thú vị",
+        "tại sao hắt hơi",
+        "giải thích hiện tượng"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Vì sao 25% dân số ra nắng là hắt hơi?",
+        "search": "nguoi dung duoi nang hat hoi hoat hinh 3d",
+        "caption": "Vì sao 25% dân số ra nắng là hắt hơi?"
+      },
+      {
+        "narration": "Nhiều người lầm tưởng đây chỉ là phản ứng dị ứng bụi thông thường.",
+        "search": "hat bui va phan hoa bay do hoa 3d",
+        "caption": "Không phải do dị ứng bụi hay phấn hoa"
+      },
+      {
+        "narration": "Thực chất, đây là một hội chứng di truyền kỳ lạ mang tên ACHOO.",
+        "search": "chuoi adn di truyen xoay hoat hinh 3d",
+        "caption": "Hội chứng di truyền kỳ lạ ACHOO"
+      },
+      {
+        "narration": "Mọi chuyện bắt đầu khi bạn bước từ bóng râm ra ánh sáng chói.",
+        "search": "dong tu mat thu nho khi gap anh sang 3d",
+        "caption": "Bước đột ngột ra ánh sáng mạnh"
+      },
+      {
+        "narration": "Ánh nắng gắt lập tức kích thích cực độ lên dây thần kinh thị giác.",
+        "search": "day than kinh thi giac phat sang do hoa 3d",
+        "caption": "Dây thần kinh thị giác bị kích thích"
+      },
+      {
+        "narration": "Vấn đề là đường truyền này nằm sát rạt dây thần kinh tam thoa của mũi.",
+        "search": "mo hinh nao bo va day than kinh tam thoa 3d",
+        "caption": "Nằm quá gần dây thần kinh tam thoa"
+      },
+      {
+        "narration": "Do khoảng cách quá gần, tín hiệu điện trong não bị chập và nhiễu sóng.",
+        "search": "xung dien truyen qua te bao nao hoat hinh 3d",
+        "caption": "Tín hiệu thần kinh bị nhiễu sóng"
+      },
+      {
+        "narration": "Bộ não lập tức hiểu nhầm ánh sáng chói mắt thành có vật lạ trong mũi.",
+        "search": "tin hieu chay qua mat va mui do hoa 3d",
+        "caption": "Bộ não bị nhầm lẫn tín hiệu"
+      },
+      {
+        "narration": "Nó lập tức kích hoạt phản xạ hắt hơi thật mạnh để cố đẩy dị vật giả ra khỏi mũi.",
+        "search": "3d animation xit mui hat hoi phan xa",
+        "caption": "Não phát lệnh hắt hơi để đẩy dị vật giả"
+      },
+      {
+        "narration": "Hiện tượng chập dây thần kinh này được gọi là hội chứng ACHOO và di truyền qua nhiều thế hệ.",
+        "search": "3d animation ADN gen di truyen nguoi",
+        "caption": "Hội chứng ACHOO có tính di truyền"
+      },
+      {
+        "narration": "Ước tính có tới 25% dân số thế giới sở hữu bộ não dễ bị nhầm lẫn tín hiệu ánh sáng.",
+        "search": "3d animation dam dong nguoi bieu do phan tram",
+        "caption": "25% dân số thế giới gặp phản xạ này"
+      },
+      {
+        "narration": "Nó nguy hiểm nhất khi bạn đang lái xe từ trong hầm tối đột ngột bước ra ngoài nắng gắt.",
+        "search": "3d animation xe o to chay ra khoi ham toi",
+        "caption": "Nguy hiểm khi lái xe rời khỏi hầm tối"
+      },
+      {
+        "narration": "Tuy nhiên đây hoàn toàn là một lỗi phần mềm vô hại của bộ não mà bạn mang theo suốt đời.",
+        "search": "3d animation bo nao nguoi cuoi mat troi",
+        "caption": "Lỗi phần mềm vô hại đi theo bạn suốt đời"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T20:45:47.563204+00:00",
+    "updated_at": "2026-11-30T20:58:21.966722+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-11-30T20:52:48.056041+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "539 chars (cat 47 de vua 55s)",
+        "at": "2026-11-30T20:56:29.124537+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "37.5s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-11-30T20:56:51.550474+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T20:56:52.827672+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-11-30T20:57:10.846858+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-11-30T20:57:10.890400+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 37.6s 30162619 bytes",
+        "at": "2026-11-30T20:58:21.648292+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T20:58:21.966692+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/7985889/7985889-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/7618433/7618433-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/34884520/14779529_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/39833725/16989316_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/41275255/17684563_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/38908059/16544878_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/8263448/8263448-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/10210550/10210550-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/8817011/8817011-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/41275263/17684540_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/15989685/15989685-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40061110/17100400_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/15439746/15439746-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "5fbf9b9c58",
     "kind": "short",
     "channel": "Channel3",
