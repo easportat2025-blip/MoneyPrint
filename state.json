@@ -1,5 +1,161 @@
 [
   {
+    "id": "8f98b43e88",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The King Who Killed Alexander’s Lion Bare-Handed",
+    "idea": {
+      "title": "The King Who Killed Alexander’s Lion Bare-Handed",
+      "hook": "When Alexander the Great locked Lysimachus in a cage with a starved lion, he expected a gruesome execution—not a terrifying victory.",
+      "beats": [
+        "Alexander threw his loyal general Lysimachus into a lion's den after a bitter personal disagreement.",
+        "Armed with only his bare hands and a wrapped cloth mantle, Lysimachus reached deep inside the beast's throat.",
+        "He ripped out the lion's tongue, killing the predator instantly before Alexander's horrified court.",
+        "Alexander was so stunned by the raw bravado that he pardoned Lysimachus and made him a king."
+      ],
+      "keywords": [
+        "Lysimachus ancient Greece",
+        "Alexander the Great painting",
+        "ancient lion fight engraving",
+        "Macedonian empire history",
+        "ancient Greek general portrait"
+      ],
+      "tags": [
+        "#history",
+        "#ancientgreece",
+        "#alexanderthegreat",
+        "#historyshorts",
+        "#ancienthistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "One general killed Alexander the Great's lion bare-handed.",
+        "search": "Lysimachus lion fight engraving",
+        "caption": "One general killed Alexander's lion bare-handed."
+      },
+      {
+        "narration": "In 327 BC, Alexander the Great ruled the Macedonian Empire with absolute authority.",
+        "search": "Alexander the Great marble bust statue",
+        "caption": "327 BC: Alexander ruled Macedonia with absolute power."
+      },
+      {
+        "narration": "When his bodyguard Lysimachus publicly defied him, Alexander ordered a horrific execution.",
+        "search": "Lysimachus ancient Greek general portrait coin",
+        "caption": "Lysimachus defied the King and faced execution."
+      },
+      {
+        "narration": "Guards locked Lysimachus into an arena chamber with a starved Asiatic lion.",
+        "search": "ancient Roman amphitheater arena oil painting",
+        "caption": "Locked inside a cage with a starved lion."
+      },
+      {
+        "narration": "Stripped of his weapons, Lysimachus wrapped his thick cloak around his hand.",
+        "search": "ancient warrior mantle cloak engraving",
+        "caption": "Unarmed, he wrapped his cloak around his hand."
+      },
+      {
+        "narration": "As the beast charged, he plunged his wrapped arm deep into its throat.",
+        "search": "lion attack ancient Greece illustration",
+        "caption": "He thrust his arm into the beast's throat."
+      },
+      {
+        "narration": "He ripped out the lion's tongue with raw force, killing it instantly.",
+        "search": "dead lion ancient Greek relief sculpture",
+        "caption": "He ripped out the lion's tongue bare-handed."
+      },
+      {
+        "narration": "Stunned by this bravado, Alexander pardoned Lysimachus, who later became King of Thrace.",
+        "search": "Lysimachus King of Thrace gold coin",
+        "caption": "Alexander pardoned him, making him King of Thrace."
+      },
+      {
+        "narration": "Following Alexander's death in 323 BC, Lysimachus claimed the kingdom of Thrace, wielding his legendary arena victory to solidify absolute power.",
+        "search": "Lysimachus king of Thrace ancient Greek coin engraving",
+        "caption": "After 323 BC, Lysimachus seized Thrace with his lion-slayer prestige."
+      },
+      {
+        "narration": "Throughout the violent Wars of the Successors, rival generals feared facing the warrior who had conquered a predator with his bare hands.",
+        "search": "Diadochi battle Macedonian empire war oil painting",
+        "caption": "Rivals in the Diadochi wars feared his legendary savage strength."
+      },
+      {
+        "narration": "Lysimachus ruled for over four decades, cementing his legacy as the unstoppable king who silenced Alexander's lion.",
+        "search": "Lysimachus portrait bust marble statue ancient Greece",
+        "caption": "The survivor of Alexander's arena carved out a massive ancient empire."
+      },
+      {
+        "narration": "Alexander the Great threw his closest general into a starved lion's den.",
+        "search": "Alexander the Great historical portrait painting",
+        "caption": "Alexander the Great locked his general in a lion's cage."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-11-30T03:37:44.922506+00:00",
+    "updated_at": "2026-11-30T03:40:33.674384+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-11-30T03:38:12.482645+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "385 chars (cat 222 de vua 55s)",
+        "at": "2026-11-30T03:38:24.292867+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "27.0s en-US-GuyNeural 6 cau",
+        "at": "2026-11-30T03:38:27.806727+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-11-30T03:38:28.760322+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-11-30T03:39:43.631091+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-11-30T03:39:43.678157+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 27.0s 17763277 bytes",
+        "at": "2026-11-30T03:40:33.366258+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-11-30T03:40:33.674369+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/33185291/pexels-photo-33185291.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5918771/pexels-photo-5918771.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19042661/pexels-photo-19042661.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36543707/pexels-photo-36543707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3527083/pexels-photo-3527083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13444832/pexels-photo-13444832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35234173/pexels-photo-35234173.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6328870/pexels-photo-6328870.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37844377/pexels-photo-37844377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38125831/pexels-photo-38125831.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32389710/pexels-photo-32389710.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39503794/pexels-photo-39503794.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "c72f5cdbf9",
     "kind": "short",
     "channel": "Channel2",
