@@ -1,5 +1,161 @@
 [
   {
+    "id": "6ae5ca009a",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a Royal Bodyguard Ended Alexander’s Father",
+    "idea": {
+      "title": "How a Royal Bodyguard Ended Alexander’s Father",
+      "hook": "In 336 BC, King Philip II of Macedon was struck down by his own trusted bodyguard, instantly handing an empire to young Alexander the Great.",
+      "beats": [
+        "King Philip II hosted a grand royal wedding to celebrate his dominance over Greece.",
+        "His former favorite bodyguard, Pausanias, harbored severe resentment over a bitter personal feud.",
+        "As Philip stepped into the public theater unguarded, Pausanias lunged forward with a hidden dagger.",
+        "Philip died on the spot, triggering 20-year-old Alexander the Great's sudden rise to supreme power."
+      ],
+      "keywords": [
+        "Macedonian empire painting",
+        "Ancient Greek assassination",
+        "Alexander the Great bust",
+        "King Philip II portrait",
+        "Ancient Macedonia map"
+      ],
+      "tags": [
+        "#ancienthistory",
+        "#alexanderthegreat",
+        "#historyshorts",
+        "#macedon",
+        "#historyfacts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "A royal bodyguard murdered King Philip II in 336 BC. This single stroke instantly handed an empire to young Alexander.",
+        "search": "Alexander the Great marble bust statue",
+        "caption": "A bodyguard's dagger created Alexander the Great's empire."
+      },
+      {
+        "narration": "In 336 BC, the kingdom of Macedon stood as the dominant power across the ancient Greek world.",
+        "search": "Ancient Macedonia map historical engraving",
+        "caption": "In 336 BC, Macedonia dominated the ancient Greek world."
+      },
+      {
+        "narration": "King Philip II had spent decades unifying the fierce, warring Greek city-states under Macedonian military rule.",
+        "search": "King Philip II bust statue ancient marble",
+        "caption": "King Philip II unified Greece through brutal military victory."
+      },
+      {
+        "narration": "To celebrate his dominance and upcoming conquest of Persia, Philip hosted a lavish royal wedding at Aegae.",
+        "search": "Ancient Greek royal wedding feast historical oil painting",
+        "caption": "Philip hosted a massive royal wedding in the capital Aegae."
+      },
+      {
+        "narration": "Standing among his elite royal guards was Pausanias of Orestis, a former favorite who harbored deep resentment.",
+        "search": "Ancient Greek elite bodyguard historical illustration",
+        "caption": "Pausanias, an elite royal bodyguard, harbored a deadly grudge."
+      },
+      {
+        "narration": "Pausanias suffered a public humiliation arranged by royal rivals, which King Philip refused to punish.",
+        "search": "Ancient Greek royal court dispute historical oil painting",
+        "caption": "A severe personal humiliation drove Pausanias toward treason."
+      },
+      {
+        "narration": "Seeking absolute vengeance, the bodyguard watched and waited as the celebration moved into the public theater.",
+        "search": "Ancient Greek theater at Aegae historical illustration",
+        "caption": "Pausanias plotted vengeance during the grand royal festival."
+      },
+      {
+        "narration": "To showcase his total security, King Philip ordered his guards to step back and walked ahead unguarded.",
+        "search": "Ancient Greek royal procession historical painting",
+        "caption": "Philip stepped into the public theater completely unprotected."
+      },
+      {
+        "narration": "Seizing the unguarded moment in 336 BC, Pausanias lunged forward and plunged a hidden short sword into King Philip's ribs.",
+        "search": "ancient greek assassination oil painting",
+        "caption": "In 336 BC, Pausanias struck Philip II with a hidden blade."
+      },
+      {
+        "narration": "As King Philip fell dead on the theater floor, Pausanias sprinted toward his escape horses but was tripped and killed by royal guards.",
+        "search": "ancient macedonia soldiers battle engraving",
+        "caption": "The king died instantly, and the assassin was slain while fleeing."
+      },
+      {
+        "narration": "This sudden assassination instantly vaulted twenty-year-old Alexander the Great to supreme power, unleashing his conquest of the Persian world.",
+        "search": "alexander the great bust statue",
+        "caption": "Twenty-year-old Alexander inherited the throne, creating a legendary empire."
+      },
+      {
+        "narration": "In 336 BC, King Philip II was struck down by his own bodyguard.",
+        "search": "King Philip II portrait oil painting",
+        "caption": "King Philip II assassinated in 336 BC"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T21:45:33.540608+00:00",
+    "updated_at": "2026-12-01T21:50:38.609499+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-01T21:46:41.707523+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "427 chars (cat 161 de vua 55s)",
+        "at": "2026-12-01T21:47:49.151753+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "28.6s en-US-GuyNeural 6 cau",
+        "at": "2026-12-01T21:47:53.062051+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T21:47:54.088455+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-01T21:49:44.635340+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-01T21:49:44.687840+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 28.6s 14985424 bytes",
+        "at": "2026-12-01T21:50:38.373620+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T21:50:38.609477+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/33924686/pexels-photo-33924686.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37844701/pexels-photo-37844701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/22937483/pexels-photo-22937483.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38070954/pexels-photo-38070954.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18448149/pexels-photo-18448149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39483100/pexels-photo-39483100.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38118656/pexels-photo-38118656.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31476388/pexels-photo-31476388.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16037014/pexels-photo-16037014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5257437/pexels-photo-5257437.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32214788/pexels-photo-32214788.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15088869/pexels-photo-15088869.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "561ed4419f",
     "kind": "short",
     "channel": "Channel2",
