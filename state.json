@@ -1,5 +1,161 @@
 [
   {
+    "id": "d2fcd42edf",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a Crossbow Bolt Ended England’s Greatest Warrior",
+    "idea": {
+      "title": "How a Crossbow Bolt Ended England’s Greatest Warrior",
+      "hook": "King Richard the Lionheart survived deadly Crusades, only to be fatally shot by a teenager firing a crossbow from a ruined castle wall.",
+      "beats": [
+        "Richard besieged a minor castle in France looking for hidden treasure without wearing his heavy armor.",
+        "A young defender held a crossbow in one hand and a frying pan shield in the other, aiming directly at the king.",
+        "The bolt struck Richard's neck, causing a horrific gangrene infection that slowly doomed the king.",
+        "Before dying, Richard pardoned the boy, but his ruthless army flayed the teenager alive after the king died."
+      ],
+      "keywords": [
+        "King Richard Lionheart",
+        "medieval castle siege",
+        "crossbow knight battle",
+        "engraving medieval king",
+        "death of royal king"
+      ],
+      "tags": [
+        "#history",
+        "#richardthelionheart",
+        "#medievalhistory",
+        "#darkhistory",
+        "#ancientwars"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "King Richard the Lionheart survived holy wars only to fall to a child.",
+        "search": "King Richard Lionheart portrait painting",
+        "caption": "How did England's greatest warrior die?"
+      },
+      {
+        "narration": "In March 1199, the king besieged the minor French castle of Châlus-Chabrol.",
+        "search": "medieval castle siege oil painting",
+        "caption": "Châlus-Chabrol, March 1199"
+      },
+      {
+        "narration": "Seeking hidden gold, Richard walked the perimeter without his heavy chainmail armor.",
+        "search": "engraving medieval king inspecting fortress",
+        "caption": "Searching for treasure without armor"
+      },
+      {
+        "narration": "A lone defender named Pierre Basile stood atop the ruined stone wall.",
+        "search": "medieval archer on castle wall illustration",
+        "caption": "A single defender on the wall"
+      },
+      {
+        "narration": "He held a crossbow in one hand and improvised a shield from a frying pan.",
+        "search": "crossbow knight battle manuscript illustration",
+        "caption": "Armed with a crossbow and frying pan"
+      },
+      {
+        "narration": "Basile fired, striking the unarmored king directly in the left shoulder near the neck.",
+        "search": "death of royal king historical painting",
+        "caption": "The fatal shot strikes"
+      },
+      {
+        "narration": "Unskilled surgeons tore the bolt from the wound, leaving wooden fragments behind.",
+        "search": "medieval physician surgery manuscript illustration",
+        "caption": "A botched medical extraction"
+      },
+      {
+        "narration": "Gangrene set in rapidly, turning the mighty Crusader's flesh black as infection spread.",
+        "search": "medieval medical plague engraving",
+        "caption": "Gangrene takes hold"
+      },
+      {
+        "narration": "On April 6, 1199, a dying King Richard summoned the young crossbowman, granting him a royal pardon and a gift of money.",
+        "search": "king richard I deathbed pardon medieval engraving",
+        "caption": "Dying King Richard pardons his young killer"
+      },
+      {
+        "narration": "Minutes after the Lionheart expired, mercenary captain Mercadier defied the royal command, flaying the boy alive before hanging him.",
+        "search": "medieval execution flaying historical engraving",
+        "caption": "Mercenaries defy royal mercy, flaying the youth alive"
+      },
+      {
+        "narration": "The warrior king who survived the Third Crusade was ultimately felled by a single stray bolt from an obscure castle wall.",
+        "search": "king richard lionheart tomb effigy statue",
+        "caption": "England's greatest warrior felled by a stray bolt"
+      },
+      {
+        "narration": "A single crossbow bolt killed England’s invincible king in 1199.",
+        "search": "king richard lionheart portrait painting medieval",
+        "caption": "England’s greatest warrior fell to one bolt"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T07:52:12.464764+00:00",
+    "updated_at": "2026-12-01T07:55:23.237067+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-01T07:53:28.953081+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "429 chars (cat 218 de vua 55s)",
+        "at": "2026-12-01T07:54:00.369117+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "27.8s en-US-GuyNeural 6 cau",
+        "at": "2026-12-01T07:54:04.372099+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T07:54:05.011180+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-01T07:54:51.183209+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-01T07:54:51.213843+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 27.9s 18041213 bytes",
+        "at": "2026-12-01T07:55:23.020557+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T07:55:23.237048+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/38162727/pexels-photo-38162727.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20991662/pexels-photo-20991662.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38455495/pexels-photo-38455495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30217851/pexels-photo-30217851.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12754762/pexels-photo-12754762.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14558307/pexels-photo-14558307.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7108238/pexels-photo-7108238.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6307895/pexels-photo-6307895.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5726151/pexels-photo-5726151.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33141602/pexels-photo-33141602.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10023890/pexels-photo-10023890.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34745538/pexels-photo-34745538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "3298cddee0",
     "kind": "short",
     "channel": "Channel3",
