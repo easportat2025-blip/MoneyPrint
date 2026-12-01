@@ -1,5 +1,599 @@
 [
   {
+    "id": "5aa9fa0147",
+    "kind": "long",
+    "channel": "seigh",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Murdered for Making Soldiers Farm",
+    "idea": {
+      "title": "The Roman Emperor Murdered for Making Soldiers Farm",
+      "hook": "When Emperor Probus forced his hardened legionnaires to drain swamps instead of fight wars, he made a fatal mistake that ended his reign—proving that to a Roman soldier, peace could be far more dangerous than war.",
+      "beats": [
+        "Introduction: The chaotic Crisis of the Third Century and the rise of Marcus Aurelius Probus, a brilliant commander who stabilized Rome's borders.",
+        "Context: Probus defeats invading Germanic tribes and crushes internal usurpers, bringing temporary peace to a fractured empire.",
+        "The Dilemma: With major wars concluded, Rome faces tens of thousands of idle, battle-hardened legionnaires who still demand their regular wages.",
+        "The Imperial Mandate: Believing soldiers should work for the state in peacetime, Probus orders legionnaires to build infrastructure and cultivate land.",
+        "Backbreaking Labor: Troops are tasked with planting vineyards across Gaul and Pannonia, and draining deadly, disease-ridden malarial swamps near Sirmium.",
+        "Growing Resentment: Proud Roman soldiers view manual agricultural labor as work meant for slaves, driving morale to a dangerous low.",
+        "The Fatal Statement: Probus famously declares that soon the Roman Empire will be so secure it won't need a standing military, terrifying the military elite.",
+        "The Spark of Revolt: In 282 AD, during an intensely hot summer in Sirmium, troops forced into swamp drainage reach their breaking point.",
+        "Shovels to Swords: A mutinous division throws down their construction tools, seizes their armor, and proclaims general Carus as the new emperor.",
+        "The Siege: Probus flees the violent mob and barricades himself inside an iron-fortified watchtower.",
+        "The Assassination: Mutinous legionnaires breach the tower doors and brutally execute Probus, ending his six-year reign.",
+        "Aftermath and Legacy: The army immediately regrets his death, erecting a monument to Probus—the effective emperor who was killed not by enemy armies, but by his own peace."
+      ],
+      "keywords": [
+        "Roman Empire",
+        "Marcus Aurelius Probus",
+        "Roman History",
+        "Ancient Rome",
+        "Crisis of the Third Century",
+        "Roman Legionnaires",
+        "Ancient History Documentary",
+        "Roman Emperors",
+        "Imperial Rome",
+        "Military History"
+      ],
+      "tags": [
+        "#RomanEmpire",
+        "#AncientRome",
+        "#EmperorProbus",
+        "#RomanArmy",
+        "#HistoryDocumentary",
+        "#MilitaryMutiny",
+        "#AncientHistory",
+        "#3rdCenturyCrisis",
+        "#RomanEmperors",
+        "#Legionnaires"
+      ],
+      "kind": "long",
+      "thumbnail_text": "KILLED FOR MAKING THEM FARM"
+    },
+    "scenes": [
+      {
+        "narration": "Roman legionnaires murdered Emperor Probus for forcing them to farm.",
+        "search": "roman legionnaire sword bronze statue",
+        "caption": "Murdered for Peace: The Fate of Emperor Probus"
+      },
+      {
+        "narration": "Following decades of the Crisis of the Third Century, Emperor Marcus Aurelius Probus stabilized Rome's borders by crushing invading Germanic tribes by 280 AD.",
+        "search": "emperor Marcus Aurelius Probus marble bust statue",
+        "caption": "Marcus Aurelius Probus Restores Order to Rome, 280 AD"
+      },
+      {
+        "narration": "With major wars concluded, the empire faced tens of thousands of idle, battle-hardened soldiers who still demanded their full imperial wages.",
+        "search": "ancient roman military camp historical oil painting",
+        "caption": "Tens of Thousands of Idle Soldiers Demand Imperial Wages"
+      },
+      {
+        "narration": "Believing peacetime troops should labor for the state, Probus ordered his legionnaires to plant vineyards across Gaul and drain malarial swamps near Sirmium.",
+        "search": "ancient roman agriculture vineyard engraving",
+        "caption": "Legionnaires Ordered to Plant Vineyards and Drain Swamps"
+      },
+      {
+        "narration": "Proud soldiers viewed agricultural work as slave labor, and resentment peaked when Probus declared that Rome would soon no longer need a standing military.",
+        "search": "roman coin Marcus Aurelius Probus gold coin",
+        "caption": "Probus Declares Standing Armies Will Soon Be Obsolete"
+      },
+      {
+        "narration": "During a suffocating summer heatwave in 282 AD, troops draining swamps near Sirmium threw down their shovels and proclaimed general Marcus Aurelius Carus emperor.",
+        "search": "roman soldiers battle rebellion oil painting",
+        "caption": "Summer 282 AD: Soldiers Revolt in the Sirmium Heat"
+      },
+      {
+        "narration": "Probus fled the mutinous mob and barricaded himself inside an iron-fortified watchtower, but legionnaires breached the doors and executed him.",
+        "search": "ancient roman watchtower siege engraving",
+        "caption": "Legionnaires Breach the Tower and Execute Emperor Probus"
+      },
+      {
+        "narration": "Stricken with immediate remorse, the army erected a monument to honor Probus—a capable emperor destroyed not by enemy armies, but by his own peace.",
+        "search": "ancient roman inscription stone monument photo",
+        "caption": "The Empire Mourns the Emperor Killed by His Own Peace"
+      },
+      {
+        "narration": "In 282 AD, Emperor Probus was murdered for forcing soldiers to farm.",
+        "search": "marcus aurelius probus bust statue roman emperor",
+        "caption": "Murdered for replacing swords with shovels"
+      },
+      {
+        "narration": "During the Crisis of the Third Century, Marcus Aurelius Probus successfully re-established order across Roman Gaul and the Rhine.",
+        "search": "third century crisis roman empire map engraving",
+        "caption": "Probus stabilized a fractured empire"
+      },
+      {
+        "narration": "With peace restored, Probus faced tens of thousands of idle legionnaires who still demanded their regular imperial wages.",
+        "search": "roman legionnaires farming ancient relief carving",
+        "caption": "Idle legions demanded regular wages"
+      },
+      {
+        "narration": "He ordered veteran troops to plant vineyards in Pannonia and drain malarial swamps surrounding the imperial city of Sirmium.",
+        "search": "sirmium ancient roman ruins Serbia photo",
+        "caption": "Troops forced into brutal swamp drainage"
+      },
+      {
+        "narration": "Resentment peaked when Probus declared that a fully secured empire would soon have no need for a standing military.",
+        "search": "marcus aurelius probus gold coin portrait",
+        "caption": "A declaration that threatened military power"
+      },
+      {
+        "narration": "During a scorching summer in 282 AD, exhausted legionnaires mutinied and proclaimed praetorian prefect Marcus Aurelius Carus as emperor.",
+        "search": "marcus aurelius carus bust statue roman",
+        "caption": "Rebellious troops crowned Carus in 282 AD"
+      },
+      {
+        "narration": "Probus barricaded himself inside an iron-fortified watchtower, but mutinous soldiers forced entry and executed him.",
+        "search": "roman watchtower siege ancient illustration",
+        "caption": "Probus executed inside an iron watchtower"
+      },
+      {
+        "narration": "Stricken with immediate remorse, the mutineers erected a grand monument honoring Probus as a ruler slain by his own peace.",
+        "search": "roman imperial tomb stone monument engraving",
+        "caption": "The army erected a monument to Probus"
+      },
+      {
+        "narration": "Between 235 and 284 AD, hyperinflation and military bribery nearly collapsed the Roman economy, as legionnaires demanded constant monetary rewards to maintain allegiance.",
+        "search": "roman silver denarius coin debasement macro photography museum",
+        "caption": "Hyperinflation destabilized the Roman economy during the third century crisis."
+      },
+      {
+        "narration": "Emperor Aurelian reestablished imperial borders by 275 AD, setting a precedent of strict military control that his successors struggled to maintain.",
+        "search": "aurelian marble bust portrait photograph museum artifact",
+        "caption": "Emperor Aurelian temporarily secured borders through rigid military authority."
+      },
+      {
+        "narration": "Rising through the ranks under Aurelian, Marcus Aurelius Probus assumed the imperial purple in 276 AD as a veteran soldier committed to state order.",
+        "search": "emperor probus roman coin bronze portrait close up",
+        "caption": "Marcus Aurelius Probus took power in 276 AD."
+      },
+      {
+        "narration": "In 277 AD, Probus led brutal counter-offensives along the Rhine, defeating the Alamanni and reclaiming vast agricultural territories.",
+        "search": "roman army rhine frontier battle relief carving ancient stone",
+        "caption": "Probus repelled Germanic invasions along the Rhine in 277 AD."
+      },
+      {
+        "narration": "To repair devastated border provinces, Probus forced thousands of captured Germanic warriors to cultivate abandoned farmland as agricultural serfs.",
+        "search": "ancient roman farming mosaic wheat harvest detail museum",
+        "caption": "Defeated captives were forced into agricultural labor to restore provinces."
+      },
+      {
+        "narration": "Encouraged by these initial agricultural successes, Probus expanded the policy, ordering active legionnaires to plant vineyards across Gaul and Pannonia.",
+        "search": "roman vineyard mosaic grape harvest ancient artifact",
+        "caption": "Active legionnaires were ordered to cultivate imperial vineyards in Gaul."
+      },
+      {
+        "narration": "Roman legionnaires viewed manual labor as work fit only for slaves, sparking widespread resentment against their commander's civil directives.",
+        "search": "roman legionary marble relief detail soldier armor museum",
+        "caption": "Soldiers viewed manual agricultural labor as deeply humiliating work."
+      },
+      {
+        "narration": "By 282 AD, Probus concentrated massive troop formations near his birthplace of Sirmium, preparing them for an unprecedented public works project.",
+        "search": "sirmium ancient roman ruins stone wall engraving",
+        "caption": "Probus assembled thousands of troops near Sirmium in 282 AD."
+      },
+      {
+        "narration": "Under the scorching sun of 282 AD, thousands of legionnaires were forced to dig drainage canals into the suffocating, disease-ridden marshes surrounding Sirmium.",
+        "search": "ancient roman swamp drainage excavation manuscript engraving",
+        "caption": "Sirmium Marshland Projects, 282 AD"
+      },
+      {
+        "narration": "As malaria and heat exhaustion claimed scores of veterans, military officers began quietly questioning whether their emperor viewed them as defenders or disposable laborers.",
+        "search": "roman legionnaire helmet shield armor relief carving",
+        "caption": "Escalating Casualties Among Roman Troops"
+      },
+      {
+        "narration": "Marcus Aurelius Probus further inflamed his troops by declaring that once imperial borders were fully secured, Rome would have no further need for a standing army.",
+        "search": "emperor marcus aurelius probus bust statue",
+        "caption": "Emperor Probus's Controversial Mandate"
+      },
+      {
+        "narration": "To legionnaires whose livelihoods and political influence depended entirely on perpetual warfare, the emperor's vision posed an existential threat to their future.",
+        "search": "roman legionaries march relief carving museum",
+        "caption": "Threat to the Standing Army"
+      },
+      {
+        "narration": "News of the army's growing fury reached Marcus Aurelius Carus, the Praetorian Prefect stationed nearby, who sensed an immediate opportunity to challenge the imperial throne.",
+        "search": "roman praetorian prefect coin silver denarius",
+        "caption": "Marcus Aurelius Carus Sees Opportunity"
+      },
+      {
+        "narration": "Troops in Raetia officially renounced their allegiance to Probus and proclaimed Carus as their new Augustus, setting two Roman forces on a direct collision course.",
+        "search": "ancient roman military standard signum engraving",
+        "caption": "Carus Proclaimed Augustus by Rebellious Troops"
+      },
+      {
+        "narration": "When Probus dispatched detachments to quell the northern rebellion, his own soldiers mutinied and joined the usurper's ranks instead of fighting their comrades.",
+        "search": "roman civil war clash soldiers historical oil painting",
+        "caption": "Defection of Probus's Suppressing Forces"
+      },
+      {
+        "narration": "Stranded at Sirmium with no loyal reinforcements left, Probus watched as the exhausted swamp-drainage crews threw down their spades and drew their short swords.",
+        "search": "ancient roman spade shovel agricultural tool bronze artifact",
+        "caption": "Laboring Legionnaires Take Up Arms"
+      },
+      {
+        "narration": "An iron tower could not shield Emperor Probus from his own enraged army.",
+        "search": "roman emperor probus marble bust statue museum close up",
+        "caption": "An iron tower could not protect the emperor."
+      },
+      {
+        "narration": "In August 282 AD, Probus retreated to an iron-clad watchtower at Sirmium as mutinous soldiers surrounded the compound.",
+        "search": "ancient roman watchtower stone relief sculpture detail",
+        "caption": "August 282 AD: Probus cornered at Sirmium."
+      },
+      {
+        "narration": "The rebel troops declared Praetorian Prefect Marcus Aurelius Carus as their ruler, turning their heavy axes against the tower doors.",
+        "search": "roman emperor carus coin profile portrait ancient bronze",
+        "caption": "Rebels proclaim Carus as the new emperor."
+      },
+      {
+        "narration": "The legionnaires felt betrayed by an empire forcing veteran conquerors into backbreaking labor intended solely for slaves.",
+        "search": "ancient roman agricultural work stone relief carving museum",
+        "caption": "Veteran legionnaires rejected slave labor tasks."
+      },
+      {
+        "narration": "Breaching the fortified entrance, the mutineers brutally executed fifty-nine-year-old Probus on the spot.",
+        "search": "ancient roman iron gladius short sword artifact museum",
+        "caption": "Mutinous legionnaires execute Emperor Probus."
+      },
+      {
+        "narration": "Emperor Carus assumed absolute power in 282 AD and immediately canceled all military agricultural mandates across the empire.",
+        "search": "roman empire military province map vintage engraving",
+        "caption": "Carus abolishes mandatory agricultural duty."
+      },
+      {
+        "narration": "Remorseful over murdering a disciplined general, the troops later erected a prominent funerary monument celebrating Probus's military triumphs.",
+        "search": "ancient roman marble sarcophagus relief carving monument",
+        "caption": "Remorseful soldiers construct a monument for Probus."
+      },
+      {
+        "narration": "Marcus Aurelius Probus survived Rome's deadliest invaders, only to be slain by the very peace he forced upon his soldiers.",
+        "search": "emperor probus gold aurean coin portrait artifact",
+        "caption": "Slain by the peace he forced upon his army."
+      },
+      {
+        "narration": "In 281 AD, Emperor Marcus Aurelius Probus redirected entire legions from border defense to state labor, ordering troops to cultivate vineyards across Gaul and Pannonia.",
+        "search": "roman empire map engraving pannonia gaul",
+        "caption": "281 AD: Legions Forced into Agricultural Labor"
+      },
+      {
+        "narration": "Roman legionnaires viewed manual farming as work fit only for unfree captives, sparking quiet fury among veterans who had spent decades fighting Rome's foreign enemies.",
+        "search": "roman slaves working fields relief sculpture ancient",
+        "caption": "Soldiers Viewed Manual Labor as Slave Work"
+      },
+      {
+        "narration": "Tension mounted in 282 AD near Sirmium, where Probus ordered thousands of soldiers into knee-deep mud to drain disease-ridden malarial swamps in intense summer heat.",
+        "search": "roman soldiers draining swamp historical illustration",
+        "caption": "282 AD: Forced Labor in Deadly Swamps"
+      },
+      {
+        "narration": "Probus further inflamed military anger by declaring publicly that once his public works were finished, the Roman Empire would have no need for a standing army.",
+        "search": "marcus aurelius probus bust statue marble",
+        "caption": "Probus Declared Standing Armies Would Become Obsolete"
+      },
+      {
+        "narration": "To battle-tested legionnaires whose income and survival depended entirely on active military service, the emperor's policy posed an existential threat.",
+        "search": "roman legionnaires helmets armor oil painting",
+        "caption": "Legionnaires Feared Losing Livelihood and Status"
+      },
+      {
+        "narration": "Overwhelmed by heat exhaustion and disease in the Sirmium marshes, a division of construction-weary troops threw down their shovels and seized their weapons.",
+        "search": "roman army mutiny ancient engraving",
+        "caption": "Swords Drawn in Open Mutiny"
+      },
+      {
+        "narration": "As the rebellious soldiers swarmed the camp, Probus fled the violent mob and locked himself inside an iron-reinforced watchtower.",
+        "search": "roman watchtower fort engraving",
+        "caption": "Emperor Flees to Fortified Watchtower"
+      },
+      {
+        "narration": "While mutineers began battering the tower doors, word reached the camp that legionnaires in nearby Raetia had already declared Praetorian Prefect Carus as emperor.",
+        "search": "carus roman emperor coin face close up",
+        "caption": "Carus Proclaimed Emperor Amidst Tower Siege"
+      },
+      {
+        "narration": "In August 282 AD, outside Sirmium, hundreds of enraged Roman legionnaires battered the iron-plated doors of Emperor Probus's refuge.",
+        "search": "roman legionnaires attacking watchtower illustration",
+        "caption": "August 282 AD: Legionnaires besiege Emperor Probus inside Sirmium tower."
+      },
+      {
+        "narration": "Inside the iron tower, Marcus Aurelius Probus calculated that loyal reinforcements from nearby garrisons would arrive to quell the mutiny.",
+        "search": "marcus aurelius probus bust statue",
+        "caption": "Emperor Probus hoped loyal garrisons would arrive before the tower fell."
+      },
+      {
+        "narration": "But Praetorian Prefect Marcus Aurelius Carus had already secured the loyalty of the Danubian army, cutting off any hope of rescue.",
+        "search": "marcus aurelius carus coin portrait",
+        "caption": "Praetorian Prefect Carus secured the allegiance of the Danubian legions."
+      },
+      {
+        "narration": "Armed with heavy axes and iron prybars, the mutinous soldiers finally breached the reinforced doors of the watchtower.",
+        "search": "ancient roman weapons swords axes engraving",
+        "caption": "Mutinous legionnaires breached the iron-plated doors of the watchtower."
+      },
+      {
+        "narration": "The rebellious troops cornered Marcus Aurelius Probus inside and executed the fifty-year-old emperor on the spot.",
+        "search": "death of roman emperor historical painting",
+        "caption": "Emperor Probus was executed by his own legionnaires in 282 AD."
+      },
+      {
+        "narration": "Marcus Aurelius Carus was formally recognized as emperor by the Roman Senate shortly after Probus was slain.",
+        "search": "roman senate assembly oil painting",
+        "caption": "The Roman Senate formally recognized Carus as the new emperor."
+      },
+      {
+        "narration": "Remorse quickly swept through the ranks, leading the legionnaires to construct a grand marble tomb for the emperor they had murdered.",
+        "search": "ancient roman marble tomb relief sculpture",
+        "caption": "Repentant legionnaires constructed an imperial marble tomb for Probus."
+      },
+      {
+        "narration": "History recorded Marcus Aurelius Probus as a leader of great virtue, whose fatal error was forcing soldiers to wield shovels instead of swords.",
+        "search": "ancient roman empire map engraving",
+        "caption": "Probus proved to Roman legionnaires that peacetime labor was deadly."
+      },
+      {
+        "narration": "Peace killed Emperor Probus faster than any barbarian army.",
+        "search": "marcus aurelius probus bust statue roman marble",
+        "caption": "Peace proved deadlier than war for Emperor Probus."
+      },
+      {
+        "narration": "In 276 AD, Marcus Aurelius Probus assumed power during the Crisis of the Third Century, successfully securing Rome's borders against invading Germanic tribes.",
+        "search": "roman legionnaires battle relief sculpture ancient carving",
+        "caption": "Probus took power in 276 AD amid crisis."
+      },
+      {
+        "narration": "By 280 AD, successful military campaigns left tens of thousands of hardened legionnaires idle while still drawing heavy state wages.",
+        "search": "ancient roman empire map engraving historical",
+        "caption": "Thousands of idle legionnaires drained imperial coffers."
+      },
+      {
+        "narration": "Believing soldiers should perform public work in peacetime, Probus forced his legions to drain malarial swamps and plant vineyards across Gaul and Pannonia.",
+        "search": "ancient roman vineyard agricultural engraving",
+        "caption": "Legionnaires forced into backbreaking agricultural labor."
+      },
+      {
+        "narration": "Proud Roman soldiers viewed manual land cultivation as humiliating labor meant exclusively for enslaved captives.",
+        "search": "roman legionary armor suit museum display photo",
+        "caption": "Proud troops considered shovel labor slave work."
+      },
+      {
+        "narration": "Tensions escalated when Probus declared that a secure empire would soon have no need for a standing military.",
+        "search": "emperor probus ancient coin bronze profile close up",
+        "caption": "Probus declared standing armies would soon be obsolete."
+      },
+      {
+        "narration": "During an intensely hot summer in 282 AD at Sirmium, swamp-draining troops threw down their shovels, seized weapons, and cornered Probus in a watchtower.",
+        "search": "sirmium serbia ancient roman ruins photography",
+        "caption": "In 282 AD, exhausted soldiers mutinied at Sirmium."
+      },
+      {
+        "narration": "Mutinous legionnaires breached the watchtower and executed Probus, ending the six-year reign of an effective emperor killed by his own peace policies.",
+        "search": "roman watchtower fortification historic architectural drawing",
+        "caption": "Probus was assassinated by his own troops in 282 AD."
+      },
+      {
+        "narration": "Peace killed Emperor Probus faster than any enemy army.",
+        "search": "marcus aurelius probus bust statue marble roman",
+        "caption": "Peace killed Emperor Probus faster than enemy armies"
+      },
+      {
+        "narration": "Assuming power in 276 AD during the Crisis of the Third Century, Marcus Aurelius Probus crushed Germanic invaders and secured Rome's borders.",
+        "search": "roman empire 3rd century map engraving",
+        "caption": "Reigning from 276 AD during third-century turmoil"
+      },
+      {
+        "narration": "With major wars concluded, Probus refused to let tens of thousands of paid legionnaires remain idle, ordering them into civil construction.",
+        "search": "roman legionnaires laboring construction relief sculpture",
+        "caption": "Legionnaires ordered into agricultural and civil labor"
+      },
+      {
+        "narration": "In Gaul and Pannonia, veteran troops were forced to plant vineyards and drain malarial swamps near Sirmium, work they viewed as slave labor.",
+        "search": "ancient roman vineyard agricultural mosaic",
+        "caption": "Forced drainage of deadly swamps ignited soldier resentment"
+      },
+      {
+        "narration": "Resentment boiled over when Probus publicly declared that a peaceful empire would soon have no necessity for a standing military.",
+        "search": "roman emperor speaking to legion coin silver denarius",
+        "caption": "Probus declared standing armies would soon become obsolete"
+      },
+      {
+        "narration": "During an intensely hot summer in 282 AD at Sirmium, swamp-draining soldiers dropped their shovels, seized arms, and proclaimed general Carus emperor.",
+        "search": "roman soldiers rebellion battle scene oil painting",
+        "caption": "In 282 AD, troops mutinied and backed Carus"
+      },
+      {
+        "narration": "Probus barricaded himself inside an iron-fortified watchtower, but mutinous legionnaires battered down the doors and executed him.",
+        "search": "assassination of roman emperor oil painting 19th century",
+        "caption": "Mutineers breached the watchtower and murdered Probus"
+      },
+      {
+        "narration": "Filled with immediate remorse, the army erected a grand memorial to Probus, honoring a ruler undone by his own peacetime ambition.",
+        "search": "ancient roman funeral monument stone engraving",
+        "caption": "Regretful legions erected a monument to their slain emperor"
+      },
+      {
+        "narration": "In 282 AD, Emperor Marcus Aurelius Probus was slaughtered by his own troops not for losing a war, but for enforcing peace.",
+        "search": "Marcus Aurelius Probus coin portrait silver antoninianus",
+        "caption": "Emperor Probus killed for enforcing peace in 282 AD"
+      },
+      {
+        "narration": "Following decades of turmoil during the Crisis of the Third Century, Probus successfully secured Rome's borders against invading Germanic tribes.",
+        "search": "ancient Roman battle scene relief sculpture stone panel",
+        "caption": "Probus stabilized Rome after decades of destructive civil war"
+      },
+      {
+        "narration": "With major conflicts concluded, Probus ordered tens of thousands of idle legionnaires to plant vineyards and drain malarial swamps across Gaul and Pannonia.",
+        "search": "ancient Roman vineyard harvest oil painting 19th century",
+        "caption": "Legionnaires forced into backbreaking agricultural labor instead of fighting"
+      },
+      {
+        "narration": "Morale collapsed as proud legionnaires viewed physical farming as work for slaves, compounded by Probus declaring that Rome would soon need no standing army.",
+        "search": "Marcus Aurelius Probus marble bust statue close up",
+        "caption": "Probus claimed a peaceful empire would not need soldiers"
+      },
+      {
+        "narration": "During an intensely hot summer near Sirmium in 282 AD, troops assigned to swamp drainage reached their breaking point and mutinied.",
+        "search": "ancient Roman military weapons pilum sword engraving",
+        "caption": "Sweltering heat and forced labor triggered a sudden mutiny"
+      },
+      {
+        "narration": "Probus fled to an iron-fortified watchtower for safety, but mutinous soldiers battered down the doors and executed the emperor.",
+        "search": "ancient Roman watchtower fortification reconstruction illustration",
+        "caption": "Mutinous troops breached the watchtower and assassinated the emperor"
+      },
+      {
+        "narration": "Immediately overcome with remorse, the legionnaires proclaimed Praetorian Prefect Carus emperor and raised a grand memorial to honor Probus.",
+        "search": "Marcus Carus Roman emperor coin bronze portrait",
+        "caption": "Regretful soldiers crowned Carus and built a monument to Probus"
+      },
+      {
+        "narration": "Marcus Aurelius Probus saved the empire from external destruction, proving that to a Roman legionnaire, an emperor pursuing peace was deadlier than war.",
+        "search": "Roman empire map 3rd century engraving historical chart",
+        "caption": "Probus conquered Rome's enemies, but fell to his own peace"
+      },
+      {
+        "narration": "When peace became a death sentence for a Roman emperor.",
+        "search": "Marcus Aurelius Probus antoninianus coin portraiture",
+        "caption": "The Roman emperor who weaponized peace."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T04:22:09.302427+00:00",
+    "updated_at": "2026-12-01T04:37:33.479763+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "80 scenes",
+        "at": "2026-12-01T04:24:46.808687+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "3900 chars",
+        "at": "2026-12-01T04:25:19.803556+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "232.9s en-US-GuyNeural 28 cau",
+        "at": "2026-12-01T04:25:44.876798+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T04:25:51.022851+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 81 images",
+        "at": "2026-12-01T04:31:36.036974+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "1/3: first-word-instant",
+        "at": "2026-12-01T04:31:36.086705+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1920x1080 232.9s 157227454 bytes",
+        "at": "2026-12-01T04:37:33.204784+00:00"
+      },
+      "chapters": {
+        "ok": true,
+        "detail": "5 chapters",
+        "at": "2026-12-01T04:37:33.304494+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T04:37:33.479745+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/17970851/pexels-photo-17970851.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11130609/pexels-photo-11130609.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18416990/pexels-photo-18416990.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40236489/pexels-photo-40236489.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1006060/pexels-photo-1006060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1214270/pexels-photo-1214270.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27372504/pexels-photo-27372504.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37583318/pexels-photo-37583318.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5811906/pexels-photo-5811906.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37843997/pexels-photo-37843997.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37556148/pexels-photo-37556148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37762107/pexels-photo-37762107.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7584351/pexels-photo-7584351.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29319286/pexels-photo-29319286.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29322786/pexels-photo-29322786.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28927380/pexels-photo-28927380.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/129492/pexels-photo-129492.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11001099/pexels-photo-11001099.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14766457/pexels-photo-14766457.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30024951/pexels-photo-30024951.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16161442/pexels-photo-16161442.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37650494/pexels-photo-37650494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40162495/pexels-photo-40162495.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16047796/pexels-photo-16047796.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37160415/pexels-photo-37160415.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34359628/pexels-photo-34359628.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7739816/pexels-photo-7739816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11106057/pexels-photo-11106057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19852106/pexels-photo-19852106.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19688620/pexels-photo-19688620.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29319297/pexels-photo-29319297.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9806674/pexels-photo-9806674.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32462645/pexels-photo-32462645.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30204965/pexels-photo-30204965.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37520867/pexels-photo-37520867.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37852915/pexels-photo-37852915.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38104230/pexels-photo-38104230.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39591564/pexels-photo-39591564.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14807041/pexels-photo-14807041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29927968/pexels-photo-29927968.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7460182/pexels-photo-7460182.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35400746/pexels-photo-35400746.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29144893/pexels-photo-29144893.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/460736/pexels-photo-460736.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33091810/pexels-photo-33091810.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38687352/pexels-photo-38687352.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27586748/pexels-photo-27586748.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37861617/pexels-photo-37861617.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37653782/pexels-photo-37653782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27970310/pexels-photo-27970310.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40858433/pexels-photo-40858433.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7540069/pexels-photo-7540069.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35708940/pexels-photo-35708940.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29319290/pexels-photo-29319290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11106057/pexels-photo-11106057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32408771/pexels-photo-32408771.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13250916/pexels-photo-13250916.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9930707/pexels-photo-9930707.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36240434/pexels-photo-36240434.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38755739/pexels-photo-38755739.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35316800/pexels-photo-35316800.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41335346/pexels-photo-41335346.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35400739/pexels-photo-35400739.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/955672/pexels-photo-955672.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11130609/pexels-photo-11130609.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11600381/pexels-photo-11600381.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29431015/pexels-photo-29431015.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37966885/pexels-photo-37966885.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12014096/pexels-photo-12014096.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29319297/pexels-photo-29319297.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29201582/pexels-photo-29201582.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6195747/pexels-photo-6195747.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41131147/pexels-photo-41131147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37853089/pexels-photo-37853089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31953690/pexels-photo-31953690.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41131148/pexels-photo-41131148.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10068866/pexels-photo-10068866.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34075506/pexels-photo-34075506.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41131147/pexels-photo-41131147.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36658964/pexels-photo-36658964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8844580/pexels-photo-8844580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "0935912edb",
     "kind": "short",
     "channel": "Channel3",
