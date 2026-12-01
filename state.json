@@ -1,5 +1,161 @@
 [
   {
+    "id": "31bd7de787",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Who Tried to Assassinate the Moon",
+    "idea": {
+      "title": "The Roman Emperor Who Tried to Assassinate the Moon",
+      "hook": "When Caligula ordered his entire army to attack the sea, nobody knew his true target was the ocean god—until his soldiers began striking the waves with swords.",
+      "beats": [
+        "Caligula gathers thousands of Roman legionaries on the shores of Gaul, facing the open water.",
+        "Instead of boarding ships to conquer Britain, the emperor commands his men to declare war on Neptune.",
+        "Soldiers desperately stab the splashing ocean and fill their helmets with seashells as 'spoils of war'.",
+        "This bizarre military campaign exposes the deep mental breakdown of Rome's most feared absolute ruler."
+      ],
+      "keywords": [
+        "roman emperor portrait",
+        "antique painting",
+        "historical engraving",
+        "roman bust sculpture",
+        "ancient map"
+      ],
+      "tags": [
+        "history",
+        "rome",
+        "caligula",
+        "documentary",
+        "shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Did Rome's emperor truly declare war on the ocean?",
+        "search": "roman emperor portrait marble bust sculpture",
+        "caption": "Did Rome's emperor truly declare war on the ocean?"
+      },
+      {
+        "narration": "In 40 AD, Caligula marched his legions to the northern coast of Gaul.",
+        "search": "antique painting roman army marching by the sea",
+        "caption": "In 40 AD, Caligula marched his legions to Gaul."
+      },
+      {
+        "narration": "Thousands of Roman soldiers gathered facing the open water of the English Channel.",
+        "search": "historical engraving roman legionaries on a beach",
+        "caption": "Thousands of Roman legionaries gathered on the coast."
+      },
+      {
+        "narration": "Rather than boarding ships to invade Britain, the emperor issued a bizarre command.",
+        "search": "ancient map of roman britannia and gaul",
+        "caption": "An invasion of Britain was suddenly abandoned."
+      },
+      {
+        "narration": "Caligula ordered his men to wage war against Neptune, the god of the sea.",
+        "search": "oil painting of neptune god of the sea crashing waves",
+        "caption": "Caligula ordered his men to attack Neptune."
+      },
+      {
+        "narration": "Shocked legionaries waded into the surf, desperately striking the splashing waves with their swords.",
+        "search": "historical illustration roman soldiers fighting the waves",
+        "caption": "Roman soldiers desperately struck the splashing waves."
+      },
+      {
+        "narration": "The emperor then commanded his troops to gather seashells as the ultimate spoils of war.",
+        "search": "antique manuscript illustration roman soldiers with seashells",
+        "caption": "Troops gathered seashells as spoils of war."
+      },
+      {
+        "narration": "This absurd campaign exposed the rapid psychological collapse of Rome's absolute ruler.",
+        "search": "roman bust sculpture dramatic lighting dark background",
+        "caption": "The campaign exposed Caligula's mental collapse."
+      },
+      {
+        "narration": "In 40 AD along the shores of Gaul, Emperor Caligula commanded his entire legion to face the open water.",
+        "search": "roman emperor portrait oil painting",
+        "caption": "Caligula assembled thousands of Roman legionaries in Gaul."
+      },
+      {
+        "narration": "Instead of boarding ships to conquer Britain, the absolute ruler ordered his men to declare war on Neptune.",
+        "search": "historical engraving of ancient roman soldiers",
+        "caption": "The emperor commanded his troops to wage war on Neptune."
+      },
+      {
+        "narration": "Soldiers desperately struck the splashing waves with swords and gathered seashells as spoils of war, sealing Caligula's historical infamy.",
+        "search": "roman bust sculpture museum exhibition",
+        "caption": "Roman soldiers collected seashells as spoils of war."
+      },
+      {
+        "narration": "Did Rome's emperor declare war on the sea god?",
+        "search": "roman bust sculpture",
+        "caption": "Did Rome declare war on Neptune?"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T11:05:20.663743+00:00",
+    "updated_at": "2026-12-01T11:15:44.578962+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-01T11:07:16.347550+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "342 chars (cat 352 de vua 55s)",
+        "at": "2026-12-01T11:08:19.863328+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "21.5s en-US-GuyNeural 4 cau",
+        "at": "2026-12-01T11:08:23.411430+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T11:08:24.245060+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-01T11:15:00.775550+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-01T11:15:00.825800+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 21.6s 14885271 bytes",
+        "at": "2026-12-01T11:15:44.351754+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T11:15:44.578942+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/32389701/pexels-photo-32389701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34563450/pexels-photo-34563450.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36062228/pexels-photo-36062228.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12585781/pexels-photo-12585781.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4362066/pexels-photo-4362066.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13092258/pexels-photo-13092258.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7153013/pexels-photo-7153013.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3738124/pexels-photo-3738124.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12667361/pexels-photo-12667361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37405776/pexels-photo-37405776.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29057039/pexels-photo-29057039.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13182492/pexels-photo-13182492.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "0eb718ef93",
     "kind": "short",
     "channel": "Channel2",
