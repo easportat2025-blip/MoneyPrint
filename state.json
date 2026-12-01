@@ -1,5 +1,162 @@
 [
   {
+    "id": "0eb718ef93",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How One Insult Destroyed the World’s Richest Empire",
+    "idea": {
+      "title": "How One Insult Destroyed the World’s Richest Empire",
+      "hook": "In 1218, Shah Muhammad humiliated Genghis Khan's messengers, unaware this single mistake would erase his empire from history.",
+      "beats": [
+        "Genghis Khan sent a peaceful trade caravan of 450 men to the Khwarazmian Empire.",
+        "Shah Muhammad executed the traders and shaved the heads of Mongol ambassadors.",
+        "Enraged by the insult, Genghis Khan diverted his entire army to wage total destruction.",
+        "Within two years, every major Khwarazmian city was burned, and Shah Muhammad died fleeing in exile."
+      ],
+      "keywords": [
+        "Genghis Khan painting",
+        "Mongol Empire map",
+        "Persian warrior portrait",
+        "ancient city siege engraving",
+        "medieval battle illustration"
+      ],
+      "tags": [
+        "#history",
+        "#mongolempire",
+        "#genghiskhan",
+        "#ancienthistory",
+        "#historyfacts",
+        "#documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 1218, one fatal insult erased the world's richest empire.",
+        "search": "Genghis Khan miniature painting manuscript",
+        "caption": "One insult destroyed the world's richest empire."
+      },
+      {
+        "narration": "Shah Muhammad ruled the vast Khwarazmian Empire across Persia and Central Asia.zada",
+        "search": "Persian warrior portrait medieval manuscript",
+        "caption": "Shah Muhammad ruled the massive Khwarazmian Empire."
+      },
+      {
+        "narration": "Genghis Khan dispatched a peaceful trade caravan of 450 men to establish diplomatic ties.",
+        "search": "Mongol horsemen caravan medieval illustration",
+        "caption": "A peaceful trade caravan entered Khwarazmian lands."
+      },
+      {
+        "narration": "Consumed by arrogance, Shah Muhammad executed the merchants and shaved the ambassadors' heads.",
+        "search": "medieval execution engraving historical scene",
+        "caption": "The Shah executed traders and humiliated ambassadors."
+      },
+      {
+        "narration": "The Mongol leader prayed on a holy mountain, weeping before vowing total retribution.",
+        "search": "Genghis Khan portrait painting",
+        "caption": "Genghis Khan swore total retribution for the insult."
+      },
+      {
+        "narration": "Instead of diplomacy, the Mongol war machine diverted its entire elite army westward.",
+        "search": "Mongol Empire medieval map manuscript",
+        "caption": "The Mongol war machine turned its sights west."
+      },
+      {
+        "narration": "Within two terrifying years, every major Khwarazmian city was reduced to ash.",
+        "search": "ancient city siege engraving battle",
+        "caption": "Every major Khwarazmian city was burned to ash."
+      },
+      {
+        "narration": "Shah Muhammad fled in destitution, dying abandoned on a lonely Caspian island.",
+        "search": "medieval fugitive exile illustration",
+        "caption": "The Shah died abandoned on a lonely island."
+      },
+      {
+        "narration": "In 1221, the great trading metropolis of Nishapur was utterly erased, leaving only pyramids of skulls.",
+        "search": "ancient city siege engraving 13th century medieval battle illustration",
+        "caption": "Nishapur erased from history"
+      },
+      {
+        "narration": "Genghis Khan left no stone standing, forever transforming the geopolitics of the Islamic world.",
+        "search": "Mongol Empire map old parchment manuscript cartography",
+        "caption": "The map of Asia rewritten"
+      },
+      {
+        "narration": "A single arrogant insult had completely eradicated the wealthiest empire of the thirteenth century.",
+        "search": "Genghis Khan portrait painting historical manuscript miniature",
+        "caption": "Destroyed by one fatal insult"
+      },
+      {
+        "narration": "One fatal insult erased the world's richest empire.",
+        "search": "Genghis Khan miniature painting manuscript",
+        "caption": "One insult destroyed an empire."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T09:13:48.456744+00:00",
+    "updated_at": "2026-12-01T09:40:21.076081+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-01T09:31:26.089259+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "403 chars (cat 288 de vua 55s)",
+        "at": "2026-12-01T09:32:27.733961+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.4s en-US-GuyNeural 5 cau",
+        "at": "2026-12-01T09:32:30.564813+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T09:32:31.515845+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-01T09:39:21.708474+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-01T09:39:21.754106+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.5s 16063825 bytes",
+        "at": "2026-12-01T09:40:20.832945+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T09:40:21.076061+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/39406501/pexels-photo-39406501.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35248220/pexels-photo-35248220.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37064608/pexels-photo-37064608.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37403766/pexels-photo-37403766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14251036/pexels-photo-14251036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/22775410/pexels-photo-22775410.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41298789/pexels-photo-41298789.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37252328/pexels-photo-37252328.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34547215/pexels-photo-34547215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15835377/pexels-photo-15835377.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39406502/pexels-photo-39406502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35075043/pexels-photo-35075043.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "d2fcd42edf",
     "kind": "short",
     "channel": "Channel2",
