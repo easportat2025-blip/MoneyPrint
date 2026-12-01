@@ -1,5 +1,161 @@
 [
   {
+    "id": "561ed4419f",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Who Forgot He Owned Rome",
+    "idea": {
+      "title": "The Roman Emperor Who Forgot He Owned Rome",
+      "hook": "In 410 AD, Emperor Honorius sat safely in Ravenna while the Visigoths sacked Rome—and wept only when he learned his favorite pet chicken died.",
+      "beats": [
+        "Emperor Honorius ignored desperate pleas for help from Rome, preferring to spend his days feeding poultry in his palace.",
+        "When messengers burst in to report that 'Rome has perished,' the emperor panicked, thinking they meant his beloved pet hen named Roma.",
+        "Upon realizing they meant the entire capital city of the Western Roman Empire, Honorius reportedly sighed in deep relief.",
+        "His total detachment from reality crippled imperial defenses, sealing the collapse of Rome from within."
+      ],
+      "keywords": [
+        "ancient roman emperor portrait",
+        "medieval painting king throne",
+        "historical bust sculpture marble",
+        "old manuscript engraving history",
+        "ancient rome ruins oil painting"
+      ],
+      "tags": [
+        "RomanEmpire",
+        "HistoryDocumentary",
+        "AncientHistory",
+        "Channel2",
+        "HistoricalFigures"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 410 AD, Emperor Honorius watched Rome fall while mourning his pet chicken.",
+        "search": "ancient roman emperor portrait marble bust sculpture",
+        "caption": "Did an emperor cry over a chicken as Rome fell?"
+      },
+      {
+        "narration": "As the Visigoths marched on Italy, Honorius hid safely behind the impenetrable marshes of Ravenna.",
+        "search": "medieval painting king throne golden hall interior",
+        "caption": "Honorius hid in Ravenna while Rome burned."
+      },
+      {
+        "narration": "Desperate pleas for military relief from the ancient capital were systematically ignored by the imperial court.",
+        "search": "historical bust sculpture marble roman official",
+        "caption": "Pleas for help from Rome were ignored."
+      },
+      {
+        "narration": "Instead of governing, the emperor preferred spending his days feeding his prized flock of poultry.",
+        "search": "old manuscript engraving history monk writing manuscript",
+        "caption": "Honorius preferred feeding his pet poultry."
+      },
+      {
+        "narration": "Messengers finally burst into the palace shouting the terrifying news that Rome had perished.",
+        "search": "ancient rome ruins oil painting dramatic fire",
+        "caption": "Messengers announced the fall of Rome."
+      },
+      {
+        "narration": "Honorius panicked immediately, fearing the worst for his beloved pet hen named Roma.",
+        "search": "ancient roman coin profile emperor face close up",
+        "caption": "Honorius panicked over his favorite hen, Roma."
+      },
+      {
+        "narration": "Upon learning they meant the actual city, the emperor reportedly sighed in profound relief.",
+        "search": "medieval painting king looking confused relief",
+        "caption": "He sighed in relief when it wasn't the chicken."
+      },
+      {
+        "narration": "This total detachment crippled imperial defenses, sealing the catastrophic collapse of the Western empire from within.",
+        "search": "ancient rome ruins oil painting dramatic destruction",
+        "caption": "Total detachment sealed the empire's collapse."
+      },
+      {
+        "narration": "In August 410 AD, King Alaric and the Visigoths breached the ancient walls, laying siege to the eternal city.",
+        "search": "ancient rome ruins oil painting",
+        "caption": "Visigoths breach the walls of Rome in 410 AD"
+      },
+      {
+        "narration": "As citizens starved and defenders fell, Honorius remained hundreds of miles away in the marshy safety of Ravenna.",
+        "search": "medieval painting king throne",
+        "caption": "Honorius hides safely in Ravenna"
+      },
+      {
+        "narration": "His fatal apathy ensured that while his pet chicken lived on, the Western Roman Empire perished forever.",
+        "search": "historical bust sculpture marble",
+        "caption": "The final collapse of the Western Roman Empire"
+      },
+      {
+        "narration": "The Western Roman Empire was crumbling from within, facing catastrophic financial ruin and military failure.",
+        "search": "ancient rome ruins oil painting",
+        "caption": "An empire fracturing from within."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-01T17:26:44.216940+00:00",
+    "updated_at": "2026-12-01T17:30:12.911248+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-01T17:27:47.767124+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "401 chars (cat 212 de vua 55s)",
+        "at": "2026-12-01T17:28:19.345094+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.1s en-US-GuyNeural 5 cau",
+        "at": "2026-12-01T17:28:22.425339+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-01T17:28:23.073612+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-01T17:29:38.380126+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-01T17:29:38.415665+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.1s 17867061 bytes",
+        "at": "2026-12-01T17:30:12.719430+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-01T17:30:12.911236+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/32389701/pexels-photo-32389701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37421780/pexels-photo-37421780.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/25388614/pexels-photo-25388614.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8546110/pexels-photo-8546110.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41347448/pexels-photo-41347448.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1461996/pexels-photo-1461996.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31386558/pexels-photo-31386558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38041899/pexels-photo-38041899.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26975948/pexels-photo-26975948.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7806354/pexels-photo-7806354.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27913959/pexels-photo-27913959.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38295938/pexels-photo-38295938.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "31bd7de787",
     "kind": "short",
     "channel": "Channel2",
