@@ -1,5 +1,167 @@
 [
   {
+    "id": "b5d989a226",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao đứng dậy đột ngột làm mắt bạn tối sầm lại?",
+    "idea": {
+      "title": "Tại sao đứng dậy đột ngột làm mắt bạn tối sầm lại?",
+      "hook": "Bạn vừa đứng dậy khỏi ghế và toàn bộ thế giới biến thành màu đen trong 3 giây? Đây không phải do bạn bị yếu, mà là cơ thể vừa kích hoạt chế độ sinh tồn khẩn cấp.",
+      "beats": [
+        "Khi đứng lên đột ngột, trọng lực kéo hàng trăm milliliter máu dồn xuống chân trong chớp mắt.",
+        "Huyết áp ở não tụt nhanh khiến lượng oxy cấp cho võng mạc bị gián đoạn tạm thời.",
+        "Võng mạc mất điện năng khiến thị giác bị ngắt, tạo ra hiệu ứng nhìn thấy bóng tối hoặc vì sao.",
+        "Các cảm biến áp suất Baroreceptor ở cổ lập tức ép tim đập mạnh hơn để bơm máu ngược lên não."
+      ],
+      "keywords": [
+        "dizziness standing up perspective",
+        "blood flow heart pumping animation",
+        "gravity pull downward abstract",
+        "dark vision tunnel effect",
+        "human brain neuron firing space"
+      ],
+      "tags": [
+        "sức khỏe",
+        "mẹo cơ thể",
+        "sinh học thú vị",
+        "hiện tượng cơ thể",
+        "khoa học đời sống"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Vừa đứng dậy đã tối sầm mắt 3 giây? Không phải do bạn bị yếu.",
+        "search": "3d animation person standing up quickly from sofa dizziness",
+        "caption": "Tối sầm mắt 3 giây khi đứng dậy?"
+      },
+      {
+        "narration": "Ngay khoảnh khắc bạn đứng dậy, trọng lực trút hàng trăm milliliter máu xuống hai chân.",
+        "search": "3d animation human body blood flowing down to legs",
+        "caption": "Nửa lít máu dồn xuống chân"
+      },
+      {
+        "narration": "Lượng máu cung cấp lên vùng não tụt dốc không phanh chỉ trong một chớp mắt.",
+        "search": "motion graphics human brain blood pressure drop animation",
+        "caption": "Áp suất máu lên não giảm tụt dốc"
+      },
+      {
+        "narration": "Thiếu máu đột ngột khiến bộ phận nhạy cảm nhất bị thiếu oxy ngay lập tức: võng mạc.",
+        "search": "3d animation human eye structure retina zoom",
+        "caption": "Võng mạc bị gián đoạn oxy"
+      },
+      {
+        "narration": "Tương tự một chiếc máy quay bị ngắt điện, tế bào thị giác tạm thời dừng hoạt động.",
+        "search": "motion graphics dark tunnel vision POV camera effect",
+        "caption": "Thị giác bị sập nguồn tạm thời"
+      },
+      {
+        "narration": "Toàn bộ tầm nhìn của bạn chuyển thành bóng tối hoặc bùng lên những đốm sáng lấp lánh.",
+        "search": "3d animation sparkles flashes of light visual effect",
+        "caption": "Bóng tối hoặc vì sao xuất hiện"
+      },
+      {
+        "narration": "Nếu nguồn cấp máu không được phục hồi ngay, bạn sẽ bị mất thăng bằng và ngất xỉu.",
+        "search": "3d animation person losing balance dizziness indoor",
+        "caption": "Nguy cơ mất thăng bằng và ngất"
+      },
+      {
+        "narration": "Nhưng ngay lúc này, hệ thống cảm biến khẩn cấp ở động mạch cổ đã phát hiện ra nguy hiểm.",
+        "search": "3d animation human neck arteries baroreceptors glow",
+        "caption": "Cảm biến ở cổ kích hoạt báo động"
+      },
+      {
+        "narration": "Cảm biến Baroreceptor lập tức gửi tín hiệu điện khẩn cấp về não bộ để bật chế độ báo động.",
+        "search": "hoat hinh 3d tin hieu dien truyen qua day than kinh nao",
+        "caption": "Cảm biến gửi tín hiệu khẩn cấp về não"
+      },
+      {
+        "narration": "Não phản ứng bằng cách ra lệnh cho tim đập nhanh hơn và co bóp mạnh hơn để tăng áp lực máu.",
+        "search": "hoat hinh 3d qua tim co bop dap nhanh bom mau",
+        "caption": "Tim đập nhanh hơn để tăng áp lực máu"
+      },
+      {
+        "narration": "Đồng thời, các mạch máu dưới chân và bụng siết chặt lại, ép dòng máu dồn ngược trở lại thân trên.",
+        "search": "hoat hinh 3d mach mau co lai dong mau di len",
+        "caption": "Mạch máu siết chặt ép máu dồn ngược lên"
+      },
+      {
+        "narration": "Chỉ trong 3 giây, oxy nạp đầy lại cho võng mạc và khung cảnh trước mắt bạn lập tức sáng trở lại.",
+        "search": "hoat hinh 3d con mat sang len nhin thay lai",
+        "caption": "Oxy quay lại võng mạc, thị giác phục hồi"
+      },
+      {
+        "narration": "Hiện tượng này hoàn toàn lành tính, nhưng đứng dậy từ từ sẽ giúp tim bạn tránh được cú sốc áp suất này.",
+        "search": "hoat hinh 3d nguoi dung len tu tu khoi ghe sofa",
+        "caption": "Đứng dậy từ từ giúp tim tránh sốc áp suất"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-02T11:34:36.514101+00:00",
+    "updated_at": "2026-12-02T11:38:36.471877+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-02T11:36:12.081514+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "512 chars",
+        "at": "2026-12-02T11:36:53.928113+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "35.6s vi-VN-NamMinhNeural 9 cau",
+        "at": "2026-12-02T11:37:10.780534+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-02T11:37:11.940906+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-02T11:37:25.780484+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-02T11:37:25.827259+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 35.6s 29672070 bytes",
+        "at": "2026-12-02T11:38:36.238884+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-02T11:38:36.471859+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/5213003/5213003-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/6513459/6513459-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7640248/7640248-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15283169/15283169-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/39621479/16888894_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/37656579/15962641_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6389054/6389054-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/34995047/14826086_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/33100058/14108971_1440_2560_60fps.mp4",
+      "https://videos.pexels.com/video-files/15915221/15915221-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7055547/7055547-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/7231373/7231373-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/8347520/8347520-uhd_1440_2732_25fps.mp4"
+    ]
+  },
+  {
     "id": "8f79b730b4",
     "kind": "short",
     "channel": "Channel3",
