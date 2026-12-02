@@ -1,5 +1,161 @@
 [
   {
+    "id": "a1627f2c42",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman emperor who executed his own son over a map",
+    "idea": {
+      "title": "The Roman emperor who executed his own son over a map",
+      "hook": "When Emperor Constantine ordered the execution of his own eldest son, Crispus, the entire Roman world fell into a stunned, terrified silence.",
+      "beats": [
+        "Crispus was Rome's greatest military commander, winning vital battles and securing the empire's borders from invaders.",
+        "Empress Fausta, driven by ambition for her own sons, whispered deadly falsehoods into Constantine's ear about a treasonous plot.",
+        "Without a trial, the aging emperor ordered his victorious son executed in secret, believing he had saved his crown.",
+        "Weeks later, discovering the absolute truth of his son's complete innocence, Constantine executed Fausta by boiling her alive in her own bath."
+      ],
+      "keywords": [
+        "roman bust sculpture",
+        "ancient roman portrait painting",
+        "roman emperor art",
+        "historical oil painting palace",
+        "ancient manuscript engraving"
+      ],
+      "tags": [
+        "ancient history",
+        "roman empire",
+        "constantine",
+        "historical mystery",
+        "true story"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Why did Emperor Constantine execute his own victorious son?",
+        "search": "constantine the great marble bust sculpture",
+        "caption": "Why did Emperor Constantine execute his own son?"
+      },
+      {
+        "narration": "In 326 AD, the Roman Empire was stunned when Caesar Crispus suddenly vanished from official records.",
+        "search": "ancient roman map engraving world",
+        "caption": "In 326 AD, Rome’s heir vanished from history."
+      },
+      {
+        "narration": "Crispus was Constantine’s eldest son and supreme commander, famous for crushing rebel fleets at the Hellespont.",
+        "search": "crispus roman coin portrait antique",
+        "caption": "Crispus was Rome’s brilliant military commander."
+      },
+      {
+        "narration": "His victories and growing authority over frontier provinces made him immensely popular among the legions.",
+        "search": "ancient roman manuscript engraving war map",
+        "caption": "Crispus gained dangerous influence over imperial territories."
+      },
+      {
+        "narration": "Empress Fausta, seeking to secure the throne for her own sons, targeted the young commander.",
+        "search": "empress fausta roman bust sculpture",
+        "caption": "Empress Fausta plotted to destroy her stepson."
+      },
+      {
+        "narration": "She convinced the paranoid emperor that Crispus was plotting a coup to seize the crown.",
+        "search": "historical oil painting palace roman emperor throne",
+        "caption": "Fausta accused Crispus of treason against the Emperor."
+      },
+      {
+        "narration": "Driven by fear, Constantine ordered his eldest son executed in secret without a trial.",
+        "search": "ancient roman empire dark dungeon engraving",
+        "caption": "Constantine executed his victorious heir without trial."
+      },
+      {
+        "narration": "Only weeks later did the emperor uncover the deadly truth behind his wife's conspiracy.",
+        "search": "ancient roman portrait painting Emperor mourning",
+        "caption": "A devastating truth was about to be revealed."
+      },
+      {
+        "narration": "In 326 AD, the grieving Roman emperor discovered that his wife Fausta had manufactured the treason charges out of pure dynastic ambition.",
+        "search": "ancient roman portrait painting of empress fausta",
+        "caption": "The conspiracy exposed"
+      },
+      {
+        "narration": "Overwhelmed by fury and remorse, Constantine commanded that Fausta be executed by suffocation in the hyper-heated steam of her private bathhouse.",
+        "search": "historical oil painting palace roman interior",
+        "caption": "Vengeance in the bathhouse"
+      },
+      {
+        "narration": "Though the dynasty survived, this bloody royal murder shattered Constantine's legacy, forever staining the triumph of the first Christian emperor.",
+        "search": "roman emperor art constantine the great statue",
+        "caption": "A stained legacy"
+      },
+      {
+        "narration": "When Emperor Constantine executed his eldest son in 326 AD, the Roman world fell silent.",
+        "search": "roman emperor art",
+        "caption": "Constantine's shocking execution of his son"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-02T14:36:19.773712+00:00",
+    "updated_at": "2026-12-02T14:43:54.820758+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-02T14:40:37.439233+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "416 chars (cat 240 de vua 55s)",
+        "at": "2026-12-02T14:41:28.416558+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "28.4s en-US-GuyNeural 6 cau",
+        "at": "2026-12-02T14:41:32.351742+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-02T14:41:33.347886+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-02T14:43:02.339306+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-02T14:43:02.391878+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 28.4s 12810801 bytes",
+        "at": "2026-12-02T14:43:54.559657+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-02T14:43:54.820741+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/10819063/pexels-photo-10819063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3837487/pexels-photo-3837487.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15070606/pexels-photo-15070606.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11731096/pexels-photo-11731096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16846765/pexels-photo-16846765.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39534336/pexels-photo-39534336.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40151876/pexels-photo-40151876.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17108716/pexels-photo-17108716.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29057035/pexels-photo-29057035.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8164993/pexels-photo-8164993.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19486235/pexels-photo-19486235.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38182794/pexels-photo-38182794.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "81f990b8e7",
     "kind": "long",
     "channel": "seigh",
