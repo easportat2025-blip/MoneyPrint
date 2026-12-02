@@ -1,5 +1,127 @@
 [
   {
+    "id": "33afa8c7ed",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The king who bought a kingdom and paid for it with his life",
+    "idea": {
+      "title": "The king who bought a kingdom and paid for it with his life",
+      "hook": "King Attalus III of Pergamum hated ruling so much that he gave his entire empire to Rome in his will.",
+      "beats": [
+        "Obsessed with botany and medicine rather than politics, King Attalus III spent his days poisoning his own subjects to test new cures.",
+        "Realizing his paranoid reign would inevitably end in violent overthrow, he devised a radical exit strategy.",
+        "Upon his death in 133 BC, his will revealed a shocking clause: the entire wealthy kingdom of Pergamum was bequeathed directly to the Roman Republic.",
+        "This unprecedented act sparked a bloody civil war, proving that an empire given away is far deadlier than one conquered."
+      ],
+      "keywords": [
+        "antique crown",
+        "ancient map",
+        "royal portrait",
+        "vintage gold coin",
+        "oil painting king"
+      ],
+      "tags": [
+        "history",
+        "ancient empires",
+        "rome",
+        "mysteries",
+        "shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "King Attalus III hated ruling so much he gave his empire to Rome.",
+        "search": "antique crown gold artifact",
+        "caption": "The king who gifted away an empire"
+      },
+      {
+        "narration": "In 138 BC, the monarch of Pergamum ignored affairs of state entirely.",
+        "search": "ancient map parchment scroll",
+        "caption": "Pergamum, 138 BC"
+      },
+      {
+        "narration": "Attalus III preferred botany and medicine to politics.",
+        "search": "oil painting king portrait",
+        "caption": "King Attalus III"
+      },
+      {
+        "narration": "He spent his royal days testing poisons on his own subjects.",
+        "search": "vintage gold coin roman profile",
+        "caption": "A paranoid reign"
+      },
+      {
+        "narration": "He also experimented with antidotes to cure his paranoia.",
+        "search": "renaissance poison mixing illustration",
+        "caption": "Botanical experiments"
+      },
+      {
+        "narration": "Realizing an overthrow was inevitable, he devised a radical exit strategy.",
+        "search": "roman senate engraving black and white",
+        "caption": "Planning a radical exit"
+      },
+      {
+        "narration": "Upon his death in 133 BC, his will stunned the Mediterranean.",
+        "search": "ancient roman manuscript parchment",
+        "caption": "The 133 BC will"
+      },
+      {
+        "narration": "The entire wealthy kingdom of Pergamum was bequeathed directly to the Roman Republic.",
+        "search": "ancient marble bust statue profile",
+        "caption": "An empire bequeathed to Rome"
+      },
+      {
+        "narration": "In 133 BC, this unprecedented inheritance bypassed all royal heirs and directly provoked the Roman Senate.",
+        "search": "ancient map engraving",
+        "caption": "Rome inherits the wealthy kingdom of Pergamum."
+      },
+      {
+        "narration": "The sudden transfer sparked a brutal civil war across Asia Minor led by the rebel Aristonicus.",
+        "search": "antique crown and vintage gold coin",
+        "caption": "A brutal civil war erupts over the vacant throne."
+      },
+      {
+        "narration": "Attalus bought his escape from politics, but his final gift ultimately forged the foundation of Rome's eastern empire.",
+        "search": "oil painting king",
+        "caption": "An empire given away proves deadlier than one conquered."
+      }
+    ],
+    "error": "invalid json: {\"scenes\":[{\"narration\":\"This king hated ruling so much he gave away his empire.\",\"search\":\"antique crown gold artifact museum display close up\",\"caption\":\"The king who gave away his empire\"},{\"narration\",\"search\":\"royal portrait painting of a hellenistic monarch\",\"caption\":\"King Attalus III of Perg",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-02T22:35:07.143590+00:00",
+    "updated_at": "2026-12-02T22:42:47.484803+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-02T22:41:37.439295+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "361 chars (cat 453 de vua 55s)",
+        "at": "2026-12-02T22:42:09.562361+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "23.5s en-US-GuyNeural 4 cau",
+        "at": "2026-12-02T22:42:13.760702+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-02T22:42:14.541975+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "invalid json: {\"scenes\":[{\"narration\":\"This king hated ruling so much he gave away his empire.\",\"search\":\"antique crown gold artifact museum display close up\",\"caption\":\"The king who gave away his empire\"},{\"narration\",\"search\":\"royal portrait painting of a hellenistic monarch\",\"caption\":\"King Attalus III of Perg",
+        "at": "2026-12-02T22:42:47.484782+00:00"
+      }
+    }
+  },
+  {
     "id": "89d756dbe0",
     "kind": "short",
     "channel": "Channel3",
