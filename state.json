@@ -1,5 +1,162 @@
 [
   {
+    "id": "543a5aa74c",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The King Who Wore Two Shirts to His Execution",
+    "idea": {
+      "title": "The King Who Wore Two Shirts to His Execution",
+      "hook": "In 1649, King Charles I stepped onto the executioner's scaffold wearing two heavy shirts—not out of fear, but to hide a final secret from his enemies.",
+      "beats": [
+        "Charles I was sentenced to death for high treason after losing the English Civil War.",
+        "On a freezing January morning, he requested an extra linen shirt before walking outside.",
+        "He feared the cold would make him shiver, and the crowd would mistake it for fear.",
+        "He delivered his final speech with total composure before the axe fell."
+      ],
+      "keywords": [
+        "Charles I execution painting",
+        "English Civil War portrait",
+        "Tower of London engraving",
+        "17th century king portrait",
+        "Royal execution block"
+      ],
+      "tags": [
+        "#history",
+        "#britishhistory",
+        "#kingcharles",
+        "#documentary",
+        "#shorts",
+        "#ancienthistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 1649, King Charles I wore two shirts to his execution.",
+        "search": "Charles I execution painting",
+        "caption": "Why did a doomed king wear two shirts?"
+      },
+      {
+        "narration": "The English Civil War had ended in total defeat for the monarch.",
+        "search": "English Civil War portrait",
+        "caption": "Defeated in the English Civil War"
+      },
+      {
+        "narration": "Parliamentary forces convicted him of high treason against the state.",
+        "search": "Tower of London engraving",
+        "caption": "Tried and convicted of high treason"
+      },
+      {
+        "narration": "On a freezing January morning, he requested an extra linen garment.",
+        "search": "17th century king portrait",
+        "caption": "A bitterly cold January morning in London"
+      },
+      {
+        "narration": "He feared the winter chill would cause his body to visibly shiver.",
+        "search": "Royal execution block",
+        "caption": "Terror or just the freezing winter chill?"
+      },
+      {
+        "narration": "The monarch refused to give his enemies the satisfaction of seeing panic.",
+        "search": "Charles I of England oil painting",
+        "caption": "Determined to show zero fear"
+      },
+      {
+        "narration": "He stepped onto the scaffold outside the Banqueting House with total composure.",
+        "search": "Banqueting House London 17th century engraving",
+        "caption": "Stepping onto the fatal scaffold"
+      },
+      {
+        "narration": "His final speech defended royal authority before the axe fell.",
+        "search": "1649 execution of Charles I illustration",
+        "caption": "His final words before the execution"
+      },
+      {
+        "narration": "In the bitter cold of January 1649, Charles knelt and placed his head onto the wooden execution block.",
+        "search": "execution of Charles I scaffold oil painting",
+        "caption": "Placing his head on the block in January 1649"
+      },
+      {
+        "narration": "With a single stroke of the axe, the executioner severed his head, ending the reign of the monarch.",
+        "search": "execution of Charles I 1649 Dutch engraving",
+        "caption": "A single axe blow ended the English monarchy"
+      },
+      {
+        "narration": "The extra shirt succeeded—Charles never shivered, denying his enemies the satisfaction of seeing him tremble.",
+        "search": "King Charles I 17th century portrait oil painting",
+        "caption": "The extra shirt hid his shiver, preserving royal dignity"
+      },
+      {
+        "narration": "Why did Charles I wear two shirts to his execution?",
+        "search": "Charles I of England portrait oil painting",
+        "caption": "Why did Charles I wear two shirts to his execution?"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-02T17:41:50.089476+00:00",
+    "updated_at": "2026-12-02T17:46:05.399324+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-02T17:43:15.813891+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "401 chars (cat 273 de vua 55s)",
+        "at": "2026-12-02T17:43:47.786603+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.5s en-US-GuyNeural 5 cau",
+        "at": "2026-12-02T17:43:51.767734+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-02T17:43:52.302470+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-02T17:45:37.624118+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-02T17:45:37.653145+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.5s 15158755 bytes",
+        "at": "2026-12-02T17:46:05.185847+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-02T17:46:05.399313+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/37971449/pexels-photo-37971449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9268720/pexels-photo-9268720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17068696/pexels-photo-17068696.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38876932/pexels-photo-38876932.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38728694/pexels-photo-38728694.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16470341/pexels-photo-16470341.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39035044/pexels-photo-39035044.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15086282/pexels-photo-15086282.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36429812/pexels-photo-36429812.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38252619/pexels-photo-38252619.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1390361/pexels-photo-1390361.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10751357/pexels-photo-10751357.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "a1627f2c42",
     "kind": "short",
     "channel": "Channel2",
