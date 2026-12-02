@@ -1,5 +1,167 @@
 [
   {
+    "id": "8f79b730b4",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao nhìn gương trong tối 1 phút làm mặt bạn biến dạng?",
+    "idea": {
+      "title": "Tại sao nhìn gương trong tối 1 phút làm mặt bạn biến dạng?",
+      "hook": "Bạn có biết nếu nhìn chằm chằm vào gương trong phòng tối quá 60 giây, não bạn sẽ tự chế ra một khuôn mặt quái vật?",
+      "beats": [
+        "Đây là Hiệu ứng Caputo khi mắt bị thiếu ánh sáng và thông tin thị giác trầm trọng.",
+        "Vỏ não thị giác không nhận đủ tín hiệu nên tự động lấp đầy khoảng trống bằng các đường nét giả lập.",
+        "Kết quả là các chi tiết trên mặt bạn bị làm mờ, méo mó hoặc lồng ghép thành khuôn mặt người lạ.",
+        "Đây hoàn toàn không phải ma quỷ mà là cơ chế tự điền dữ liệu để tiết kiệm năng lượng của bộ não."
+      ],
+      "keywords": [
+        "person looking in mirror dark room",
+        "human eye pupil close up",
+        "brain visual cortex animation",
+        "shadowy face reflection in mirror",
+        "optical illusion dark room"
+      ],
+      "tags": [
+        "giai thich khoa hoc",
+        "hieu ung caputo",
+        "bi mat co the",
+        "channel3",
+        "kham pha"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Bạn có biết nhìn gương trong tối 60 giây làm mặt biến dạng?",
+        "search": "nguoi nhin vao gương phong toi 3d animation",
+        "caption": "Nhìn gương trong tối 60 giây biến dạng mặt?"
+      },
+      {
+        "narration": "Đây là Hiệu ứng Caputo khi mắt bị thiếu ánh sáng và thông tin thị giác trầm trọng.",
+        "search": "dong tu mat phong to can canh motion graphics",
+        "caption": "Hiệu ứng Caputo khi thiếu ánh sáng"
+      },
+      {
+        "narration": "Vỏ não thị giác không nhận đủ tín hiệu nên tự động lấp đầy khoảng trống.",
+        "search": "bo nao hoat dong xu ly hinh anh 3d animation",
+        "caption": "Vỏ não tự động lấp đầy khoảng trống"
+      },
+      {
+        "narration": "Nó tạo ra các đường nét giả lập để bù đắp lượng thông tin thiếu hụt.",
+        "search": "duong net khuon mat mo ao trong guong motion graphics",
+        "caption": "Tạo đường nét giả lập"
+      },
+      {
+        "narration": "Kết quả là các chi tiết trên mặt bạn bị làm mờ hoặc méo mó.",
+        "search": "hinh anh phan chieu trong guong bi bien dang 3d",
+        "caption": "Chi tiết mặt bị méo mó"
+      },
+      {
+        "narration": "Đáng sợ hơn, não có thể lồng ghép chúng thành khuôn mặt người lạ.",
+        "search": "bong nguoi bi an trong guong phong toi animation",
+        "caption": "Lồng ghép thành khuôn mặt người lạ"
+      },
+      {
+        "narration": "Nhiều người lầm tưởng đây là hiện tượng siêu nhiên hay ma quỷ.",
+        "search": "nguoi so hai nhin vao guong ban dem 3d render",
+        "caption": "Nhiều người lầm tưởng là ma quỷ"
+      },
+      {
+        "narration": "Nhưng thực chất đây chỉ là cơ chế tự điền dữ liệu của bộ não.",
+        "search": "te bao than kinh nao bo ket noi motion graphics",
+        "caption": "Cơ chế tự điền dữ liệu của não"
+      },
+      {
+        "narration": "Hiện tượng này được gọi là Hiệu ứng Caputo, xảy ra khi mắt bị thiếu ánh sáng và thông tin thị giác trầm trọng.",
+        "search": "human eye pupil close up 3d animation",
+        "caption": "Hiệu ứng Caputo khi thiếu ánh sáng"
+      },
+      {
+        "narration": "Vỏ não thị giác không nhận đủ tín hiệu nên tự động lấp đầy khoảng trống bằng các đường nét giả lập.",
+        "search": "brain visual cortex animation motion graphics",
+        "caption": "Não tự động lấp đầy khoảng trống"
+      },
+      {
+        "narration": "Kết quả là các chi tiết trên mặt bạn bị làm mờ, méo mó hoặc lồng ghép thành khuôn mặt người lạ.",
+        "search": "shadowy face reflection in mirror dark room",
+        "caption": "Khuôn mặt trong gương bị méo mó"
+      },
+      {
+        "narration": "Nhiều người lầm tưởng đây là hiện tượng siêu nhiên hay ma quỷ xuất hiện trong phòng tối.",
+        "search": "person looking in mirror dark room isometric",
+        "caption": "Nhiều người lầm tưởng là ma quỷ"
+      },
+      {
+        "narration": "Nhưng thực chất đây chỉ là cơ chế tự điền dữ liệu để tiết kiệm năng lượng của bộ não.",
+        "search": "optical illusion dark room explainer animation",
+        "caption": "Não tự điền dữ liệu để tiết kiệm năng lượng"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-02T05:18:28.474558+00:00",
+    "updated_at": "2026-12-02T05:37:04.432551+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-02T05:35:07.387057+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "480 chars",
+        "at": "2026-12-02T05:35:39.152862+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "31.0s vi-VN-NamMinhNeural 7 cau",
+        "at": "2026-12-02T05:35:53.839733+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-02T05:35:54.712608+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-02T05:36:09.741958+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-02T05:36:09.789680+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 31.1s 27794544 bytes",
+        "at": "2026-12-02T05:37:04.222278+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-02T05:37:04.432532+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/41172895/17632939_1080_1920_50fps.mp4",
+      "https://videos.pexels.com/video-files/39624617/16890540_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15863503/15863503-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7576281/7576281-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/41275264/17684543_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/8322045/8322045-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/34708325/14711502_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/39695476/16924476_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/9710753/9710753-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/35640124/15104185_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/3713692/3713692-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/8322048/8322048-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/6492167/6492167-uhd_1440_2732_25fps.mp4"
+    ]
+  },
+  {
     "id": "a14bcc0c98",
     "kind": "short",
     "channel": "Channel3",
