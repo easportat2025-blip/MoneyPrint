@@ -1,4 +1,4 @@
-# Daily ping 01/12/2026
+# Daily ping 03/12/2026
 
 _Refresh that bai - dung so lieu cu ngay 2026-10-24._
 
@@ -9,27 +9,27 @@ Total views (all tracked): **93105** (+5513 vs snapshot truoc)
 ## Video moi (0)
 
 ## Fail (6)
-- The Roman Emperor Who Tried to Assassinate the Moon :: token refresh failed: 400 {
+- lý do ánh sáng sao trời bạn thấy thực ra đã chết từ lâu :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- How One Insult Destroyed the World’s Richest Empire :: token refresh failed: 400 {
+- The King Who Wore Two Shirts to His Execution :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- How a Crossbow Bolt Ended England’s Greatest Warrior :: token refresh failed: 400 {
+- The Roman emperor who executed his own son over a map :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- Tại sao thói quen rung đùi thực ra lại cứu cơ thể bạn? :: token refresh failed: 400 {
+- The Macabre Trial of a Dead Pope: The Cadaver Synod :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- The Roman Emperor Murdered for Making Soldiers Farm :: token refresh failed: 400 {
+- Tại sao đứng dậy đột ngột làm mắt bạn tối sầm lại? :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
-- Tại sao lướt điện thoại ngay khi ngủ dậy khiến bạn mệt  :: token refresh failed: 400 {
+- Tại sao nhìn gương trong tối 1 phút làm mặt bạn biến dạ :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
