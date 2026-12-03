@@ -1,5 +1,167 @@
 [
   {
+    "id": "2bde01177e",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao khoảng cách giữa bạn và trạm ISS gần hơn bạn tưởng?",
+    "idea": {
+      "title": "Tại sao khoảng cách giữa bạn và trạm ISS gần hơn bạn tưởng?",
+      "hook": "Trạm vũ trụ quốc tế ISS bay lơ lửng ngoài kia, thực ra khoảng cách từ nó đến bạn chỉ bằng quãng đường từ Hà Nội đến một tỉnh lân cận.",
+      "beats": [
+        "ISS chỉ cách bề mặt Trái Đất khoảng 400 km, một khoảng cách cực kỳ ngắn tính theo thang đo vũ trụ.",
+        "Nếu bạn lái xe hơi thẳng đứng lên trời với tốc độ cao tốc, bạn có thể chạm tới ISS trong vòng chưa đầy 5 tiếng.",
+        "Tuy nhiên, ranh giới giữa an toàn trên mặt đất và vùng chết chóc ngoài không gian chỉ mỏng manh đúng một lớp khí quyển.",
+        "Lý do các phi hành gia vẫn có thể nhìn thấy chi tiết lục địa và ánh đèn thành phố rõ mồn một mỗi đêm."
+      ],
+      "keywords": [
+        "iss orbit height",
+        "space station distance",
+        "earth atmosphere layer",
+        "low earth orbit",
+        "satellite view"
+      ],
+      "tags": [
+        "iss",
+        "vutru",
+        "khoahoc",
+        "channel3",
+        "khampha"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Chỉ 400 cây số từ bạn đến Trạm Vũ Trụ ISS.",
+        "search": "3d animation ban phim may tinh va coc ca phe",
+        "caption": "Khoảng cách tới ISS gần hơn bạn tưởng"
+      },
+      {
+        "narration": "Khoảng cách này chỉ bằng một chuyến xe từ Hà Nội đi tỉnh bên cạnh.",
+        "search": "isometric render oto dang chay tren duong cao toc",
+        "caption": "Gần bằng quãng đường đi tỉnh lân cận"
+      },
+      {
+        "narration": "Tính theo thang đo vũ trụ thì đây là một khoảng cách cực kỳ ngắn.",
+        "search": "motion graphics qua dia cau xoay 3d",
+        "caption": "Quá ngắn tính theo thang đo vũ trụ"
+      },
+      {
+        "narration": "Nếu lái xe thẳng đứng lên trời, bạn có thể tới đó trong chưa đầy 5 tiếng.",
+        "search": "explainer animation nguoi ngoi trong xe hoi nhin len troi",
+        "caption": "Lái xe 5 tiếng là tới không gian"
+      },
+      {
+        "narration": "Nhưng ngăn cách bạn với ngoài vũ trụ chỉ là một lớp khí quyển mỏng manh.",
+        "search": "cartoony 3d lop khuyen quyen bao quanh trai dat",
+        "caption": "Chỉ cách một lớp khí quyển mỏng"
+      },
+      {
+        "narration": "Đó là ranh giới mong manh giữa mặt đất an toàn và vùng chết chóc ngoài kia.",
+        "search": "3d animation nguoi nhin qua cua so nha vao ban dem",
+        "caption": "Ranh giới giữa an toàn và tử thần"
+      },
+      {
+        "narration": "Nhờ khoảng cách quá gần này mà các phi hành gia nhìn rõ đèn thành phố mỗi đêm.",
+        "search": "motion graphics anh sang thanh phố nhap nhay ban dem",
+        "caption": "Nhìn rõ đèn thành phố từ vũ trụ"
+      },
+      {
+        "narration": "Bạn có thể thấy rõ cả lục địa nếu đứng ở vị trí của họ lúc này.",
+        "search": "isometric render man hinh dien thoai hien thi ban do",
+        "caption": "Thấy rõ từng chi tiết lục địa"
+      },
+      {
+        "narration": "Nhưng đừng vội lầm tưởng, dù gần như vậy, không gian vẫn là một cõi chết chóc hoàn toàn.",
+        "search": "3d animation danger zone warning red motion graphics",
+        "caption": "Vùng chết chóc ngoài không gian"
+      },
+      {
+        "narration": "Chỉ cần bước hụt một bước khỏi trạm, bạn sẽ đối mặt với chân không và nhiệt độ khắc nghiệt.",
+        "search": "explainer animation astronaut floating in void space",
+        "caption": "Chân không và nhiệt độ khắc nghiệt"
+      },
+      {
+        "narration": "Ranh giới duy nhất bảo vệ sự sống trên Trái Đất chính là lớp khí quyển mỏng manh này.",
+        "search": "isometric render earth atmosphere layer glowing blue",
+        "caption": "Lớp khí quyển bảo vệ mỏng manh"
+      },
+      {
+        "narration": "Nếu phóng ô tô chạy thẳng đứng lên trời, bạn chỉ mất chưa đầy 5 tiếng là tới nơi.",
+        "search": "motion graphics car driving straight up into sky",
+        "caption": "Lái xe thẳng đứng lên trời trong 5 tiếng"
+      },
+      {
+        "narration": "Khoảng cách từ bạn đến ISS thực ra chỉ gần bằng quãng đường từ Hà Nội đến Thanh Hóa.",
+        "search": "map route hanoi to thanh hoa 3d animation",
+        "caption": "Chỉ gần bằng Hà Nội đến Thanh Hóa"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-03T09:43:23.602423+00:00",
+    "updated_at": "2026-12-03T09:47:42.245652+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-03T09:44:42.621010+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "537 chars (cat 328 de vua 55s)",
+        "at": "2026-12-03T09:45:52.631444+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "34.4s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-12-03T09:46:12.223906+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-03T09:46:13.382521+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-03T09:46:29.485626+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-03T09:46:29.535488+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 34.4s 28216781 bytes",
+        "at": "2026-12-03T09:47:42.017384+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-03T09:47:42.245637+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/15283170/15283170-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40775204/17416757_1440_2554_30fps.mp4",
+      "https://videos.pexels.com/video-files/39105782/16638257_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40858059/17461920_1440_1924_30fps.mp4",
+      "https://videos.pexels.com/video-files/40293969/17212168_1440_2560_50fps.mp4",
+      "https://videos.pexels.com/video-files/8860240/8860240-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/39322562/16732233_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/9795078/9795078-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/39253607/16701195_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7649294/7649294-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/13880074/13880074-uhd_1440_2560_60fps.mp4",
+      "https://videos.pexels.com/video-files/38011873/16132424_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/41395308/17749051_1080_1920_60fps.mp4"
+    ]
+  },
+  {
     "id": "cb2682309b",
     "kind": "short",
     "channel": "Channel3",
