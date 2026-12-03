@@ -1,5 +1,166 @@
 [
   {
+    "id": "cb2682309b",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao để điện thoại trên giường âm thầm làm não bạn kiệt sức",
+    "idea": {
+      "title": "Tại sao để điện thoại trên giường âm thầm làm não bạn kiệt sức",
+      "hook": "Bạn nghĩ điện thoại ở cạnh giường chỉ làm phiền giấc ngủ? Sự thật là sóng điện từ và ánh sáng ẩn giấu đang đánh lừa não bộ rằng trời vẫn chưa tối.",
+      "beats": [
+        "Tuyến tùng ngưng sản xuất melatonin ngay khi nhận diện ánh sáng xanh dù mắt bạn đã nhắm.",
+        "Sự cảnh giác ngầm của não bộ duy trì trạng thái chiến đấu suốt 8 tiếng.",
+        "Thức dậy với cảm giác mệt mỏi dù đã ngủ đủ giấc chính là cái giá phải trả."
+      ],
+      "keywords": [
+        "space earth background",
+        "dark cosmos stars",
+        "night sky animation",
+        "galaxy rotation loop",
+        "deep space nebula"
+      ],
+      "tags": [
+        "channel3",
+        "khoahoc",
+        "giacngu",
+        "meohay",
+        "suckhoe"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Bạn nghĩ điện thoại cạnh giường chỉ làm phiền giấc ngủ?",
+        "search": "close up smartphone glowing on nightstand 3d animation",
+        "caption": "Điện thoại cạnh giường có hại không?"
+      },
+      {
+        "narration": "Sự thật là ánh sáng ẩn giấu đang đánh lừa não bộ.",
+        "search": "blue light ray penetrating human eyelids 3d render",
+        "caption": "Ánh sáng lừa dối não bộ"
+      },
+      {
+        "narration": "Nó khiến bạn nghĩ rằng trời vẫn chưa tối hẳn.",
+        "search": "sun icon fading into dark room motion graphics",
+        "caption": "Trời tối nhưng não vẫn tưởng ban ngày"
+      },
+      {
+        "narration": "Tuyến tùng ngưng sản xuất melatonin ngay lập tức.",
+        "search": "brain pineal gland glowing close up animation",
+        "caption": "Tuyến tùng ngừng phát hormone ngủ"
+      },
+      {
+        "narration": "Điều này xảy ra dù mắt bạn đã nhắm lại.",
+        "search": "person sleeping in bed holding glowing phone isometric",
+        "caption": "Nhắm mắt nhưng não vẫn thức"
+      },
+      {
+        "narration": "Não bộ duy trì trạng thái chiến đấu suốt tám tiếng.",
+        "search": "human brain gear mechanism turning fast 3d render",
+        "caption": "Não bật chế độ chiến đấu 8 tiếng"
+      },
+      {
+        "narration": "Bạn thức dậy với cảm giác mệt mỏi rã rời.",
+        "search": "tired person waking up rubbing eyes morning 3d animation",
+        "caption": "Thức dậy vẫn cực kỳ mệt mỏi"
+      },
+      {
+        "narration": "Đó chính là cái giá phải trả cho thói quen nhỏ.",
+        "search": "smartphone on pillow dark bedroom explainer animation",
+        "caption": "Cái giá đắt từ thói quen nhỏ"
+      },
+      {
+        "narration": "Nguyên nhân đến từ tuyến tùng nằm sâu trong não bộ của bạn.",
+        "search": "3d animation thiet ve nao bo va tuyen tung",
+        "caption": "Tuyến tùng kiểm soát nhịp sinh học."
+      },
+      {
+        "narration": "Nó ngay lập tức ngưng sản xuất melatonin khi nhận diện ánh sáng xanh từ màn hình.",
+        "search": "motion graphics anh sang xanh chieu vao mat",
+        "caption": "Ánh sáng xanh đánh lừa bộ não."
+      },
+      {
+        "narration": "Dù mắt bạn đã nhắm chặt, bộ não vẫn duy trì trạng thái cảnh giác ngầm suốt tám tiếng.",
+        "search": "explainer animation nao bo thuc giac ban dem",
+        "caption": "Não bộ luôn ở trạng thái chiến đấu."
+      },
+      {
+        "narration": "Năng lượng cạn kiệt trong vô thức khiến bạn thức dậy với cơ thể rã rời dù ngủ đủ giấc.",
+        "search": "isometric render nguoi met moi tren giuong ngu",
+        "caption": "Ngủ đủ giấc nhưng vẫn kiệt sức."
+      },
+      {
+        "narration": "Hãy đặt điện thoại xa giường ngủ để não thực sự được nghỉ ngơi.",
+        "search": "3d animation dat dien thoai ra xa giuong ngu",
+        "caption": "Đổi vị trí điện thoại để bảo vệ giấc ngủ."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-03T04:26:35.181054+00:00",
+    "updated_at": "2026-12-03T04:30:42.354573+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-03T04:27:40.098237+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "544 chars",
+        "at": "2026-12-03T04:28:11.767142+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "33.1s vi-VN-NamMinhNeural 7 cau",
+        "at": "2026-12-03T04:29:21.258919+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-03T04:29:22.471256+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-03T04:29:34.245291+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-03T04:29:34.301187+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 33.1s 21699497 bytes",
+        "at": "2026-12-03T04:30:42.119775+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-03T04:30:42.354551+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/7593912/7593912-uhd_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/20042308/20042308-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/7311792/7311792-uhd_1440_2496_30fps.mp4",
+      "https://videos.pexels.com/video-files/6989922/6989922-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7131825/7131825-uhd_1440_2732_30fps.mp4",
+      "https://videos.pexels.com/video-files/34744096/14728955_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6658334/6658334-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/8070891/8070891-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/15283166/15283166-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/30762498/13158742_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/18607750/18607750-uhd_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/6943536/6943536-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/16456768/16456768-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "33afa8c7ed",
     "kind": "short",
     "channel": "Channel2",
