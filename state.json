@@ -1,5 +1,166 @@
 [
   {
+    "id": "f33d7fa8d6",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Sự thật về tiếng thở khi bạn đang ngủ say ít ai ngờ tới",
+    "idea": {
+      "title": "Sự thật về tiếng thở khi bạn đang ngủ say ít ai ngờ tới",
+      "hook": "Bạn nghĩ tiếng thở đều đều của mình khi ngủ là bình thường ư? Sự thật bên trong cơ thể lúc đó đang diễn ra một cuộc khủng hoảng nhỏ.",
+      "beats": [
+        "Khi bạn bước vào giai đoạn ngủ sâu, các cơ ở cổ họng bắt đầu giãn ra hoàn toàn, làm hẹp đường thở một cách tự nhiên.",
+        "Không khí di chuyển qua khoảng hẹp này với tốc độ cao hơn, tạo ra rung động ở các mô mềm mà chúng ta gọi là tiếng thở hay tiếng ngáy nhẹ.",
+        "Nếu phòng ngủ thiếu oxy do đóng kín cửa, não bộ sẽ phải tăng tốc độ thở, biến tiếng thở bình thường thành những cú hụt hơi vô hình."
+      ],
+      "keywords": [
+        "earth atmosphere night",
+        "orbiting space station",
+        "deep space stars",
+        "rotating planet dark",
+        "cosmic dust particles"
+      ],
+      "tags": [
+        "Channel3",
+        "giacngu",
+        "cothe",
+        "suthat",
+        "khampha"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Bạn nghĩ tiếng thở đều đều của mình khi ngủ là bình thường ư?",
+        "search": "3d animation nhan dang ngu tren giuong",
+        "caption": "Tiếng thở khi ngủ có thực sự bình thường?"
+      },
+      {
+        "narration": "Sự thật bên trong cơ thể lúc đó đang diễn ra một cuộc khủng hoảng nhỏ.",
+        "search": "motion graphics mo phong co the ngu",
+        "caption": "Bên trong cơ thể đang có khủng hoảng?"
+      },
+      {
+        "narration": "Khi bạn bước vào giai đoạn ngủ sâu, các cơ ở cổ họng bắt đầu giãn ra hoàn toàn.",
+        "search": "explainer animation co hong ngu",
+        "caption": "Cơ cổ họng giãn ra hoàn toàn"
+      },
+      {
+        "narration": "Điều này làm hẹp đường thở một cách tự nhiên mà bạn không hề hay biết.",
+        "search": "isometric render duong tho bi hep",
+        "caption": "Đường thở bị hẹp tự nhiên"
+      },
+      {
+        "narration": "Không khí di chuyển qua khoảng hẹp này với tốc độ cao hơn bình thường rất nhiều.",
+        "search": "loop animation dong chay khong khi",
+        "caption": "Không khí di chuyển tốc độ cao"
+      },
+      {
+        "narration": "Sự chuyển động này tạo ra rung động ở các mô mềm mà chúng ta gọi là tiếng thở.",
+        "search": "cartoony 3d rung dong mo mem",
+        "caption": "Tạo ra tiếng thở và tiếng ngáy"
+      },
+      {
+        "narration": "Nếu phòng ngủ thiếu oxy do đóng kín cửa, não bộ sẽ phải lập tức tăng tốc độ thở.",
+        "search": "3d animation phong ngu kin cua",
+        "caption": "Phòng kín thiếu oxy lúc nửa đêm"
+      },
+      {
+        "narration": "Hiện tượng này vô tình biến tiếng thở bình thường thành những cú hụt hơi vô hình.",
+        "search": "motion graphics nao bo canh bao khi ngu",
+        "caption": "Những cú hụt hơi vô hình"
+      },
+      {
+        "narration": "Lúc này, cơ thể tưởng đang nghỉ ngơi nhưng thực chất tim phải đập nhanh hơn để bơm bù oxy thiếu hụt.",
+        "search": "3d animation human heart beating fast in chest close up",
+        "caption": "Tim đập nhanh hơn để bù đắp oxy"
+      },
+      {
+        "narration": "Đồng thời, lượng carbon dioxide tích tụ trong máu kích hoạt tín hiệu báo động khẩn cấp tới não bộ.",
+        "search": "motion graphics blood cells flowing in vessels glowing red",
+        "caption": "Máu tích tụ quá nhiều khí CO2"
+      },
+      {
+        "narration": "Não lập tức phát lệnh giật mình nhẹ, dù bạn hoàn toàn không hề tỉnh giấc hay nhớ gì vào sáng hôm sau.",
+        "search": "isometric render brain firing electric impulses during sleep",
+        "caption": "Não bộ phát lệnh giật mình vô thức"
+      },
+      {
+        "narration": "Hậu quả là chu kỳ ngủ sâu bị cắt vụn, khiến bạn vẫn cảm thấy mệt mỏi rã rời dù đã ngủ đủ 8 tiếng.",
+        "search": "explainer animation person waking up tired in messy bed",
+        "caption": "Ngủ đủ 8 tiếng nhưng vẫn mệt mỏi"
+      },
+      {
+        "narration": "Hãy mở hé cửa sổ phòng ngủ tối nay để đường thở thông thoáng và não bộ được nghỉ ngơi trọn vẹn.",
+        "search": "cartoony 3d bedroom interior with window opening fresh air",
+        "caption": "Mở hé cửa sổ để bảo vệ giấc ngủ"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-03T15:43:04.005065+00:00",
+    "updated_at": "2026-12-03T15:50:01.041712+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-03T15:47:04.846341+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "512 chars (cat 103 de vua 55s)",
+        "at": "2026-12-03T15:48:01.104767+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "33.2s vi-VN-NamMinhNeural 7 cau",
+        "at": "2026-12-03T15:48:29.771672+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-03T15:48:30.925594+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-03T15:48:49.741832+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-03T15:48:49.795455+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 33.2s 30033522 bytes",
+        "at": "2026-12-03T15:50:00.721878+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-03T15:50:01.041694+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/15283173/15283173-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/28115185/12302784_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/40600785/17345198_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15863504/15863504-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40984817/17532024_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/10602443/10602443-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/6186722/6186722-uhd_1440_2560_25fps.mp4",
+      "https://videos.pexels.com/video-files/10220176/10220176-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/8859342/8859342-uhd_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/39693220/16923998_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/28483048/12394978_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6753389/6753389-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/39686776/16921636_1440_2560_30fps.mp4"
+    ]
+  },
+  {
     "id": "2bde01177e",
     "kind": "short",
     "channel": "Channel3",
