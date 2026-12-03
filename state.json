@@ -1,5 +1,161 @@
 [
   {
+    "id": "3aa9b77fe3",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How One Betrayal Destroyed 3 Roman Legions",
+    "idea": {
+      "title": "How One Betrayal Destroyed 3 Roman Legions",
+      "hook": "In 9 AD, Emperor Augustus trusted a Germanic commander named Arminius, but a secret trap cost Rome three entire legions in three days.",
+      "beats": [
+        "Arminius served Rome as an auxiliary officer, gaining the complete trust of Roman general Publius Quinctilius Varus.",
+        "Arminius lured Varus and 20,000 legionaries deep into the dense, unfamiliar bogs of the Teutoburg Forest under the guise of suppressing a rebellion.",
+        "Ambushed from all sides, the trapped Roman army was completely annihilated over three devastating days.",
+        "Distraught by the defeat, Emperor Augustus spent his final years repeatedly crying out, 'Varus, give me back my legions!'"
+      ],
+      "keywords": [
+        "Teutoburg forest battle painting",
+        "Arminius bust portrait",
+        "Roman empire ancient map",
+        "Emperor Augustus marble statue",
+        "Roman legionary armor engraving"
+      ],
+      "tags": [
+        "RomanHistory",
+        "AncientRome",
+        "TeutoburgForest",
+        "HistoryDocumentary",
+        "AncientEmpires"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Three Roman legions vanished in seventy-two hours.",
+        "search": "Teutoburg forest battle painting",
+        "caption": "Three Roman Legions Vanished in Three Days"
+      },
+      {
+        "narration": "In 9 AD, Rome's northern expansion suffered an unprecedented catastrophe.",
+        "search": "Roman empire ancient map engraving",
+        "caption": "9 AD: Rome's Greatest Military Disaster"
+      },
+      {
+        "narration": "General Publius Quinctilius Varus commanded twenty thousand elite troops in Germania.",
+        "search": "Publius Quinctilius Varus ancient coin",
+        "caption": "General Varus Commanded 20,000 Troops"
+      },
+      {
+        "narration": "Varus trusted Arminius, a Germanic chieftain who had achieved Roman citizenship.",
+        "search": "Arminius bust portrait statue",
+        "caption": "Arminius: Trusted Roman Auxiliary Commander"
+      },
+      {
+        "narration": "Arminius reported a fabricated rebellion, guiding the legions away from safe roads.",
+        "search": "Teutoburg forest foggy landscape painting",
+        "caption": "A Fake Uprising Led Rome Off Main Roads"
+      },
+      {
+        "narration": "The heavy Roman column stretched for miles into the dense Teutoburg Forest.",
+        "search": "Roman legionaries marching engraving",
+        "caption": "Column Stretched Miles Into Dense Woodlands"
+      },
+      {
+        "narration": "Confined by narrow muddy tracks, the legionaries were unable to deploy battle lines.",
+        "search": "Ancient Roman legionary armor engraving",
+        "caption": "Trapped on Narrow Muddy Forest Tracks"
+      },
+      {
+        "narration": "Germanic warriors unleashed sudden attacks from hidden tree lines on all sides.",
+        "search": "Teutoburg forest combat oil painting",
+        "caption": "Ambushed from Hidden Tree Lines on All Sides"
+      },
+      {
+        "narration": "Over three horrific days in 9 AD, General Varus took his own life as twenty thousand Roman soldiers were systematically destroyed.",
+        "search": "Teutoburg forest battle painting legionaries",
+        "caption": "General Varus and 20,000 legionaries destroyed in 9 AD"
+      },
+      {
+        "narration": "Three whole legions—the Seventeenth, Eighteenth, and Nineteenth—were completely wiped out, their numbers never used again in Roman history.",
+        "search": "Roman legionary armor engraving",
+        "caption": "Three Roman legions permanently erased from history"
+      },
+      {
+        "narration": "A devastated Emperor Augustus repeatedly cried out, 'Varus, give me back my legions!', permanently halting Rome's conquest of Germania.",
+        "search": "Emperor Augustus marble statue",
+        "caption": "Augustus cried: 'Varus, give me back my legions!'"
+      },
+      {
+        "narration": "Three Roman legions vanished in three days in 9 AD.",
+        "search": "Roman legionary armor engraving",
+        "caption": "Three Roman legions vanished in just three days."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-03T20:21:42.801062+00:00",
+    "updated_at": "2026-12-03T20:23:45.805967+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-03T20:22:02.974181+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "382 chars (cat 235 de vua 55s)",
+        "at": "2026-12-03T20:22:16.689871+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.0s en-US-GuyNeural 5 cau",
+        "at": "2026-12-03T20:22:22.109917+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-03T20:22:23.072270+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-03T20:22:57.454395+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-03T20:22:57.504203+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.0s 14706215 bytes",
+        "at": "2026-12-03T20:23:45.492553+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-03T20:23:45.805955+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/40621455/pexels-photo-40621455.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35581671/pexels-photo-35581671.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7412096/pexels-photo-7412096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13779792/pexels-photo-13779792.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13837769/pexels-photo-13837769.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29167886/pexels-photo-29167886.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37405776/pexels-photo-37405776.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8943318/pexels-photo-8943318.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8911512/pexels-photo-8911512.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37405776/pexels-photo-37405776.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20422845/pexels-photo-20422845.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39538705/pexels-photo-39538705.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "f33d7fa8d6",
     "kind": "short",
     "channel": "Channel3",
