@@ -1,5 +1,160 @@
 [
   {
+    "id": "4086adea5d",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The 8-Foot Roman Emperor Murdered by His Own Men",
+    "idea": {
+      "title": "The 8-Foot Roman Emperor Murdered by His Own Men",
+      "hook": "Emperor Maximinus Thrax was an eight-foot giant who crushed Rome's enemies, but one desperate mistake drove his starving legionnaires to butcher him in his sleep.",
+      "beats": [
+        "Maximinus rose from a simple peasant wrestler to Roman Emperor purely through immense physical size and brute force.",
+        "He drained the imperial treasury to fund endless military campaigns, driving Roman citizens and soldiers into severe famine.",
+        "Trapped at the grueling siege of Aquileia, his exhausted troops reached their breaking point due to extreme hunger.",
+        "In May 238 AD, his own imperial bodyguards crept into his tent at night and decapitated the giant emperor."
+      ],
+      "keywords": [
+        "Maximinus Thrax portrait bust",
+        "Ancient Roman legion engraving",
+        "Aquileia siege map",
+        "Roman military battlefield painting",
+        "Ancient Rome coins portrait"
+      ],
+      "tags": [
+        "#RomanHistory",
+        "#AncientRome",
+        "#HistoryDocumentary",
+        "#ShortsHistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Rome’s eight-foot emperor was butchered by his own soldiers.",
+        "search": "Maximinus Thrax portrait bust statue",
+        "caption": "Rome's 8-foot emperor was slain by his own men."
+      },
+      {
+        "narration": "In 235 AD, a barbarian peasant wrestler named Maximinus Thrax seized the throne through sheer brute force.",
+        "search": "ancient roman legion engraving battle",
+        "caption": "A peasant wrestler seized the throne in 235 AD."
+      },
+      {
+        "narration": "Standing over eight feet tall, Maximinus reportedly crushed stones with his bare hands, terrifying the Roman elite.",
+        "search": "ancient rome coins portrait Maximinus Thrax silver denarius",
+        "caption": "Standing eight feet tall, he terrified the Roman elite."
+      },
+      {
+        "narration": "To fund endless Germanic campaigns, the giant emperor stripped Roman cities of public funds and confiscations.",
+        "search": "ancient roman soldier oil painting",
+        "caption": "He drained Rome's wealth for endless military campaigns."
+      },
+      {
+        "narration": "By 238 AD, his relentless war taxes squeezed the empire into a devastating, widespread famine.",
+        "search": "ancient roman city ruins engraving map",
+        "caption": "Massive taxation triggered widespread famine across the empire."
+      },
+      {
+        "narration": "Marching his starving army toward Rome, Maximinus collided with the heavily fortified walls of Aquileia.",
+        "search": "Aquileia siege map antique illustration",
+        "caption": "Maximinus marched his starving legions to besiege Aquileia."
+      },
+      {
+        "narration": "As the siege dragged on without rations, desperate legionnaires were forced to slaughter their own horses.",
+        "search": "Roman military battlefield painting",
+        "caption": "Trapped and starving, troops slaughtered their own horses."
+      },
+      {
+        "narration": "Enraged by the stalemate, Maximinus executed his top officers, pushing his imperial bodyguards into a conspiracy.",
+        "search": "ancient roman tent camp engraving",
+        "caption": "Executions by the paranoid emperor sparked a conspiracy."
+      },
+      {
+        "narration": "In May 238 AD, as the midday heat scorched Aquileia, soldiers from the Second Parthian Legion crept into the sleeping emperor's tent.",
+        "search": "Aquileia siege map engraving",
+        "caption": "Conspirators crept into the emperor's tent during the siege."
+      },
+      {
+        "narration": "The conspirators butchered Maximinus Thrax and his son on their cots, severing their heads to parade high on cavalry pikes.",
+        "search": "Maximinus Thrax portrait bust marble statue",
+        "caption": "The starving legionnaires butchered Maximinus Thrax and his son."
+      },
+      {
+        "narration": "Rome rejoiced at the tyrant's bloody demise, ending the reign of the eight-foot emperor who was ultimately destroyed by his own starving army.",
+        "search": "Ancient Rome coins portrait Maximinus Thrax",
+        "caption": "The eight-foot tyrant fell to his own desperate army."
+      },
+      {
+        "narration": "Rome's largest emperor was murdered by his own starving soldiers.",
+        "search": "Maximinus Thrax portrait bust statue marble",
+        "caption": "Rome's 8-foot emperor killed by his own men"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-04T01:54:57.433027+00:00",
+    "updated_at": "2026-12-04T02:00:14.525802+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-04T01:56:48.247918+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "384 chars (cat 227 de vua 55s)",
+        "at": "2026-12-04T01:57:51.410587+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "23.5s en-US-GuyNeural 4 cau",
+        "at": "2026-12-04T01:57:53.314637+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-04T01:57:53.804238+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-04T01:59:47.701964+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-04T01:59:47.734122+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 23.5s 13612411 bytes",
+        "at": "2026-12-04T02:00:14.333259+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-04T02:00:14.525785+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/12184734/pexels-photo-12184734.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6968386/pexels-photo-6968386.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38237017/pexels-photo-38237017.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37405776/pexels-photo-37405776.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12868747/pexels-photo-12868747.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8969168/pexels-photo-8969168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34532118/pexels-photo-34532118.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13290731/pexels-photo-13290731.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8828401/pexels-photo-8828401.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15070712/pexels-photo-15070712.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7707115/pexels-photo-7707115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/23510533/pexels-photo-23510533.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "7054f13fbd",
     "kind": "short",
     "channel": "Channel3",
