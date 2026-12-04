@@ -1,5 +1,167 @@
 [
   {
+    "id": "d53f83be92",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Tại sao ăn đồ cay khi trời nóng thực ra lại giúp bạn mát hơn?",
+    "idea": {
+      "title": "Tại sao ăn đồ cay khi trời nóng thực ra lại giúp bạn mát hơn?",
+      "hook": "Hầu hết mọi người chọn nước đá khi trời nóng, nhưng người dân vùng nhiệt đới lại ăn đồ cay xè. Tại sao vậy?",
+      "beats": [
+        "Chất capsaicin trong ớt kích hoạt các thụ thể nhiệt trên lưỡi, đánh lừa não bộ rằng cơ thể đang bị quá nhiệt.",
+        "Não lập tức kích hoạt hệ thống làm mát tự nhiên mạnh mẽ nhất: đổ mồ hôi toàn thân.",
+        "Khi mồ hôi bốc hơi khỏi da, nó kéo theo một lượng nhiệt cực lớn, giúp hạ nhiệt cơ thể hiệu quả hơn uống nước đá.",
+        "Nước đá chỉ làm mát tạm thời khoang miệng, trong khi đồ cay kích hoạt cơ chế hạ nhiệt sâu toàn thân."
+      ],
+      "keywords": [
+        "spicy food",
+        "chili pepper",
+        "sweating skin",
+        "hot weather",
+        "drinking iced water"
+      ],
+      "tags": [
+        "khoa học đời sống",
+        "tại sao ăn cay",
+        "cơ thể người",
+        "mẹo mùa hè",
+        "channel3"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Trời 40 độ, ăn ớt mát hơn uống nước đá?",
+        "search": "3d animation nguoi an ot cay ngay he",
+        "caption": "Ăn ớt cay khi nóng giúp mát hơn nước đá?"
+      },
+      {
+        "narration": "Vừa cắn một miếng ớt, lưỡi bạn lập tức bùng cháy và phát đi một tín hiệu cấp cứu.",
+        "search": "isometric render luoi va vi cay ot",
+        "caption": "Lưỡi bùng cháy phát tín hiệu cấp cứu"
+      },
+      {
+        "narration": "Hợp chất capsaicin trong ớt đánh lừa các thụ thể nhiệt, khiến não nghĩ cơ thể đang bị thiêu đốt.",
+        "search": "explainer animation phan tu capsaicin truyen tin hieu",
+        "caption": "Capsaicin đánh lừa thụ thể nhiệt của não"
+      },
+      {
+        "narration": "Trong khi cốc nước đá chỉ làm lạnh tạm thời vài centimet trong khoang miệng, vị cay lại tạo ra phản ứng hoàn toàn khác.",
+        "search": "motion graphics ly nuoc da va khoang mieng",
+        "caption": "Nước đá chỉ làm mát khoang miệng tạm thời"
+      },
+      {
+        "narration": "Bị lừa rằng thân nhiệt đang tăng vọt, não lập tức kích hoạt hệ thống làm mát mạnh nhất của cơ thể.",
+        "search": "3d animation mo hinh nao bo phan ung",
+        "caption": "Não kích hoạt hệ thống làm mát tự nhiên"
+      },
+      {
+        "narration": "Hàng triệu tuyến mồ hôi trên da đồng loạt mở bừng ra, phủ một lớp nước mỏng khắp người.",
+        "search": "cartoony 3d tuyen mo hoi tiet nuoc tren da",
+        "caption": "Hàng triệu tuyến mồ hôi mở bừng trên da"
+      },
+      {
+        "narration": "Khi lớp mồ hôi này bốc hơi vào không khí, nó rút đi một lượng nhiệt khổng lồ từ sâu trong máu.",
+        "search": "explainer animation hoi nuoc boc hoi tren da",
+        "caption": "Mồ hôi bốc hơi kéo theo lượng nhiệt lớn"
+      },
+      {
+        "narration": "Nhờ cơ chế thoát nhiệt sâu toàn thân này, đồ cay giúp bạn giải nhiệt hiệu quả hơn hẳn nước đá.",
+        "search": "3d animation nguoi do mo hoi ha nhiet co the",
+        "caption": "Đồ cay giúp hạ thân nhiệt sâu toàn thân"
+      },
+      {
+        "narration": "Nước đá chỉ làm lạnh tức thì khoang miệng, khiến mạch máu co lại và phát tín hiệu giả là cơ thể đang lạnh.",
+        "search": "3d animation uong nuoc da mach mau co lai",
+        "caption": "Nước đá làm co mạch và giảm thoát nhiệt"
+      },
+      {
+        "narration": "Hậu quả là hệ thần kinh ngừng tiết mồ hôi, giữ nguyên lượng nhiệt lớn tích tụ bên trong.",
+        "search": "explainer animation co the tich tu nhiet nong",
+        "caption": "Nhiệt độ bên trong bị giữ lại"
+      },
+      {
+        "narration": "Đó là lý do dân vùng nhiệt đới luôn chọn đồ cay xè thay vì đồ lạnh để vượt qua mùa hè.",
+        "search": "isometric render dia thuc an cay gia vi",
+        "caption": "Bí quyết giải nhiệt của xứ nhiệt đới"
+      },
+      {
+        "narration": "Tuy nhiên, mẹo này chỉ phát huy tối đa tác dụng ở nơi thoáng gió để mồ hôi bốc hơi.",
+        "search": "motion graphics gio thoi boc hoi tren da",
+        "caption": "Cần không khí thoáng để bốc hơi mồ hôi"
+      },
+      {
+        "narration": "Lần tới khi trời oi nóng, một bát đồ cay mới chính là điều hòa tự nhiên tốt nhất cho cơ thể bạn.",
+        "search": "cartoony 3d bat mi cay phat sang",
+        "caption": "Đồ cay là máy điều hòa tự nhiên của cơ thể"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-04T21:18:29.504452+00:00",
+    "updated_at": "2026-12-04T21:21:23.865974+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-04T21:19:35.879252+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "486 chars (cat 109 de vua 55s)",
+        "at": "2026-12-04T21:20:00.868541+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "32.4s vi-VN-NamMinhNeural 7 cau",
+        "at": "2026-12-04T21:20:20.329901+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-04T21:20:21.181441+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-04T21:20:34.421460+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-04T21:20:34.461121+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 32.5s 23809127 bytes",
+        "at": "2026-12-04T21:21:23.667633+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-04T21:21:23.865956+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/41306185/17703186_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/7583534/7583534-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/6289346/6289346-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/35074710/14857861_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/41275254/17684510_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/19026532/19026532-uhd_1440_2560_60fps.mp4",
+      "https://videos.pexels.com/video-files/9667988/9667988-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/7299419/7299419-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/34744516/14729277_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/7441390/7441390-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/8298067/8298067-uhd_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/34081868/14455488_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/15439747/15439747-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "4f99271cdd",
     "kind": "short",
     "channel": "Channel3",
