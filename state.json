@@ -1,5 +1,161 @@
 [
   {
+    "id": "5b654fc1e2",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Doctor Who Stole Denmark’s Crown",
+    "idea": {
+      "title": "The Doctor Who Stole Denmark’s Crown",
+      "hook": "In 1770, court physician Johann Struensee seduced the Queen of Denmark, seized absolute power, and signed 2,000 radical laws—until the bitter nobility plotted his gruesome downfall.",
+      "beats": [
+        "Hired to treat King Christian VII's severe mental illness, Struensee quickly gained total influence over the royal court.",
+        "He began a secret romance with Queen Caroline Matilda and effectively took control of the Danish government.",
+        "In just 16 months, he issued over 1,500 sweeping decrees, angering Denmark's conservative aristocrats.",
+        "The bitter nobility framed him for treason, executed him publicly, and erased his reforms overnight."
+      ],
+      "keywords": [
+        "Johann Friedrich Struensee",
+        "Royal court oil painting",
+        "Denmark history royal portrait",
+        "Queen Caroline Matilda painting",
+        "18th century execution engraving"
+      ],
+      "tags": [
+        "history",
+        "denmark",
+        "royalhistory",
+        "documentary",
+        "untoldhistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "How did one doctor steal an entire kingdom without violence?",
+        "search": "Johann Friedrich Struensee royal court oil painting",
+        "caption": "A doctor seized absolute control of Denmark in 1770."
+      },
+      {
+        "narration": "In 1768, King Christian VII of Denmark suffered severe mental illness, rendering him incapable of governing.",
+        "search": "King Christian VII of Denmark oil painting portrait",
+        "caption": "King Christian VII was unfit to govern Denmark."
+      },
+      {
+        "narration": "German physician Johann Friedrich Struensee was hired to manage the king, gaining total access to royal decisions.",
+        "search": "Johann Friedrich Struensee oil painting portrait",
+        "caption": "Court physician Struensee gained total access to royalty."
+      },
+      {
+        "narration": "Struensee began a secret affair with Queen Caroline Matilda, consolidating his control over the Danish crown.",
+        "search": "Queen Caroline Matilda of Denmark oil painting portrait",
+        "caption": "A secret affair with Queen Caroline Matilda gave him power."
+      },
+      {
+        "narration": "By December 1770, Struensee sidelined the council and issued nearly two thousand radical decrees in sixteen months.",
+        "search": "18th century Danish royal decree manuscript document",
+        "caption": "He issued nearly 2,000 sweeping laws in 16 months."
+      },
+      {
+        "narration": "His aggressive reforms outraged conservative Danish nobles, who began plotting to destroy him.",
+        "search": "18th century Danish aristocrats oil painting",
+        "caption": "Enraged nobles organized a secret palace coup."
+      },
+      {
+        "narration": "On January 17, 1772, conspirators launched a palace coup and threw Struensee into a dungeon for high treason.",
+        "search": "Copenhagen castle 18th century engraving",
+        "caption": "In January 1772, guards arrested Struensee in his quarters."
+      },
+      {
+        "narration": "In April 1772, Struensee was publicly executed and dismembered, while the nobility erased his reforms overnight.",
+        "search": "18th century public execution engraving",
+        "caption": "Struensee was executed publicly, his reign erased overnight."
+      },
+      {
+        "narration": "Following the coup, Queen Caroline Matilda was stripped of her title, separated from her children, and exiled to Hanover, where she died in 1775 at just twenty-three.",
+        "search": "Queen Caroline Matilda of Denmark portrait painting",
+        "caption": "Queen Caroline Matilda was exiled and died at twenty-three"
+      },
+      {
+        "narration": "The conservative nobility seized total control of King Christian VII, attempting to permanently erase every trace of Struensee's radical sixteen-month Enlightenment experiment.",
+        "search": "King Christian VII of Denmark royal court oil painting",
+        "caption": "The nobility tried to erase sixteen months of radical reforms"
+      },
+      {
+        "narration": "Yet within decades, Denmark embraced the very freedoms Struensee championed, turning the executed physician into the accidental architect of modern Danish liberty.",
+        "search": "Johann Friedrich Struensee portrait oil painting",
+        "caption": "The executed doctor became the accidental architect of modern Denmark"
+      },
+      {
+        "narration": "A royal doctor secretly ruled Denmark in 1770.",
+        "search": "Johann Friedrich Struensee portrait painting",
+        "caption": "A royal doctor stole Denmark's crown in 1770"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-04T11:10:40.562466+00:00",
+    "updated_at": "2026-12-04T11:16:17.323727+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-04T11:14:03.737983+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "310 chars (cat 316 de vua 55s)",
+        "at": "2026-12-04T11:14:53.240371+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "21.2s en-US-GuyNeural 4 cau",
+        "at": "2026-12-04T11:14:56.641240+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-04T11:14:57.479989+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-04T11:15:34.613427+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-04T11:15:34.665539+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 21.2s 13059319 bytes",
+        "at": "2026-12-04T11:16:17.026189+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-04T11:16:17.323714+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/30551486/pexels-photo-30551486.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18898358/pexels-photo-18898358.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17747096/pexels-photo-17747096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14748091/pexels-photo-14748091.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8468587/pexels-photo-8468587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32434522/pexels-photo-32434522.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30855096/pexels-photo-30855096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30926714/pexels-photo-30926714.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20762550/pexels-photo-20762550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35795897/pexels-photo-35795897.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8968526/pexels-photo-8968526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38920149/pexels-photo-38920149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "b5ad57d4cb",
     "kind": "short",
     "channel": "Channel3",
