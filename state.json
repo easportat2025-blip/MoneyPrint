@@ -1,5 +1,161 @@
 [
   {
+    "id": "0d03341107",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How Empress Theodora Saved Rome With Seven Words",
+    "idea": {
+      "title": "How Empress Theodora Saved Rome With Seven Words",
+      "hook": "In 532 AD, Emperor Justinian was packed to flee a bloody uprising until Empress Theodora uttered a ruthless ultimatum that saved the empire.",
+      "beats": [
+        "The violent Nika Riots trapped Emperor Justinian inside his palace while rioters burned Constantinople.",
+        "Terrified for his life, Justinian prepared secret ships to escape with the imperial treasury.",
+        "Empress Theodora stopped him, famously declaring that royal purple makes the finest burial shroud.",
+        "Ashamed, Justinian ordered General Belisarius to trap and eliminate 30,000 rioters in the Hippodrome."
+      ],
+      "keywords": [
+        "Empress Theodora",
+        "Emperor Justinian",
+        "Nika Riots Constantinople",
+        "Byzantine empire painting",
+        "ancient Roman palace"
+      ],
+      "tags": [
+        "ByzantineEmpire",
+        "EmpressTheodora",
+        "RomanHistory",
+        "AncientHistory",
+        "HistoryDocumentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Seven words saved the entire Roman Empire from total collapse.",
+        "search": "byzantine empire map historical engraving",
+        "caption": "Seven words saved the entire Roman Empire."
+      },
+      {
+        "narration": "In 532 AD, Constantinople erupted into the violent Nika Riots, leaving the imperial capital ablaze.",
+        "search": "constantinople burning nika riots historical illustration",
+        "caption": "In 532 AD, Constantinople burned during riots."
+      },
+      {
+        "narration": "Raging mobs overwhelmed city guards and trapped Emperor Justinian inside the imperial palace.",
+        "search": "emperor justinian portrait mosaic saint vitale",
+        "caption": "Emperor Justinian was trapped inside his palace."
+      },
+      {
+        "narration": "Terrified for his life, Justinian readied secret ships loaded with royal treasury gold to flee.",
+        "search": "ancient Byzantine ship harbour historical painting",
+        "caption": "Justinian prepared ships to flee with imperial gold."
+      },
+      {
+        "narration": "As the imperial court panicked, Empress Theodora refused to run and confronted her husband.",
+        "search": "empress theodora mosaic portrait ravenna",
+        "caption": "Empress Theodora refused to abandon the empire."
+      },
+      {
+        "narration": "She declared that royal purple makes the finest burial shroud, shaming the emperor into staying.",
+        "search": "byzantine imperial purple silk robe historical illustration",
+        "caption": "Royal purple makes the finest burial shroud."
+      },
+      {
+        "narration": "Justinian immediately ordered General Belisarius to trap thirty thousand rioters inside the Hippodrome.",
+        "search": "general belisarius Byzantine commander oil painting",
+        "caption": "General Belisarius trapped 30,000 rioters in the Hippodrome."
+      },
+      {
+        "narration": "The ruthless slaughter crushed the rebellion, securing Justinian's throne and preserving Rome's legacy.",
+        "search": "hippodrome of constantinople historical artwork",
+        "caption": "The massacre crushed the riot and saved Rome."
+      },
+      {
+        "narration": "Following the bloodshed of 532 AD, Emperor Justinian rebuilt Constantinople from ashes, constructing the grand Hagia Sophia.",
+        "search": "Hagia Sophia Constantinople historical oil painting",
+        "caption": "Justinian rebuilt Constantinople, erecting the grand Hagia Sophia."
+      },
+      {
+        "narration": "Empress Theodora ruled alongside him as an equal co-monarch, reforming Byzantine laws until her death in 548 AD.",
+        "search": "Empress Theodora mosaic portrait Basilica of San Vitale",
+        "caption": "Theodora ruled as co-monarch, expanding legal rights for women."
+      },
+      {
+        "narration": "Her defiance during the Nika Riots proved that seven uncompromising words could safeguard an empire's entire future.",
+        "search": "Byzantine crown imperial royal purple robe oil painting",
+        "caption": "Seven defiant words altered the course of Roman history."
+      },
+      {
+        "narration": "Seven words once saved the Roman Empire from total collapse.",
+        "search": "empress theodora ravenna mosaic portrait close up",
+        "caption": "Seven words saved the Roman Empire from total collapse."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-04T04:40:18.555417+00:00",
+    "updated_at": "2026-12-04T04:44:29.973999+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-04T04:41:37.806076+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "397 chars (cat 222 de vua 55s)",
+        "at": "2026-12-04T04:42:12.388476+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "29.4s en-US-GuyNeural 7 cau",
+        "at": "2026-12-04T04:42:18.376299+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-04T04:42:19.410418+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-04T04:43:34.749916+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-04T04:43:34.802468+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 29.5s 19629812 bytes",
+        "at": "2026-12-04T04:44:29.747631+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-04T04:44:29.973983+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/34175847/pexels-photo-34175847.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9667178/pexels-photo-9667178.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40134326/pexels-photo-40134326.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38533421/pexels-photo-38533421.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35411036/pexels-photo-35411036.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34484813/pexels-photo-34484813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28919754/pexels-photo-28919754.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39458060/pexels-photo-39458060.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28494215/pexels-photo-28494215.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33350167/pexels-photo-33350167.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18146481/pexels-photo-18146481.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32288149/pexels-photo-32288149.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "4086adea5d",
     "kind": "short",
     "channel": "Channel2",
