@@ -1,5 +1,161 @@
 [
   {
+    "id": "0eb99abdb1",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a royal head gift destroyed a young pharaoh",
+    "idea": {
+      "title": "How a royal head gift destroyed a young pharaoh",
+      "hook": "King Ptolemy XIII decapitated Pompey the Great to win Julius Caesar's favor, but his unexpected mistake terrified Caesar and cost Ptolemy his throne.",
+      "beats": [
+        "Ptolemy XIII orders the assassination of Pompey to impress the incoming Julius Caesar.",
+        "Caesar arrives in Alexandria expecting a political captive, but receives Pompey's severed head.",
+        "Caesar is overcome with fury and regret, honoring his rival rather than praising Ptolemy.",
+        "Caesar sides with Ptolemy's sister Cleopatra, sparking a civil war that ends Ptolemy's reign."
+      ],
+      "keywords": [
+        "Ptolemy XIII",
+        "Julius Caesar bust",
+        "ancient Alexandria map",
+        "engraving roman civil war",
+        "cleopatra portrait"
+      ],
+      "tags": [
+        "history",
+        "ancient rome",
+        "cleopatra",
+        "ancient egypt",
+        "documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 48 BC, a severed head destroyed a teenage pharaoh's empire.",
+        "search": "Ptolemy XIII marble bust statue",
+        "caption": "A severed head destroyed a teenage pharaoh's empire."
+      },
+      {
+        "narration": "Following his defeat at Pharsalus in 48 BC, Roman general Pompey the Great fled to Alexandria.",
+        "search": "ancient Alexandria map engraving",
+        "caption": "Pompey fled to Egypt after losing at Pharsalus in 48 BC."
+      },
+      {
+        "narration": "Thirteen-year-old Pharaoh Ptolemy XIII and his royal advisors saw an opportunity to win Rome's favor.",
+        "search": "Ptolemy XIII coin face portrait",
+        "caption": "13-year-old Ptolemy XIII sought to win Roman favor."
+      },
+      {
+        "narration": "Seeking to impress Julius Caesar, Ptolemy ordered assassins to strike Pompey as he stepped ashore.",
+        "search": "assassination of pompey engraving roman civil war",
+        "caption": "Ptolemy ordered assassins to murder Pompey upon arrival."
+      },
+      {
+        "narration": "Days later, Julius Caesar arrived in Egypt, expecting to capture a living political rival.",
+        "search": "Julius Caesar bust statue marble",
+        "caption": "Julius Caesar arrived expecting a living political prisoner."
+      },
+      {
+        "narration": "Instead, Ptolemy presented Caesar with Pompey's severed head inside a bronze container.",
+        "search": "pompey the great portrait bust statue",
+        "caption": "Ptolemy presented Caesar with Pompey's severed head."
+      },
+      {
+        "narration": "Horrified by the dishonorable murder of a Roman consul, Caesar wept and demanded a proper burial.",
+        "search": "julius caesar oil painting historical",
+        "caption": "Caesar wept with rage over the dishonorable killing."
+      },
+      {
+        "narration": "Enraged by the pharaoh's fatal error, Caesar backed Ptolemy's rival sister Cleopatra, triggering Ptolemy's downfall.",
+        "search": "cleopatra portrait painting ancient egypt",
+        "caption": "Caesar backed Cleopatra, sparking a civil war that ruined Ptolemy."
+      },
+      {
+        "narration": "In 47 BC, Ptolemy XIII launched a siege against Caesar in Alexandria, igniting months of brutal urban warfare.",
+        "search": "ancient alexandria map engraving attacked",
+        "caption": "In 47 BC, Ptolemy attacked Caesar inside Alexandria."
+      },
+      {
+        "narration": "Caesar's veterans shattered the Egyptian lines at the Battle of the Nile, where Ptolemy XIII drowned attempting to flee in heavy golden armor.",
+        "search": "engraving roman civil war battle nile",
+        "caption": "Ptolemy XIII drowned while fleeing the defeated Egyptian army."
+      },
+      {
+        "narration": "Intending to win an empire with Pompey's severed head, Ptolemy instead lost his life and handed full control of Egypt to Cleopatra.",
+        "search": "cleopatra portrait painting",
+        "caption": "The bloody gift destroyed a pharaoh and crowned Cleopatra."
+      },
+      {
+        "narration": "A severed head ruined Egypt's youngest pharaoh.",
+        "search": "ancient alexandria map engraving",
+        "caption": "A royal gift ruined Egypt's youngest pharaoh."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T00:02:10.128523+00:00",
+    "updated_at": "2026-12-05T00:03:52.039318+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T00:02:29.829871+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "388 chars (cat 223 de vua 55s)",
+        "at": "2026-12-05T00:02:41.456268+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.5s en-US-GuyNeural 5 cau",
+        "at": "2026-12-05T00:02:44.370264+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T00:02:45.130138+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T00:03:15.013129+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T00:03:15.057237+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.6s 16067413 bytes",
+        "at": "2026-12-05T00:03:51.785719+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T00:03:52.039301+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/11003040/pexels-photo-11003040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37402772/pexels-photo-37402772.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38598952/pexels-photo-38598952.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12509369/pexels-photo-12509369.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33785438/pexels-photo-33785438.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35663053/pexels-photo-35663053.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38002559/pexels-photo-38002559.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30584072/pexels-photo-30584072.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39660011/pexels-photo-39660011.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7566889/pexels-photo-7566889.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30584066/pexels-photo-30584066.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26065542/pexels-photo-26065542.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "58a780f4e3",
     "kind": "short",
     "channel": "Channel3",
