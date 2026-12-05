@@ -1,5 +1,162 @@
 [
   {
+    "id": "dd1d7dec06",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Byzantine Emperor Who Went Mad and Bit His Court",
+    "idea": {
+      "title": "The Byzantine Emperor Who Went Mad and Bit His Court",
+      "hook": "Emperor Justin II went so violently insane that his court played constant music just to stop him from biting their ears.",
+      "beats": [
+        "Devastated by military losses to Persia, Byzantine Emperor Justin II suffers a sudden psychotic break.",
+        "He hallucinates demons and attacks palace attendants, biting their ears, fingers, and limbs.",
+        "Courtiers wheel him through palace corridors on a mechanical throne while playing hydraulic organs to soothe his rage.",
+        "His wife, Empress Sophia, takes secret control of the empire to conceal the sovereign's madness.",
+        "Justin eventually abdicates to a general, spending his final days screaming at imaginary ghosts."
+      ],
+      "keywords": [
+        "Emperor Justin II",
+        "Byzantine court painting",
+        "Medieval insanity engraving",
+        "Constantinople palace art",
+        "Empress Sophia bust"
+      ],
+      "tags": [
+        "#history",
+        "#byzantineempire",
+        "#romanemperor",
+        "#ancienthistory",
+        "#historyfacts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Did a Byzantine emperor really bite his courtiers' ears?",
+        "search": "Emperor Justin II gold coin portrait",
+        "caption": "The Emperor Who Bit His Court"
+      },
+      {
+        "narration": "In 573 AD, devastating military losses to the Persian Empire shattered Constantinople.",
+        "search": "Byzantine Persian War illuminated manuscript illustration",
+        "caption": "573 AD: Disastrous Defeat to Persia"
+      },
+      {
+        "narration": "Overwhelmed by defeat, Emperor Justin the Second suffered a sudden, violent psychotic break.",
+        "search": "Emperor Justin II bust statue illustration",
+        "caption": "Justin II Suffers Sudden Psychosis"
+      },
+      {
+        "narration": "The sovereign hallucinated demons and crawled through palace corridors screaming at invisible ghosts.",
+        "search": "Medieval insanity engraving woodcut art",
+        "caption": "Hallucinations Inside the Imperial Palace"
+      },
+      {
+        "narration": "He violently attacked imperial attendants, biting off their fingers, limbs, and ears.",
+        "search": "Byzantine court mosaic visual art Constantinople",
+        "caption": "Attacking Servants and Attendants"
+      },
+      {
+        "narration": "To prevent attacks, courtiers wheeled Justin on a mechanical throne while hydraulic organs played.",
+        "search": "Ancient hydraulic organ instrument engraving visual",
+        "caption": "Continuous Music Played to Calm Rage"
+      },
+      {
+        "narration": "Empress Sophia secretly assumed governance of the empire to conceal her husband's insanity.",
+        "search": "Empress Sophia bust statue Byzantine illustration",
+        "caption": "Empress Sophia Takes Secret Control"
+      },
+      {
+        "narration": "By late 574 AD, Justin was persuaded to abdicate power to General Tiberius.",
+        "search": "Byzantine imperial coronation manuscript illustration",
+        "caption": "574 AD: Abdication of Emperor Justin II"
+      },
+      {
+        "narration": "In December 574 AD, Justin formally adopted General Tiberius as co-emperor, relinquishing control of the Great Palace of Constantinople.",
+        "search": "byzantine gold solidus coin justin ii",
+        "caption": "In 574 AD, Justin formally yielded power to General Tiberius."
+      },
+      {
+        "narration": "For his remaining four years, Justin lived in absolute seclusion, prone to violent relapses while courtiers kept constant music playing to restrain him.",
+        "search": "medieval engraving insane emperor throne room",
+        "caption": "Justin spent his final years confined, screaming at imaginary phantoms."
+      },
+      {
+        "narration": "When Justin died in October 578 AD, he left behind a preserved empire—and the legendary tale of an emperor who bit his own court.",
+        "search": "byzantine palace manuscript illumination constantinople",
+        "caption": "The Byzantines survived an emperor who literally bit his court."
+      },
+      {
+        "narration": "In 573 AD, Rome's emperor violently bit his own courtiers.",
+        "search": "Emperor Justin II Byzantine coin face close up",
+        "caption": "Emperor Justin II bit his own courtiers"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T02:09:17.186320+00:00",
+    "updated_at": "2026-12-05T02:11:11.431239+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T02:09:35.697778+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "430 chars (cat 201 de vua 55s)",
+        "at": "2026-12-05T02:09:47.435242+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.8s en-US-GuyNeural 5 cau",
+        "at": "2026-12-05T02:09:50.392872+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T02:09:51.337999+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T02:10:21.299034+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T02:10:21.353214+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.8s 16882248 bytes",
+        "at": "2026-12-05T02:11:11.200468+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T02:11:11.431221+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/14506398/pexels-photo-14506398.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35087813/pexels-photo-35087813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13779793/pexels-photo-13779793.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7479025/pexels-photo-7479025.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35411035/pexels-photo-35411035.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13787798/pexels-photo-13787798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/26946359/pexels-photo-26946359.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10618834/pexels-photo-10618834.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28353517/pexels-photo-28353517.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39115331/pexels-photo-39115331.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8198686/pexels-photo-8198686.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3810565/pexels-photo-3810565.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "0eb99abdb1",
     "kind": "short",
     "channel": "Channel2",
