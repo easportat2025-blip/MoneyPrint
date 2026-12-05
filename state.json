@@ -1,5 +1,161 @@
 [
   {
+    "id": "f320d6a125",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Sultan Who Made Drinking Coffee a Death Crime",
+    "idea": {
+      "title": "The Sultan Who Made Drinking Coffee a Death Crime",
+      "hook": "Ottoman Sultan Murad IV roamed the streets in disguise to personally execute anyone caught drinking a single cup of coffee.",
+      "beats": [
+        "Sultan Murad IV believed coffee houses were hotbeds for political dissent and secret anti-government plots.",
+        "He declared coffee and tobacco strictly illegal across the Ottoman Empire under penalty of immediate death.",
+        "Murad IV prowled the streets of Constantinople at night disguised as a commoner, carrying a massive broadsword.",
+        "Anyone caught sipping coffee was decapitated on the spot, resulting in thousands of swift executions."
+      ],
+      "keywords": [
+        "Sultan Murad IV portrait",
+        "Ottoman Empire map",
+        "Constantinople 17th century",
+        "ancient coffee house painting",
+        "Ottoman execution engraving"
+      ],
+      "tags": [
+        "#history",
+        "#ottomanempire",
+        "#historyfacts",
+        "#documentary",
+        "#shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Drinking one cup of coffee once carried the death penalty.",
+        "search": "Sultan Murad IV portrait painting",
+        "caption": "Drinking coffee once carried the death penalty."
+      },
+      {
+        "narration": "In 1633, the Ottoman Empire faced widespread civil unrest across Constantinople.",
+        "search": "Constantinople 17th century map engraving",
+        "caption": "1633: Constantinople faces widespread civil unrest."
+      },
+      {
+        "narration": "Sultan Murad IV identified public gathering spaces as the origin of anti-government plots.",
+        "search": "ancient coffee house painting 17th century",
+        "caption": "Coffee houses were viewed as hotbeds for political treason."
+      },
+      {
+        "narration": "To crush sedition, Murad IV outlawed all coffee, tobacco, and alcohol under penalty of death.",
+        "search": "Ottoman Sultan decree manuscript illustration",
+        "caption": "Murad IV banned coffee under penalty of immediate death."
+      },
+      {
+        "narration": "The twenty-two-year-old ruler refused to rely on imperial guards to enforce the law.",
+        "search": "Ottoman guards 17th century painting",
+        "caption": "The Sultan refused to rely on ordinary imperial guards."
+      },
+      {
+        "narration": "Instead, Murad IV prowled the streets of Constantinople at night disguised as a commoner.",
+        "search": "Constantinople night street 17th century painting",
+        "caption": "Murad IV patrolled the streets in disguise at night."
+      },
+      {
+        "narration": "Concealed beneath his cloak, the Sultan carried a massive executioner broadsword.",
+        "search": "Ottoman sword scimitar weapon museum artifact photo",
+        "caption": "He carried a heavy broadsword beneath his cloak."
+      },
+      {
+        "narration": "Anyone caught sipping coffee was decapitated on the spot without trial.",
+        "search": "Ottoman execution engraving 17th century",
+        "caption": "Anyone caught with coffee was decapitated on the spot."
+      },
+      {
+        "narration": "Between 1633 and 1640, Sultan Murad IV's ruthless night patrols resulted in the swift execution of thousands of Ottoman citizens across Constantinople.",
+        "search": "Ottoman execution 17th century engraving",
+        "caption": "Thousands were executed across Constantinople between 1633 and 1640."
+      },
+      {
+        "narration": "When the twenty-seven-year-old Sultan died in 1640, the deadly prohibition dissolved, yet the forbidden coffee trade remained intact.",
+        "search": "Sultan Murad IV portrait painting ending",
+        "caption": "Murad IV died in 1640, ending the deadly prohibition."
+      },
+      {
+        "narration": "Today, the very beverage Murad IV sought to eliminate with a broadsword fuels billions of people every single morning.",
+        "search": "Ottoman coffee house oil painting",
+        "caption": "The forbidden drink survived to become a global daily habit."
+      },
+      {
+        "narration": "Drinking a single cup of coffee once meant instant decapitation.",
+        "search": "Ottoman coffee house 17th century painting",
+        "caption": "Drinking coffee once carried an instant death sentence."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T23:25:10.684323+00:00",
+    "updated_at": "2026-12-05T23:29:08.543375+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T23:25:35.243045+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "399 chars (cat 201 de vua 55s)",
+        "at": "2026-12-05T23:27:36.489285+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.8s en-US-GuyNeural 5 cau",
+        "at": "2026-12-05T23:27:41.863980+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T23:27:42.556430+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T23:28:33.073169+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T23:28:33.121661+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.8s 19356030 bytes",
+        "at": "2026-12-05T23:29:08.274413+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T23:29:08.543350+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/15343568/pexels-photo-15343568.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8372853/pexels-photo-8372853.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9158350/pexels-photo-9158350.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41250538/pexels-photo-41250538.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30558084/pexels-photo-30558084.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28079689/pexels-photo-28079689.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1383766/pexels-photo-1383766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19011494/pexels-photo-19011494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11926729/pexels-photo-11926729.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11474424/pexels-photo-11474424.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15157508/pexels-photo-15157508.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38741534/pexels-photo-38741534.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "6759217d52",
     "kind": "short",
     "channel": "Channel3",
