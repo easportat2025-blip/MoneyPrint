@@ -1,5 +1,161 @@
 [
   {
+    "id": "12cd55a1c9",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Thrown in a Sewer by His Grandmother",
+    "idea": {
+      "title": "The Roman Emperor Thrown in a Sewer by His Grandmother",
+      "hook": "In 222 AD, 18-year-old Roman Emperor Elagabalus was dragged through Rome and executed on the direct orders of his own grandmother.",
+      "beats": [
+        "Julia Maesa originally orchestrated a military coup to place her 14-year-old grandson Elagabalus on the throne.",
+        "Once in power, Elagabalus shocked Roman society by replacing Jupiter with a sun god stone and marrying a sacred Vestal Virgin.",
+        "Fearing his outrageous behavior would cause a rebellion that destroyed their entire family, Maesa secretly turned the Praetorian Guard against him.",
+        "Guards assassinated the young emperor in a latrine, dragged his corpse through the streets, and dumped it directly into the Tiber sewer."
+      ],
+      "keywords": [
+        "Elagabalus bust",
+        "Roman Senate painting",
+        "Praetorian Guard engraving",
+        "Ancient Rome map",
+        "Tiber river antique illustration"
+      ],
+      "tags": [
+        "AncientRome",
+        "RomanEmperor",
+        "HistoryDocumentary",
+        "RomanHistory",
+        "AncientHistory"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "What drove a Roman grandmother to execute her emperor grandson?",
+        "search": "Elagabalus marble bust statue roman antique",
+        "caption": "In 222 AD, Rome betrayed its youngest emperor."
+      },
+      {
+        "narration": "In 218 AD, noblewoman Julia Maesa bribed Roman legions to crown her fourteen-year-old grandson, Elagabalus.",
+        "search": "Julia Maesa coin portrait antique illustration",
+        "caption": "Julia Maesa bought the throne for 14-year-old Elagabalus."
+      },
+      {
+        "narration": "The Severan dynasty regained authority, placing the teenager at the head of the empire.",
+        "search": "Ancient Rome map engraving illustration",
+        "caption": "The teenage ruler controlled the vast Roman Empire."
+      },
+      {
+        "narration": "Once in power, Elagabalus shocked Rome by replacing supreme god Jupiter with a Syrian sun stone.",
+        "search": "Elagabalus sun god temple coin antique",
+        "caption": "Elagabalus replaced Jupiter with a sacred black stone."
+      },
+      {
+        "narration": "Outrage intensified when the young ruler broke sacred Roman law by marrying a consecrated Vestal Virgin.",
+        "search": "Vestal Virgin priestess oil painting historical",
+        "caption": "He violated Roman law by marrying a sacred Vestal Virgin."
+      },
+      {
+        "narration": "The Roman Senate watched in horror as growing public hostility threatened to ignite widespread rebellion.",
+        "search": "Roman Senate session painting antique historical",
+        "caption": "The Roman Senate feared total chaos and rebellion."
+      },
+      {
+        "narration": "Fearing her family would be destroyed, Julia Maesa secretly bribed the imperial guards to turn.",
+        "search": "Praetorian Guard roman soldier engraving illustration",
+        "caption": "Julia Maesa secretly turned the Praetorian Guard against him."
+      },
+      {
+        "narration": "In March 222 AD, guards assassinated eighteen-year-old Elagabalus and dumped his body into the Tiber sewers.",
+        "search": "Tiber river Rome antique engraving illustration",
+        "caption": "Elagabalus was executed and thrown into Rome's sewer."
+      },
+      {
+        "narration": "The Roman Senate immediately declared damnatio memoriae, ordering Elagabalus's name erased from all public monuments and imperial records.",
+        "search": "Roman Senate painting",
+        "caption": "The Senate ordered his name erased from all public monuments."
+      },
+      {
+        "narration": "Julia Maesa then placed his cousin Severus Alexander on the throne, maintaining absolute control over the empire until her death in 224 AD.",
+        "search": "Severus Alexander bust statue",
+        "caption": "Julia Maesa placed cousin Severus Alexander on the throne."
+      },
+      {
+        "narration": "At just eighteen years old, Elagabalus entered history as the only Roman emperor executed and dumped into a sewer by his own grandmother.",
+        "search": "Tiber river antique illustration",
+        "caption": "His reign ended in a sewer by his grandmother's orders."
+      },
+      {
+        "narration": "A grandmother ordered the assassination of Rome's teenage emperor.",
+        "search": "Elagabalus bust statue marble portrait",
+        "caption": "Executed by His Own Grandmother"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T12:22:37.595489+00:00",
+    "updated_at": "2026-12-05T12:24:40.760474+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T12:22:59.251440+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "401 chars (cat 276 de vua 55s)",
+        "at": "2026-12-05T12:23:10.002460+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.8s en-US-GuyNeural 5 cau",
+        "at": "2026-12-05T12:23:15.547818+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T12:23:16.496963+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T12:23:50.689870+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T12:23:50.742741+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.8s 15189702 bytes",
+        "at": "2026-12-05T12:24:40.523226+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T12:24:40.760459+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/11003040/pexels-photo-11003040.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28103487/pexels-photo-28103487.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7966865/pexels-photo-7966865.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18830428/pexels-photo-18830428.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38199289/pexels-photo-38199289.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39520464/pexels-photo-39520464.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19769860/pexels-photo-19769860.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38151701/pexels-photo-38151701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36559701/pexels-photo-36559701.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13865689/pexels-photo-13865689.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41201665/pexels-photo-41201665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11839920/pexels-photo-11839920.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "4d759b5030",
     "kind": "short",
     "channel": "Channel2",
