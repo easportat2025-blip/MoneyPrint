@@ -1,5 +1,161 @@
 [
   {
+    "id": "4395198daa",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Emperor Who Destroyed Unbreakable Glass",
+    "idea": {
+      "title": "The Emperor Who Destroyed Unbreakable Glass",
+      "hook": "Emperor Tiberius ordered a master craftsman executed after being shown a glass cup that couldn't shatter, fearing a secret that could ruin Rome.",
+      "beats": [
+        "An ancient Roman artisan presented Emperor Tiberius with a revolutionary flexible glass drinking chalice.",
+        "When thrown onto the marble floor, the glass merely dented, and the inventor repaired it instantly with a small hammer.",
+        "Tiberius asked the inventor if anyone else alive knew the secret formula for creating this unbreakable glass.",
+        "When the craftsman proudly replied no, Tiberius ordered him beheaded on the spot to prevent gold and silver from losing value."
+      ],
+      "keywords": [
+        "Emperor Tiberius portrait",
+        "Ancient Roman glassmaker",
+        "Roman empire palace illustration",
+        "Ancient Rome coins gold",
+        "Roman emperor throne engraving"
+      ],
+      "tags": [
+        "#history",
+        "#romanempire",
+        "#ancientrome",
+        "#tiberius",
+        "#historydocumentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Why did Rome execute the inventor of unbreakable glass?",
+        "search": "emperor tiberius portrait marble bust statue",
+        "caption": "Why did Rome destroy unbreakable glass?"
+      },
+      {
+        "narration": "In thirty-seven AD, Emperor Tiberius ruled an empire whose economy rested strictly on gold and silver reserves.",
+        "search": "ancient roman gold aurei coins museum artifact photo",
+        "caption": "Rome's economy relied strictly on precious metals."
+      },
+      {
+        "narration": "A master craftsman requested an audience at the imperial palace, promising a miraculous breakthrough in metallurgy.",
+        "search": "ancient roman glassmaker workshop glassblowing illustration",
+        "caption": "A master craftsman claimed a revolutionary invention."
+      },
+      {
+        "narration": "The artisan presented Tiberius with a clear drinking vessel, then hurled it violently against the marble floor.",
+        "search": "ancient roman drinking cup glass artifact museum photo",
+        "caption": "The glass chalice was slammed onto marble floors."
+      },
+      {
+        "narration": "Instead of shattering into sharp shards, the chalice merely suffered a single dent in its side.",
+        "search": "ancient roman marble palace floor interior oil painting",
+        "caption": "The vessel dented without breaking into shards."
+      },
+      {
+        "narration": "The inventor produced a small hammer and repaired the dent instantly, restoring the vessel to perfection.",
+        "search": "ancient roman small bronze hammer artifact photo",
+        "caption": "A simple hammer restored the glass instantly."
+      },
+      {
+        "narration": "Stunned by the miracle, Tiberius asked the craftsman if anyone else alive held the secret formula.",
+        "search": "roman emperor tiberius throne engraving",
+        "caption": "Tiberius demanded to know who shared the secret."
+      },
+      {
+        "narration": "Proudly, the craftsman swore under oath that he alone possessed the knowledge of flexible glass.",
+        "search": "ancient roman imperial atrium palace illustration",
+        "caption": "The inventor swore he was the sole creator."
+      },
+      {
+        "narration": "Fearing that indestructible glass would render Rome's gold and silver currency worthless, Tiberius made a ruthless economic calculation.",
+        "search": "ancient rome coins gold imperial coin engraving",
+        "caption": "Tiberius feared flexible glass would ruin Rome's gold economy."
+      },
+      {
+        "narration": "To guarantee the secret died with its inventor, Tiberius ordered the master craftsman immediately beheaded.",
+        "search": "emperor tiberius portrait bust statue roman empire",
+        "caption": "Tiberius ordered the inventor executed on the spot."
+      },
+      {
+        "narration": "The secret formula for flexible glass was lost to history forever, sacrificing a miraculous ancient technology to protect Roman wealth.",
+        "search": "ancient roman glass chalice artifact illustration",
+        "caption": "The revolutionary secret of unbreakable glass vanished forever."
+      },
+      {
+        "narration": "A secret glass formula almost destroyed Rome's financial system.",
+        "search": "Roman emperor throne engraving",
+        "caption": "The lost glass that threatened Rome"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T03:43:51.312308+00:00",
+    "updated_at": "2026-12-05T03:46:13.612915+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T03:44:13.191287+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "355 chars (cat 282 de vua 55s)",
+        "at": "2026-12-05T03:44:25.557216+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "25.0s en-US-GuyNeural 6 cau",
+        "at": "2026-12-05T03:44:29.013029+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T03:44:29.792704+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T03:45:33.100128+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T03:45:33.150212+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 25.1s 18073334 bytes",
+        "at": "2026-12-05T03:46:13.371820+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T03:46:13.612901+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/10819063/pexels-photo-10819063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36979425/pexels-photo-36979425.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37076276/pexels-photo-37076276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38806582/pexels-photo-38806582.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11801604/pexels-photo-11801604.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41353285/pexels-photo-41353285.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11731096/pexels-photo-11731096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/2464239/pexels-photo-2464239.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6764222/pexels-photo-6764222.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39083194/pexels-photo-39083194.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14950665/pexels-photo-14950665.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35876901/pexels-photo-35876901.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "dd1d7dec06",
     "kind": "short",
     "channel": "Channel2",
