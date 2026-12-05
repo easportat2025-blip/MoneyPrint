@@ -1,5 +1,161 @@
 [
   {
+    "id": "4d759b5030",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Illiterate Peasant Who Ruled the Roman Empire",
+    "idea": {
+      "title": "The Illiterate Peasant Who Ruled the Roman Empire",
+      "hook": "Swineherd Justin walked barefoot to Constantinople and seized absolute power, despite being completely unable to read or write.",
+      "beats": [
+        "Justin fled extreme poverty as a teenager and joined the imperial guard with nothing but a cloak.",
+        "His raw combat strength and battlefield loyalty helped him rise to commander of the palace guard.",
+        "When the emperor died in 518 AD, Justin outsmarted rival nobles and seized the throne at age 68.",
+        "To sign imperial laws, royal carpenters had to construct a wooden stencil so he could trace his name in purple ink."
+      ],
+      "keywords": [
+        "Justin I portrait",
+        "Byzantine emperor bust",
+        "ancient Roman scroll stencil",
+        "Constantinople guard engraving",
+        "Byzantine palace painting"
+      ],
+      "tags": [
+        "#history",
+        "#romanempire",
+        "#byzantium",
+        "#ancienthistory",
+        "#shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "An illiterate swineherd once ruled the entire Roman Empire.",
+        "search": "Justin I Byzantine emperor bust statue close up",
+        "caption": "An illiterate swineherd ruled the Roman Empire"
+      },
+      {
+        "narration": "In 518 AD, an uneducated sovereign governed millions across the Mediterranean world.",
+        "search": "Byzantine emperor decree scroll manuscript illumination",
+        "caption": "518 AD: Millions ruled by an unlettered man"
+      },
+      {
+        "narration": "Born into severe poverty in Illyricum around 450 AD, young Justin herded pigs to survive.",
+        "search": "ancient roman peasant farm engraving",
+        "caption": "Born a poor swineherd in 450 AD Illyricum"
+      },
+      {
+        "narration": "Fleeing famine, he walked barefoot four hundred miles to Constantinople with only a cloak.",
+        "search": "ancient Constantinople city walls engraving",
+        "caption": "Walked 400 miles barefoot to Constantinople"
+      },
+      {
+        "narration": "Enlisting in the elite palace guards, Justin's sheer combat strength propelled him to supreme commander.",
+        "search": "Byzantine palace guard soldier engraving",
+        "caption": "Rose from illiterate soldier to palace commander"
+      },
+      {
+        "narration": "When Emperor Anastasius died without an heir in 518 AD, wealthy nobles bribed Justin to secure votes.",
+        "search": "Byzantine palace court painting internal conflict",
+        "caption": "518 AD: Emperor Anastasius dies without an heir"
+      },
+      {
+        "narration": "Instead of supporting rivals, sixty-eight-year-old Justin used their bribe money to buy the throne himself.",
+        "search": "Justin I gold coin portrait",
+        "caption": "Justin used rival bribe money to buy the throne"
+      },
+      {
+        "narration": "Yet the newly crowned Roman Emperor still could not read a single law he enforced.",
+        "search": "Byzantine throne room imperial palace painting",
+        "caption": "The new Emperor still could not read or write"
+      },
+      {
+        "narration": "To sign state decrees, royal carpenters crafted a carved wooden stencil so Emperor Justin could trace his signature in purple ink.",
+        "search": "byzantine scroll manuscript writing engraving",
+        "caption": "Imperial carpenters built a wooden stencil for his signature"
+      },
+      {
+        "narration": "Recognizing his administrative limits, Justin appointed his educated nephew Justinian as co-emperor in 527 AD to govern the state.",
+        "search": "Justinian I mosaic portrait Ravenna",
+        "caption": "Justin named his nephew Justinian as co-ruler in 527 AD"
+      },
+      {
+        "narration": "When Justin died later in 527 AD, the illiterate swineherd had transformed from a penniless guard into the ruler of the Roman Empire.",
+        "search": "Justin I Byzantine coin portrait gold solidus",
+        "caption": "The illiterate swineherd forged Rome's next great dynasty"
+      },
+      {
+        "narration": "An illiterate peasant once ruled the entire Roman Empire.",
+        "search": "Justin I portrait mosaic Byzantine emperor",
+        "caption": "An illiterate peasant once ruled the Roman Empire."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T08:54:45.639676+00:00",
+    "updated_at": "2026-12-05T09:10:14.827595+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-05T08:55:36.647296+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "429 chars (cat 232 de vua 55s)",
+        "at": "2026-12-05T09:08:48.404072+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.4s en-US-GuyNeural 5 cau",
+        "at": "2026-12-05T09:08:50.996058+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T09:08:51.905832+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-05T09:09:29.501565+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-05T09:09:29.555869+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.4s 18997807 bytes",
+        "at": "2026-12-05T09:10:14.536985+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T09:10:14.827569+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/38536419/pexels-photo-38536419.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5402711/pexels-photo-5402711.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41139095/pexels-photo-41139095.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18748640/pexels-photo-18748640.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35059867/pexels-photo-35059867.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37083514/pexels-photo-37083514.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7723675/pexels-photo-7723675.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4445197/pexels-photo-4445197.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38224005/pexels-photo-38224005.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28275628/pexels-photo-28275628.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38654254/pexels-photo-38654254.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8108808/pexels-photo-8108808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "12950a3e85",
     "kind": "short",
     "channel": "Channel3",
