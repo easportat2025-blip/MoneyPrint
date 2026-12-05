@@ -1,5 +1,167 @@
 [
   {
+    "id": "12950a3e85",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "failed",
+    "title": "Lý do siêu thị âm thầm giấu sạch cửa sổ và đồng hồ",
+    "idea": {
+      "title": "Lý do siêu thị âm thầm giấu sạch cửa sổ và đồng hồ",
+      "hook": "Bạn có bao giờ nhận ra trong các siêu thị lớn, bạn sẽ không bao giờ nhìn thấy một chiếc đồng hồ hay cửa sổ nào không?",
+      "beats": [
+        "Đây không phải sự vô tình mà là chiến thuật tâm lý vòng lặp thời gian đắt giá.",
+        "Thiếu ánh sáng tự nhiên và đồng hồ khiến bộ não mất dấu thời gian, làm bạn di chuyển chậm lại.",
+        "Nhạc nền nhịp chậm được phát liên tục để hạ nhịp bước chân, khiến bạn lướt qua nhiều gian hàng hơn.",
+        "Kết quả là thời gian lưu lại tăng 30%, và số tiền rút khỏi ví của bạn tăng lên đáng kể."
+      ],
+      "keywords": [
+        "supermarket interior",
+        "clock wall empty",
+        "shopping cart aisle",
+        "buying grocery money",
+        "focused shopper face"
+      ],
+      "tags": [
+        "meosieuthi",
+        "tamlyhoc",
+        "meomuasam",
+        "giaimabisinhhoat",
+        "channel3"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Vì sao các siêu thị lớn giấu sạch cửa sổ và đồng hồ?",
+        "search": "hoat hinh 3d sieu thi xe meo gian hang",
+        "caption": "Vì sao siêu thị giấu sạch đồng hồ?"
+      },
+      {
+        "narration": "Đây không phải lỗi thiết kế, mà là chiến thuật tâm lý vòng lặp thời gian đắt giá.",
+        "search": "do hoa chuyen dong dong ho treo tuong bien mat",
+        "caption": "Chiến thuật tâm lý bẫy thời gian"
+      },
+      {
+        "narration": "Thiếu ánh sáng mặt trời và kim đồng hồ, bộ não hoàn toàn mất mốc thời gian thực.",
+        "search": "hoat hinh 3d nao bo con nguoi phat sang boi roi",
+        "caption": "Bộ não hoàn toàn mất dấu thời gian"
+      },
+      {
+        "narration": "Không còn cảm giác vội vã, bước chân của bạn tự động chậm lại giữa các gian hàng.",
+        "search": "hoat hinh 3d nhan vat buoc di cham trong sieu thi",
+        "caption": "Bước chân tự động chậm lại"
+      },
+      {
+        "narration": "Siêu thị còn liên tục phát nhạc nhịp chậm để hạ thấp nhịp tim và bước đi của bạn.",
+        "search": "do hoa 3d loa phat nhac song am sieu thi",
+        "caption": "Nhạc nền nhịp chậm điều khiển bước chân"
+      },
+      {
+        "narration": "Mỗi phút ở lại thêm khiến mắt bạn lướt qua hàng trăm sản phẩm ngoài kế hoạch.",
+        "search": "hoat hinh 3d do an thuc pham roi vao xe meo",
+        "caption": "Lướt qua hàng trăm sản phẩm ngoài dự định"
+      },
+      {
+        "narration": "Các nghiên cứu chỉ ra bẫy vô hình này kéo dài thời gian lưu lại đến 30%.",
+        "search": "do hoa chuyen dong bieu do phan tram 30 tang cao",
+        "caption": "Thời gian ở lại siêu thị tăng 30%"
+      },
+      {
+        "narration": "Kết quả là số tiền rút khỏi ví của bạn tăng lên đáng kể mà không hề hay biết.",
+        "search": "hoat hinh 3d vi tien mo ra tien bay ra",
+        "caption": "Số tiền rút khỏi ví tăng đáng kể"
+      },
+      {
+        "narration": "Bạn có bao giờ nhận ra trong các siêu thị lớn hoàn toàn không có cửa sổ hay đồng hồ?",
+        "search": "hoat hinh 3d sieu thi khong co dong ho",
+        "caption": "Siêu thị cố tình giấu sạch đồng hồ và cửa sổ?"
+      },
+      {
+        "narration": "Thiếu ánh sáng tự nhiên và kim giây làm bộ não lập tức mất dấu thời gian thực.",
+        "search": "hoat hinh 3d nao bo mat phuong huong thoi gian",
+        "caption": "Bộ não hoàn toàn mất dấu thời gian thực"
+      },
+      {
+        "narration": "Nhạc nền nhịp chậm được phát liên tục để vô thức hạ nhịp bước chân của bạn.",
+        "search": "hoat hinh 3d nguoi day xe hang di chuyen cham",
+        "caption": "Nhạc nền chậm khiến bước chân đi chậm lại"
+      },
+      {
+        "narration": "Bước chậm hơn giúp bạn lướt qua nhiều gian hàng hơn, kéo dài thời gian lưu lại tới 30%.",
+        "search": "hoat hinh 3d bieu do thoi gian mua sam tang",
+        "caption": "Thời gian lưu lại siêu thị tăng thêm 30%"
+      },
+      {
+        "narration": "Càng ở lại lâu, số tiền rút khỏi ví càng tăng mà bạn vẫn nghĩ mình mới vào năm phút.",
+        "search": "hoat hinh 3d vi tien bay mat va hoa don dai",
+        "caption": "Ví tiền cạn sạch mà bạn tưởng mới vào 5 phút"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T08:11:06.393547+00:00",
+    "updated_at": "2026-12-05T08:13:22.352704+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-05T08:11:33.169490+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "506 chars",
+        "at": "2026-12-05T08:11:44.382035+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "33.1s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-12-05T08:12:11.488001+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T08:12:12.257482+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-05T08:12:29.995732+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-05T08:12:30.039887+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 33.1s 35033763 bytes",
+        "at": "2026-12-05T08:13:22.126591+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-05T08:13:22.352693+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/34633000/14678459_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/28115356/12303868_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/34564178/14644894_1080_1920_60fps.mp4",
+      "https://videos.pexels.com/video-files/4398957/4398957-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/39297575/16721603_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/8817007/8817007-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/36633851/15531319_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/4836342/4836342-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/40723957/17396038_1080_1920_100fps.mp4",
+      "https://videos.pexels.com/video-files/40919591/17495446_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/41438954/17767257_1440_2560_60fps.mp4",
+      "https://videos.pexels.com/video-files/13912497/13912497-uhd_1440_2560_60fps.mp4",
+      "https://videos.pexels.com/video-files/11812271/11812271-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "4395198daa",
     "kind": "short",
     "channel": "Channel2",
