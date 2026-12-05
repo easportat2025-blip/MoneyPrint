@@ -1,4 +1,4 @@
-# Daily ping 04/12/2026
+# Daily ping 05/12/2026
 
 _Refresh that bai - dung so lieu cu ngay 2026-10-24._
 
@@ -8,8 +8,20 @@ Total views (all tracked): **93105** (+5513 vs snapshot truoc)
 
 ## Video moi (0)
 
-## Fail (1)
-- Tại sao vừa đi vừa nhắn tin làm bạn âm thầm bị "mù tạm  :: token refresh failed: 400 {
+## Fail (4)
+- Lý do siêu thị âm thầm giấu sạch cửa sổ và đồng hồ :: token refresh failed: 400 {
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+- The Emperor Who Destroyed Unbreakable Glass :: token refresh failed: 400 {
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+- The Byzantine Emperor Who Went Mad and Bit His Court :: token refresh failed: 400 {
+  "error": "invalid_grant",
+  "error_description": "Bad Request"
+}
+- How a royal head gift destroyed a young pharaoh :: token refresh failed: 400 {
   "error": "invalid_grant",
   "error_description": "Bad Request"
 }
