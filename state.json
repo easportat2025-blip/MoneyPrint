@@ -1,5 +1,489 @@
 [
   {
+    "id": "46d238a97c",
+    "kind": "long",
+    "channel": "seigh",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Execution of Prince Mustafa: How Sultan Suleiman Was Tricked into Killing His Heir",
+    "idea": {
+      "title": "The Execution of Prince Mustafa: How Sultan Suleiman Was Tricked into Killing His Heir",
+      "hook": "In 1553, Sultan Suleiman the Magnificent committed the greatest mistake of his reign: ordering the execution of his own brilliant, loyal heir, Prince Mustafa, after falling victim to a deadly web of forged letters and court intrigue.",
+      "beats": [
+        "Introduction: The tragic peak of Ottoman court intrigue during the height of the empire under Suleiman the Magnificent.",
+        "Prince Mustafa's rise: Why the populace, imperial navy, and elite Janissaries adored the charismatic young heir.",
+        "The harem power play: Hurrem Sultan's desperate ambition to secure the throne for her own biological sons.",
+        "Grand Vizier Rüstem Pasha's conspiracy: Orchestrating a political scheme to eliminate Mustafa from the line of succession.",
+        "The forged treason letter: Crafting fake correspondence that falsely linked Prince Mustafa to the rival Safavid Persian Empire.",
+        "Suleiman's growing paranoia: How an aging Sultan was manipulated into fearing a military coup led by his own son.",
+        "The fatal summons: Mustafa makes the brave choice to travel to the imperial army camp in Ereğli despite ominous warnings.",
+        "The ambush in the royal tent: Deaf-mute executioners overpower Mustafa while Suleiman watches from behind a curtain.",
+        "Aftermath in the camp: Violent Janissary riots, public mourning, and the temporary dismissal of Grand Vizier Rüstem Pasha.",
+        "A haunted dynasty: How Mustafa's death ruined Ottoman succession, leading to the rise of less capable rulers and the empire's eventual decline."
+      ],
+      "keywords": [
+        "Ottoman Empire",
+        "Sultan Suleiman",
+        "Prince Mustafa",
+        "Hurrem Sultan",
+        "Rustem Pasha",
+        "History Documentary",
+        "Ottoman Succession",
+        "Janissaries",
+        "Ottoman History",
+        "Royal Betrayal"
+      ],
+      "tags": [
+        "Ottoman Empire",
+        "Suleiman the Magnificent",
+        "Prince Mustafa execution",
+        "Hurrem Sultan",
+        "Ottoman history documentary",
+        "Ancient history",
+        "Historical betrayals",
+        "Ottoman Sultans",
+        "Turkish History",
+        "True crime history"
+      ],
+      "kind": "long",
+      "thumbnail_text": "THE SULTAN'S FATAL MISTAKE"
+    },
+    "scenes": [
+      {
+        "narration": "Did Sultan Suleiman kill his heir over forged letters?",
+        "search": "Sultan Suleiman the Magnificent 16th century oil painting portrait",
+        "caption": "Sultan Suleiman executed his own loyal heir in 1553."
+      },
+      {
+        "narration": "By 1550, Prince Mustafa commanded immense loyalty from the Ottoman Janissary elite, making him the natural heir to the throne.",
+        "search": "Ottoman Janissary soldiers 16th century miniature painting",
+        "caption": "Prince Mustafa was adored by the imperial army and public."
+      },
+      {
+        "narration": "Fearing Ottoman fratricide laws, Hurrem Sultan formed a court alliance to undermine Mustafa's standing with the monarch.",
+        "search": "Hurrem Sultan Roxelana 16th century oil painting portrait",
+        "caption": "Hurrem Sultan sought to protect her own biological sons."
+      },
+      {
+        "narration": "Grand Vizier Rüstem Pasha coordinated a secret plot, fabricating correspondence between Prince Mustafa and the Safavid Persian Empire.",
+        "search": "Rustem Pasha Ottoman Grand Vizier 16th century engraving portrait",
+        "caption": "Grand Vizier Rüstem Pasha orchestrated a deadly political conspiracy."
+      },
+      {
+        "narration": "Fearing an impending coup, Sultan Suleiman summoned his eldest son to the imperial military camp at Ereğli in 1553.",
+        "search": "16th century Ottoman army camp Ereğli map manuscript illustration",
+        "caption": "Suleiman summoned Prince Mustafa to the imperial military camp."
+      },
+      {
+        "narration": "Upon entering the royal tent in October 1553, Prince Mustafa was ambushed and strangled by executioners as Suleiman watched behind a curtain.",
+        "search": "Ottoman imperial tent interior 16th century engraving",
+        "caption": "Prince Mustafa was executed inside his father's imperial tent."
+      },
+      {
+        "narration": "Outraged by the execution, the Janissary corps revolted in the camp, forcing Suleiman to temporarily dismiss Grand Vizier Rüstem Pasha.",
+        "search": "Janissary revolt Ottoman empire 16th century historical painting",
+        "caption": "Violent Janissary riots erupted across the Ottoman army camp."
+      },
+      {
+        "narration": "The execution eliminated the empire's most promising commander, triggering a succession crisis that weakened Ottoman rule for generations.",
+        "search": "Ottoman Empire historical map 16th century manuscript engraving",
+        "caption": "The tragedy triggered a long succession crisis for the empire."
+      },
+      {
+        "narration": "Following Mustafa's execution in October 1553, court conspirators demanded the elimination of the prince's entire bloodline to prevent royalist revenge.",
+        "search": "16th century Ottoman palace interior miniature painting",
+        "caption": "Direct male lineage targeted after 1553 execution"
+      },
+      {
+        "narration": "In late 1553, Sultan Suleiman ordered the execution of Mustafa's seven-year-old son, Prince Mehmed, in Bursa to neutralize potential uprisings.",
+        "search": "Bursa Ottoman imperial tombs engraving",
+        "caption": "Execution of young Prince Mehmed in Bursa"
+      },
+      {
+        "narration": "By September 1555, Hurrem Sultan successfully pressured Suleiman to reinstate her son-in-law, Rüstem Pasha, as Grand Vizier.",
+        "search": "Rustem Pasha portrait oil painting",
+        "caption": "Rüstem Pasha reinstated as Grand Vizier 1555"
+      },
+      {
+        "narration": "Mustafa's death triggered an immediate fratricidal rivalry between Hurrem's surviving sons, Prince Selim and Prince Bayezid, for the imperial throne.",
+        "search": "Ottoman princes battle 16th century manuscript painting",
+        "caption": "Fratricidal struggle between Selim and Bayezid"
+      },
+      {
+        "narration": "In May 1559, Prince Bayezid raised a rebel army but suffered a decisive defeat against Selim's imperial-backed forces at the Battle of Konya.",
+        "search": "Battle of Konya 16th century map engraving",
+        "caption": "Imperial defeat at Konya May 1559"
+      },
+      {
+        "narration": "Bayezid fled to the rival Safavid Empire, but after substantial gold ransoms, Suleiman had Bayezid and his sons executed in Qazvin in 1561.",
+        "search": "Safavid Shah Tahmasp portrait oil painting",
+        "caption": "Execution of Prince Bayezid in Qazvin 1561"
+      },
+      {
+        "narration": "By 1562, an aging Suleiman was left with only one surviving heir, Prince Selim, having systematically eliminated his own most capable military leaders.",
+        "search": "Sultan Suleiman old age portrait oil painting",
+        "caption": "Suleiman in final years of reign"
+      },
+      {
+        "narration": "When Suleiman died at Szigetvár in September 1566, the tragic execution of Prince Mustafa ultimately initiated the empire's long administrative decline.",
+        "search": "Siege of Szigetvar 1566 battle oil painting",
+        "caption": "Death of Suleiman and end of golden age"
+      },
+      {
+        "narration": "In 1553, a forged letter convinced Sultan Suleiman I that his most capable son was plotting his immediate overthrow.",
+        "search": "prince mustafa ottoman miniature painting 16th century",
+        "caption": "A forged letter sparked imperial paranoia in 1553."
+      },
+      {
+        "narration": "Born in 1515, Prince Mustafa gained immense popularity among the elite Janissaries and provincial governors while governing Amasya.",
+        "search": "ottoman janissaries military unit 16th century engraving",
+        "caption": "Prince Mustafa earned the absolute loyalty of Ottoman soldiers."
+      },
+      {
+        "narration": "Hurrem Sultan, the influential legal wife of Suleiman, recognized that Mustafa's ascension would mean the execution of her own biological sons.",
+        "search": "hurrem sultan portrait painting 16th century",
+        "caption": "Hurrem Sultan maneuvered to protect her own sons' survival."
+      },
+      {
+        "narration": "Teaming up with Hurrem, Grand Vizier Rüstem Pasha was appointed in 1544 to actively undermine Mustafa's standing within the imperial court.",
+        "search": "rustem pasha ottoman grand vizier portrait painting",
+        "caption": "Grand Vizier Rüstem Pasha orchestrated a targeted political campaign."
+      },
+      {
+        "narration": "During the 1552 campaign against the Safavid Empire, Rüstem Pasha forged correspondence and a seal linking Mustafa directly to Shah Tahmasp I.",
+        "search": "safavid shah tahmasp i persian miniature painting 16th century",
+        "caption": "A forged seal falsely tied Mustafa to Safavid Persia."
+      },
+      {
+        "narration": "Fearing a repeat of how his own father Selim I seized power, the aging Suleiman convinced himself that a military coup was imminent.",
+        "search": "sultan suleiman the magnificent aging portrait painting",
+        "caption": "Aging Suleiman feared a military coup by his son."
+      },
+      {
+        "narration": "In autumn 1553, Suleiman summoned Mustafa to the imperial army camp at Ereğli, where the prince entered despite explicit warnings of betrayal.",
+        "search": "ottoman imperial tent army camp 16th century illustration",
+        "caption": "Mustafa entered the imperial camp at Ereğli in 1553."
+      },
+      {
+        "narration": "On October 6, 1553, Prince Mustafa was overpowered and strangled by executioners inside the royal tent while Suleiman watched from behind a curtain.",
+        "search": "execution of prince mustafa 1553 historical illustration",
+        "caption": "Prince Mustafa was executed on October 6, 1553."
+      },
+      {
+        "narration": "As news of Prince Mustafa's murder spread through Ereğli on October 6, 1553, thousands of Janissaries mutinied, demanding the head of Grand Vizier Rüstem Pasha.",
+        "search": "janissaries riot 16th century ottoman oil painting",
+        "caption": "Janissaries mutiny in Ereğli following Mustafa's execution, October 1553."
+      },
+      {
+        "narration": "To quell the immediate threat of military rebellion, Sultan Suleiman stripped Rüstem Pasha of his seal of office and exiled him from the camp.",
+        "search": "rustem pasha portrait oil painting dismissed",
+        "caption": "Grand Vizier Rüstem Pasha dismissed to appease angry troops, 1553."
+      },
+      {
+        "narration": "Paranoia swept the court as Suleiman ordered the execution of Mustafa's young son, Prince Mehmed, to eliminate any potential rebel figurehead.",
+        "search": "bursa ottoman royal tombs miniature illustration",
+        "caption": "Prince Mehmed executed in Bursa to suppress future rebellions, 1553."
+      },
+      {
+        "narration": "Ottoman poet Taşlıcalı Yahya published a scathing elegy mourning Mustafa, circulating widely across Istanbul despite severe imperial censorship.",
+        "search": "istanbul 16th century ottoman map engraving",
+        "caption": "Poet Taşlıcalı Yahya circulates public elegies condemning the execution."
+      },
+      {
+        "narration": "With Mustafa eliminated, Hürrem Sultan secured the succession for her sons, positioning Prince Selim as the primary heir to the throne.",
+        "search": "hurrem sultan roxelana portrait oil painting",
+        "caption": "Hürrem Sultan secures the imperial succession for Prince Selim, 1553."
+      },
+      {
+        "narration": "Bitter rivalry immediately erupted between Hürrem's surviving sons, Prince Bayezid and Prince Selim, sparking a bloody civil war in 1559.",
+        "search": "sultan selim II portrait oil painting",
+        "caption": "Civil war erupts between Prince Selim and Prince Bayezid, 1559."
+      },
+      {
+        "narration": "Suleiman reinstated Rüstem Pasha in 1555, but spent his remaining reign burdened by the destruction of his own family line.",
+        "search": "sultan suleiman old age portrait oil painting spends",
+        "caption": "Aging Sultan Suleiman spends final years haunted by royal executions."
+      },
+      {
+        "narration": "The tragic end of Prince Mustafa permanently destabilized Ottoman succession, ushering in an era of internal division and gradual imperial decline.",
+        "search": "suleymaniye mosque istanbul 16th century engraving",
+        "caption": "Mustafa's death permanently altered the trajectory of the Ottoman Empire."
+      },
+      {
+        "narration": "In 1553, Grand Vizier Rüstem Pasha warned Sultan Suleiman that Prince Mustafa was secretly negotiating with Shah Tahmasp of Persia.",
+        "search": "Grand Vizier Rustem Pasha portrait painting",
+        "caption": "Rüstem Pasha accused Prince Mustafa of treason with Persia in 1553."
+      },
+      {
+        "narration": "To prove the betrayal, conspirators forged letters bearing Mustafa's royal seal, offering a Persian alliance in exchange for Suleiman's dethronement.",
+        "search": "Ottoman imperial letter firmans manuscript 16th century",
+        "caption": "Forged letters with Mustafa's seal claimed a planned military coup."
+      },
+      {
+        "narration": "Fearing a military uprising similar to his father Selim I’s revolt in 1512, the aging Suleiman summoned Mustafa to his military camp at Ereğli.",
+        "search": "Sultan Selim I portrait painting",
+        "caption": "Suleiman feared his son would overthrow him like Selim I in 1512."
+      },
+      {
+        "narration": "Despite warnings from loyal advisors that a trap was set, Prince Mustafa entered Suleiman’s imperial tent in October 1553 to prove his innocence.",
+        "search": "Ottoman imperial tent camp engraving 16th century",
+        "caption": "Prince Mustafa entered Suleiman's camp at Ereğli in October 1553."
+      },
+      {
+        "narration": "Seven mute executioners ambushed the prince inside the tent, suffocating him with a silk bowstring while Suleiman watched from behind a curtain.",
+        "search": "Prince Mustafa Ottoman miniature painting",
+        "caption": "Executioners killed Prince Mustafa with a silk bowstring in 1553."
+      },
+      {
+        "narration": "Upon discovering the execution, the Janissary elite troops rioted in the camp, forcing Suleiman to temporarily strip Rüstem Pasha of his command.",
+        "search": "Ottoman Janissaries manuscript painting 16th century",
+        "caption": "Janissary soldiers rioted following the execution of their favored prince."
+      },
+      {
+        "narration": "The death of Mustafa cleared the path for Hurrem Sultan's son, Selim II, whose reign marked the end of imperial military expansion.",
+        "search": "Sultan Selim II portrait painting",
+        "caption": "Hurrem Sultan's son Selim II succeeded Suleiman to the throne."
+      },
+      {
+        "narration": "Sultan Suleiman spent his final years burdened by the decision, which historians view as a turning point toward Ottoman political decline.",
+        "search": "Sultan Suleiman old age portrait painting",
+        "caption": "Suleiman's fatal mistake destabilized Ottoman royal succession for centuries."
+      },
+      {
+        "narration": "On October 6, 1553, Prince Mustafa's lifeless body was placed on a black carpet outside the imperial tent in Ereğli. The sight of the beloved heir executed by his own father provoked instant fury among forty thousand Ottoman soldiers.",
+        "search": "ottoman imperial tent 16th century miniature manuscript",
+        "caption": "Prince Mustafa's execution on October 6, 1553, stunned the army."
+      },
+      {
+        "narration": "The Janissaries drew their weapons and surrounded Sultan Suleiman's quarters, demanding the execution of the conspirators who had deceived the monarch. To avert a full-scale military uprising, the imperial commanders braced for open rebellion.",
+        "search": "janissary soldiers 16th century portrait illustration",
+        "caption": "Outraged Janissaries threatened open rebellion against the imperial throne."
+      },
+      {
+        "narration": "To appease the furious troops, Suleiman immediately stripped Grand Vizier Rüstem Pasha of his seal of office and exiled him from the camp. Kara Ahmed Pasha was appointed as the new Grand Vizier to restore military order.",
+        "search": "rustem pasha ottoman portrait painting",
+        "caption": "Grand Vizier Rüstem Pasha was dismissed to prevent a military coup."
+      },
+      {
+        "narration": "Fearful that Mustafa's young son Prince Mehmed might become a rallying point for rebels, imperial messengers were dispatched to Bursa in late 1553. The young prince was executed on Suleiman's orders, wiping out Mustafa's direct bloodline.",
+        "search": "bursa ottoman empire 16th century map engraving",
+        "caption": "Prince Mustafa's young son was executed to eliminate rival heirs."
+      },
+      {
+        "narration": "Ottoman poet Taşlıcalı Yahya Bey published a fierce elegy publicly mourning Mustafa and denouncing the court intrigue behind his death. Despite royal anger, the poem circulated widely throughout the empire, turning public sentiment permanently against Hurrem Sultan.",
+        "search": "hurrem sultan portrait oil painting",
+        "caption": "Public elegies openly blamed court intrigue for Prince Mustafa's murder."
+      },
+      {
+        "narration": "By 1554, anti-Ottoman unrest peaked when an impostor claiming to be Prince Mustafa launched an armed rebellion in Thessaly. Thousands of disaffected soldiers joined the uprising, demonstrating the fragile stability of Suleiman's reign.",
+        "search": "ottoman cavalry battle 16th century oil painting",
+        "caption": "Rebellions erupted across the empire led by Prince Mustafa impostors."
+      },
+      {
+        "narration": "With Mustafa eliminated, the court coalition fractured as Hurrem Sultan's remaining sons, Prince Selim and Prince Bayezid, began forming rival political factions. The elimination of the rightful heir had only set the stage for a brutal fratricidal war.",
+        "search": "selim II ottoman portrait painting",
+        "caption": "Rivalry escalated between Hurrem Sultan's remaining sons, Selim and Bayezid."
+      },
+      {
+        "narration": "As Sultan Suleiman aged, the growing hostility between his surviving sons threatened to tear the Ottoman Empire apart from within. The tragedy of 1553 had not secured the throne, but pushed the dynasty closer to total internal collapse.",
+        "search": "sultan suleiman the magnificent old age portrait painting",
+        "caption": "The execution of Mustafa plunged the imperial dynasty into deeper turmoil."
+      },
+      {
+        "narration": "Executing Prince Mustafa condemned the Ottoman dynasty to self-destruction.",
+        "search": "Ottoman Sultan Suleiman the Magnificent oil painting portrait",
+        "caption": "Mustafa's death sparked a catastrophic dynasty war"
+      },
+      {
+        "narration": "By 1559, open war erupted between Prince Selim and Prince Bayezid, forcing Sultan Suleiman to intervene militarily against his own son.",
+        "search": "Battle of Konya 1559 Ottoman miniature painting manuscript",
+        "caption": "Fratricidal war erupted between Selim and Bayezid in 1559"
+      },
+      {
+        "narration": "Defeated at the Battle of Konya in May 1559, Prince Bayezid fled east into the territory of the Safavid Empire, the Ottomans' arch-rival.",
+        "search": "16th century Safavid Persian empire map engraving",
+        "caption": "Defeated Prince Bayezid sought refuge with the Safavids"
+      },
+      {
+        "narration": "Shah Tahmasp I of Persia held Bayezid hostage, exploiting the political chaos to extort massive sums of gold from Sultan Suleiman.",
+        "search": "Shah Tahmasp I Safavid Persian portrait painting miniature",
+        "caption": "Persia exploited the royal feud for immense ransom"
+      },
+      {
+        "narration": "In 1561, after paying 400,000 gold coins, Suleiman dispatched royal executioners to Qazvin to strangle Bayezid and his four young sons.",
+        "search": "Qazvin Persia 16th century city view engraving",
+        "caption": "Suleiman ordered the execution of Bayezid and his sons"
+      },
+      {
+        "narration": "The ruthless purge left only Prince Selim, an incompetent leader disdained by the military, as the sole remaining heir to the throne.",
+        "search": "Sultan Selim II Ottoman portrait painting Tiziano Titian",
+        "caption": "Prince Selim became the sole remaining heir"
+      },
+      {
+        "narration": "When Sultan Suleiman died during the Siege of Szigetvár in September 1566, the imperial army deeply mourned the leadership Mustafa would have provided.",
+        "search": "Siege of Szigetvar 1566 Ottoman Hungary battle engraving",
+        "caption": "Suleiman died in 1566 leaving a fractured empire"
+      },
+      {
+        "narration": "The fatal decision of 1553 eliminated the empire's greatest general, forever altering Ottoman succession and initiating centuries of gradual decline.",
+        "search": "16th century Ottoman Istanbul cityscape engraving old map",
+        "caption": "Mustafa's execution marked the beginning of Ottoman decline"
+      },
+      {
+        "narration": "Prince Mustafa's death did not bring stability to the empire, triggering a fierce civil war between Suleiman's surviving sons, Selim and Bayezid.",
+        "search": "Ottoman princes civil war 16th century battle oil painting",
+        "caption": "Succession conflict erupts between Selim and Bayezid"
+      },
+      {
+        "narration": "In an ironic turn of history, Prince Bayezid fled to the rival Safavid Empire in 1559, committing the exact treason Mustafa was falsely executed for.",
+        "search": "Shah Tahmasp receives Ottoman prince Persian miniature painting",
+        "caption": "Prince Bayezid flees to Safavid Persia in 1559"
+      },
+      {
+        "narration": "Sultan Suleiman paid Shah Tahmasp four hundred thousand gold coins in 1561 to secure the execution of Bayezid and his four young sons in Qazvin.",
+        "search": "16th century Persian gold coins manuscript detail",
+        "caption": "Suleiman pays 400,000 gold coins for Bayezid's execution"
+      },
+      {
+        "narration": "Prince Selim II emerged as the sole surviving heir, ascending the throne in 1566 as a monarch far less inclined toward military leadership than Mustafa.",
+        "search": "Sultan Selim II Ottoman portrait painting",
+        "caption": "Sultan Selim II ascends Ottoman throne in 1566"
+      },
+      {
+        "narration": "To prevent future rebellions, the dynasty permanently abolished prince governorships, confining imperial sons inside the secluded chambers of the imperial harem.",
+        "search": "Topkapi Palace harem courtyard interior 19th century engraving",
+        "caption": "Imperial heirs confined inside palace harem chambers"
+      },
+      {
+        "narration": "Austrian diplomat Ogier Ghiselin de Busbecq wrote that European monarchs celebrated Mustafa's death, relieved that the Empire's most brilliant general was gone.",
+        "search": "Ogier Ghiselin de Busbecq portrait engraving",
+        "caption": "European powers relieved by Mustafa's execution"
+      },
+      {
+        "narration": "Ottoman poet Taşlıcalı Yahya Bey risked his life by circulating a scathing elegy that publicly accused Grand Vizier Rüstem Pasha of orchestrating the murder.",
+        "search": "16th century Ottoman illuminated manuscript calligraphy detail",
+        "caption": "Poet Taşlıcalı Yahya Bey publicly denounces the conspiracy"
+      },
+      {
+        "narration": "Driven by deep regret, Sultan Suleiman later commissioned a grand mausoleum in Bursa for Mustafa, preserving the memory of his fallen son.",
+        "search": "Muradiye Complex Bursa Ottoman mausoleum 19th century photograph",
+        "caption": "Prince Mustafa mausoleum established in Bursa"
+      },
+      {
+        "narration": "The execution of Prince Mustafa in 1553 did not secure imperial stability, but instead ignited a bitter rivalry between Hurrem Sultan's surviving sons, Selim and Bayezid.",
+        "search": "Ottoman miniature painting 16th century princes",
+        "caption": "Mustafa's death sparked a new dynastic war between his brothers."
+      },
+      {
+        "narration": "Prince Bayezid, favored by the Janissaries for his military talent, actively gathered provincial armies to challenge his older brother Prince Selim for the succession.",
+        "search": "Prince Bayezid Ottoman manuscript painting",
+        "caption": "Prince Bayezid gathered Janissary support against his brother Selim."
+      },
+      {
+        "narration": "In May 1559, Sultan Suleiman intervened directly, sending imperial forces to defeat Bayezid at the Battle of Konya and forcing him to flee to Safavid Persia.",
+        "search": "Battle of Konya 1559 Ottoman miniature painting",
+        "caption": "Suleiman defeated Bayezid at Konya in May 1559."
+      },
+      {
+        "narration": "After paying the Safavid Shah a massive ransom, Suleiman had Bayezid and his four young sons executed in Kazvin in 1561, leaving only Selim alive.",
+        "search": "Qazvin Persia 16th century map engraving",
+        "caption": "Bayezid and his four sons were executed in Persia in 1561."
+      },
+      {
+        "narration": "Following Hurrem Sultan's death in 1558, an aging Suleiman spent his final years isolated in Topkapı Palace, deprived of his original heirs and trusted confidants.",
+        "search": "Sultan Suleiman old age portrait painting spent",
+        "caption": "Suleiman spent his final years isolated in Topkapı Palace."
+      },
+      {
+        "narration": "The elimination of Mustafa and Bayezid fundamentally broke the Ottoman practice of sending battle-tested princes to govern provinces before ascending the throne.",
+        "search": "Topkapi Palace 16th century Ottoman engraving",
+        "caption": "The tradition of sending capable princes to govern provinces ended."
+      },
+      {
+        "narration": "Imperial diplomat Ogier Ghiselin de Busbecq recorded in his 1555 letters from Constantinople that Mustafa's death removed Europe's most formidable military threat.",
+        "search": "Ogier Ghiselin de Busbecq 16th century portrait engraving",
+        "caption": "European diplomats recorded that Europe's greatest military threat was gone."
+      },
+      {
+        "narration": "When Suleiman died during the Siege of Szigetvár in September 1566, Prince Selim II inherited an empire whose military leadership had been irreversibly altered.",
+        "search": "Siege of Szigetvar 1566 oil painting",
+        "caption": "Suleiman died in 1566, leaving the empire to Selim II."
+      },
+      {
+        "narration": "In October 1553, Sultan Suleiman executed his brilliant heir Prince Mustafa, triggering the Ottoman Empire's long-term decline.",
+        "search": "sultan suleiman the magnificent oil painting 16th century portrait",
+        "caption": "Suleiman executed his finest heir in October 1553."
+      },
+      {
+        "narration": "Born in 1515, Prince Mustafa earned the absolute loyalty of the imperial Janissary infantry through his successful governorship in Manisa and Amasya.",
+        "search": "ottoman janissary soldiers 16th century manuscript miniature",
+        "caption": "Prince Mustafa commanded total loyalty from the imperial military."
+      },
+      {
+        "narration": "Fearing for her own sons, Hurrem Sultan partnered with Grand Vizier Rüstem Pasha to convince the aging Sultan that Mustafa planned a military coup.",
+        "search": "hurrem sultan roxelana oil painting portrait 16th century",
+        "caption": "Hurrem Sultan and Grand Vizier Rüstem Pasha engineered the conspiracy."
+      },
+      {
+        "narration": "In 1552, Rüstem Pasha presented forged correspondence carrying Mustafa's forged seal, falsely offering an alliance to Shah Tahmasp of the Safavid Empire.",
+        "search": "shah tahmasp safavid persia 16th century miniature painting",
+        "caption": "Forged letters framed Prince Mustafa for treason with Persia."
+      },
+      {
+        "narration": "Summoned to the royal tent at Ereğli on October 6, 1553, Prince Mustafa entered unarmed, only to be overwhelmed and strangled by imperial executioners.",
+        "search": "ottoman army imperial tent 16th century manuscript illustration",
+        "caption": "On October 6, 1553, Mustafa was executed inside Suleiman's tent."
+      },
+      {
+        "narration": "Outraged Janissary troops nearly revolted upon discovering the body, forcing Suleiman to temporarily strip Rüstem Pasha of his title to prevent outright civil war.",
+        "search": "janissary revolt constantinople 16th century engraving print",
+        "caption": "Janissaries rioted, forcing the temporary dismissal of Grand Vizier Rüstem."
+      },
+      {
+        "narration": "The purge cleared the path for Prince Selim II in 1566, an untested ruler whose ascension marked the end of the empire's peak military expansion.",
+        "search": "sultan selim ii ottoman oil painting 16th century portrait",
+        "caption": "Selim II inherited the empire, initiating long-term dynastic decline."
+      },
+      {
+        "narration": "By executing his most capable son over engineered court intrigue, Suleiman traded the future stability of the dynasty for immediate political survival.",
+        "search": "tomb of prince mustafa bursa ottoman architecture engraving",
+        "caption": "A single execution permanently altered the fate of the Ottoman Empire."
+      }
+    ],
+    "error": "invalid json: {\"scenes\":[{narration:\"In October 1553, at the military encampment in Ereğli, an aging Sultan Suleiman faced a fateful choice.\",search:\"Suleiman the Magnificent old age miniature painting\",caption:\"Suleiman the Magnificent in his final decades.\"},{narration:\"Prince Mustafa received the fatal summons",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-05T21:40:06.402337+00:00",
+    "updated_at": "2026-12-05T21:48:53.722186+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "80 scenes",
+        "at": "2026-12-05T21:43:00.267620+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "3048 chars",
+        "at": "2026-12-05T21:43:17.759914+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "192.0s en-US-GuyNeural 27 cau",
+        "at": "2026-12-05T21:43:39.944486+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-05T21:43:42.970635+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "invalid json: {\"scenes\":[{narration:\"In October 1553, at the military encampment in Ereğli, an aging Sultan Suleiman faced a fateful choice.\",search:\"Suleiman the Magnificent old age miniature painting\",caption:\"Suleiman the Magnificent in his final decades.\"},{narration:\"Prince Mustafa received the fatal summons",
+        "at": "2026-12-05T21:48:53.722172+00:00"
+      }
+    }
+  },
+  {
     "id": "e67fbf89f1",
     "kind": "short",
     "channel": "Channel3",
