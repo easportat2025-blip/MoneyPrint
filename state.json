@@ -1,5 +1,161 @@
 [
   {
+    "id": "c8b54bf5d5",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How a Roman Traitor Was Crushed by Her Own Reward",
+    "idea": {
+      "title": "How a Roman Traitor Was Crushed by Her Own Reward",
+      "hook": "Tarpeia betrayed Rome to enemy invaders for what they wore on their arms—expecting golden armbands, but receiving a brutal death she never saw coming.",
+      "beats": [
+        "Tarpeia struck a secret deal to unlock Rome's citadel gates for the invading Sabines.",
+        "She demanded 'what they carried on their left arms,' intending to collect their heavy gold armbands.",
+        "Despising her treachery, the Sabine king ordered his men to throw their heavy iron shields—also carried on their left arms—onto her.",
+        "Crushed under dozens of shields, her fatal greed created Rome's famous execution cliff: the Tarpeian Rock."
+      ],
+      "keywords": [
+        "ancient Rome painting",
+        "roman soldiers engraving",
+        "sabine women painting",
+        "tarpeian rock historical illustration",
+        "ancient battle portrait"
+      ],
+      "tags": [
+        "history",
+        "ancientrome",
+        "roman history",
+        "historyfacts",
+        "documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "A Roman traitor was crushed by her own reward.",
+        "search": "tarpeia crushed by shields oil painting",
+        "caption": "Crushed by her own reward"
+      },
+      {
+        "narration": "For centuries, ancient Rome executed traitors by throwing them off a deadly cliff.",
+        "search": "tarpeian rock historical illustration",
+        "caption": "Rome's cliff of execution"
+      },
+      {
+        "narration": "In the eighth century BC, the newly formed Rome fought for survival against the Sabines.",
+        "search": "sabine women oil painting",
+        "caption": "Sabine War 8th Century BC"
+      },
+      {
+        "narration": "Tarpeia, daughter of the citadel commander, held the keys to Rome's main fortress.",
+        "search": "roman vestal virgin bust statue",
+        "caption": "Tarpeia held the citadel keys"
+      },
+      {
+        "narration": "She secretly approached King Titus Tatius of the Sabines to make a treasonous bargain.",
+        "search": "titus tatius sabine king coin",
+        "caption": "Secret deal with King Titus Tatius"
+      },
+      {
+        "narration": "Tarpeia agreed to unlock the fortress for what the invaders wore on their left arms.",
+        "search": "capitoline hill ancient roman map engraving",
+        "caption": "Bargain for left arm possessions"
+      },
+      {
+        "narration": "She fixated on the heavy gold armbands gleaming on the left wrists of the Sabine warriors.",
+        "search": "ancient gold bracelet armband artifact",
+        "caption": "Craving heavy gold armbands"
+      },
+      {
+        "narration": "At midnight, she unbolted the citadel gates, admitting the enemy forces into Rome.",
+        "search": "roman soldiers engraving night scene",
+        "caption": "Opening the fortress at midnight"
+      },
+      {
+        "narration": "Demanding her reward, Tarpeia asked Sabine King Titus Tatius for what his warriors carried on their left arms, expecting their solid gold bracelets.",
+        "search": "king titus tatius sabine warriors oil painting",
+        "caption": "Tarpeia demanded what the warriors carried on their left arms."
+      },
+      {
+        "narration": "Despising her treason, King Tatius instructed his men to throw their heavy iron shields—also carried on their left arms—directly onto her.",
+        "search": "death of tarpeia crushed by shields classical painting",
+        "caption": "King Tatius ordered his men to throw their heavy shields."
+      },
+      {
+        "narration": "Crushed to death beneath the weight, her fatal greed named the Tarpeian Rock, Rome's infamous cliff used for executing traitors.",
+        "search": "tarpeian rock rome landscape engraving",
+        "caption": "Her fatal greed named Rome's infamous execution cliff: Tarpeian Rock."
+      },
+      {
+        "narration": "A Roman traitor demanded gold but received instant death.",
+        "search": "tarpeia crushed by sabine shields oil painting",
+        "caption": "A deadly reward for ancient Roman treason"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-06T03:24:21.271723+00:00",
+    "updated_at": "2026-12-06T03:28:28.305038+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-06T03:26:53.172378+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "357 chars (cat 332 de vua 55s)",
+        "at": "2026-12-06T03:27:08.894147+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "23.5s en-US-GuyNeural 5 cau",
+        "at": "2026-12-06T03:27:13.669330+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T03:27:14.322354+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-06T03:27:54.384201+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-06T03:27:54.426081+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 23.5s 16913214 bytes",
+        "at": "2026-12-06T03:28:28.100213+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-06T03:28:28.305017+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/1589279/pexels-photo-1589279.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14165336/pexels-photo-14165336.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/15086259/pexels-photo-15086259.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11475459/pexels-photo-11475459.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11189424/pexels-photo-11189424.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38369083/pexels-photo-38369083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35375412/pexels-photo-35375412.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6640207/pexels-photo-6640207.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6108929/pexels-photo-6108929.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31049066/pexels-photo-31049066.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40837668/pexels-photo-40837668.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16375168/pexels-photo-16375168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "5a1fb3dd89",
     "kind": "short",
     "channel": "Channel2",
