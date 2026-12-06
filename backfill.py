@@ -22,11 +22,11 @@ LONG_SLOTS = {
 }
 
 # visual identity per slot: (VISUAL_STYLE, MEDIA_MODE)
-# acc1 = long stickman, acc2 = history archival stills, acc3 = animated stock
+# acc1 = long stickman, acc2 = history archival stills, acc3 = toon3d story
 SLOT_STYLE = {
     "1": ("stickman", "mixed"),
     "2": ("stock", "stills"),
-    "3": ("stock", "mixed"),
+    "3": ("toon3d", "mixed"),
 }
 
 
@@ -68,7 +68,7 @@ def backfill(max_videos: int = 40) -> int:
                 1
                 for r in st.load()
                 if (r.get("slot") or r.get("channel")) == _slot
-                and r.get("kind") == "short"
+                and r.get("kind") in ("short", "story")
                 and r.get("youtube_id")
                 and r.get("created_at", "").startswith(
                     st.datetime.now(st.timezone.utc).date().isoformat()

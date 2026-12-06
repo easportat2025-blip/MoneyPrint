@@ -1,4 +1,5 @@
 import subprocess
+import sys
 from pathlib import Path
 import config
 
@@ -41,7 +42,9 @@ def synthesize(
     last = ""
     for cand in order:
         cmd = [
-            "edge-tts",
+            sys.executable,
+            "-m",
+            "edge_tts",
             "--voice",
             cand,
             "--text",

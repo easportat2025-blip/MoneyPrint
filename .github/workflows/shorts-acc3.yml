@@ -49,15 +49,15 @@ jobs:
             echo "[]" > state.json
           fi
 
-      - name: Run shorts (channel 3 - animated everyday life, VN schedule)
+      - name: Run story shorts (channel 3 - VN toon micro-story)
         env:
           SCHEDULE: short
           CHANNEL: "3"
           GEMINI_KEY_A: ${{ secrets.GEMINI_KEY_A }}
           GEMINI_KEY_B: ${{ secrets.GEMINI_KEY_B }}
-          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
-          GEMINI_MODEL_FALLBACK: ${{ secrets.GEMINI_MODEL_FALLBACK }}
-          GEMINI_MODELS: ${{ secrets.GEMINI_MODELS }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          GEMINI_MODEL_FALLBACK: ${{ secrets.GEMINI_MODEL_FALLBACK || 'gemini-3.5-flash-lite' }}
+          GEMINI_MODELS: ${{ secrets.GEMINI_MODELS || 'gemini-4-hydrogen,gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite' }}
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN_3 }}
@@ -66,13 +66,20 @@ jobs:
           CHANNEL_3_NAME: ${{ vars.CHANNEL_3_NAME || 'Channel3' }}
           NICHE_3: ${{ vars.NICHE_3 || 'doi song tieng Viet giai thich bang hoat hinh - co the, giac ngu, an uong, tien, thoi quen, thoi tiet, meo dung dien thoai va may tinh, nhung dieu binh thuong ngay ma it nguoi biet' }}
           VOICE_3: ${{ vars.VOICE_3 || 'vi-VN-NamMinhNeural' }}
+          VISUAL_STYLE: toon3d
+          STORY_MODE: "1"
+          STORY_SERIES: ${{ vars.STORY_SERIES || 'Ở thị trấn Bún...' }}
+          STORY_TARGET_SEC: ${{ vars.STORY_TARGET_SEC || '50' }}
+          TOON_FPS: ${{ vars.TOON_FPS || '30' }}
+          TOON_W: ${{ vars.TOON_W || '1080' }}
+          TOON_H: ${{ vars.TOON_H || '1920' }}
           MEDIA_MODE: mixed
           MAX_DAILY_UPLOADS: "30"
         run: |
           count="${{ github.event.inputs.count || '1' }}"
           failed=0
           for i in $(seq 1 "$count"); do
-            python main.py short || failed=1
+            python main.py story || failed=1
           done
           exit $failed
 

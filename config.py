@@ -21,10 +21,12 @@ def env(key: str, default: str = "") -> str:
 
 
 GEMINI_KEYS = [k for k in (env("GEMINI_KEY_A"), env("GEMINI_KEY_B")) if k]
-GEMINI_MODEL = env("GEMINI_MODEL", "gemini-flash-latest")
+GEMINI_MODEL = env("GEMINI_MODEL", "gemini-4-hydrogen")
 GEMINI_MODEL_FALLBACK = env("GEMINI_MODEL_FALLBACK", "gemini-3.5-flash")
+GEMINI_RPM = int(env("GEMINI_RPM", "18") or 18)
 
 _DEFAULT_CHAIN = [
+    "gemini-4-hydrogen",
     "gemini-flash-latest",
     "gemini-3.5-flash",
     "gemini-3.5-flash-lite",
@@ -42,6 +44,8 @@ def model_chain() -> list:
     chain = [m.strip() for m in raw.split(",") if m.strip()]
     if not chain:
         chain = list(_DEFAULT_CHAIN)
+    if "gemini-4-hydrogen" not in chain:
+        chain.insert(0, "gemini-4-hydrogen")
     for m in (GEMINI_MODEL, GEMINI_MODEL_FALLBACK):
         if m and m not in chain:
             chain.append(m)
@@ -80,7 +84,7 @@ WATERMARK = env("WATERMARK", "") or CHANNEL_HANDLES.get(CHANNEL, "")
 SHORT_MAX_SEC_BY_SLOT = {
     "1": 40,
     "2": 38,
-    "3": 42,
+    "3": 55,
 }
 SHORT_MAX_SEC = int(env("SHORT_MAX_SEC", "0")) or SHORT_MAX_SEC_BY_SLOT.get(CHANNEL, 42)
 
@@ -142,7 +146,7 @@ ENABLE_THUMB = env("ENABLE_THUMB", "1") == "1"
 VISUAL_STYLE_BY_SLOT = {
     "1": "stickman",
     "2": "stock",
-    "3": "stock",
+    "3": "toon3d",
 }
 VISUAL_STYLE = env("VISUAL_STYLE", "")
 if CHANNEL in VISUAL_STYLE_BY_SLOT and not VISUAL_STYLE:
@@ -152,11 +156,21 @@ STICKMAN_FPS = int(env("STICKMAN_FPS", "30"))
 STICKMAN_SCENE_SEC = float(env("STICKMAN_SCENE_SEC", "3.0"))
 LONG_TARGET_SEC = int(env("LONG_TARGET_SEC", "420"))
 
+# Story mode: micro-story tiếng Việt kiểu "ở thị trấn này..." với nhân vật gốc.
+# Không dùng tên/cốt truyện của kênh tham khảo; chỉ học nhịp kể + twist.
+STORY_MODE = env("STORY_MODE", "0") == "1"
+STORY_SERIES = env("STORY_SERIES", "Ở thị trấn Bún...")
+STORY_TARGET_SEC = int(env("STORY_TARGET_SEC", "50"))
+TOON_FPS = int(env("TOON_FPS", "30"))
+TOON_W = int(env("TOON_W", "1080"))
+TOON_H = int(env("TOON_H", "1920"))
+TOON_SCENE_SEC = float(env("TOON_SCENE_SEC", "4.0"))
+
 FONTS_DIR = ROOT / "assets" / "fonts"
 FONT_ANTON = FONTS_DIR / "Anton-Regular.ttf"
 FONT_POPPINS = FONTS_DIR / "Poppins-Bold.ttf"
 FONT_POPPINS_MED = FONTS_DIR / "Poppins-SemiBold.ttf"
-SUB_FONT_ASS = env("SUB_FONT_ASS", "Poppins")
+SUB_FONT_ASS = env("SUB_FONT_ASS", "DejaVu Sans" if LANG == "vi" else "Poppins")
 ACCENT = env("ACCENT_COLOR", "")
 if not ACCENT:
     ACCENT_BY_SLOT = {"1": "0xFFC857", "2": "0xFFD700", "3": "0x00E5FF"}

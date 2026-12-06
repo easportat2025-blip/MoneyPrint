@@ -75,7 +75,7 @@ def hook_vf(text: str, font: str = "") -> str:
     lines = _wrap(text, 16 if text.isascii() else 13, 3)
     if not lines:
         return "null"
-    f = _font_file("Anton-Regular.ttf") or font or FONT
+    f = FONT if config.LANG == "vi" else (_font_file("Anton-Regular.ttf") or font or FONT)
     big = {1: 94, 2: 84, 3: 72}.get(len(lines), 72)
     step = int(big * 1.2)
     total = big * len(lines) + step * (len(lines) - 1)

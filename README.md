@@ -29,12 +29,45 @@ python scripts/get_refresh_token.py
 
 ```bash
 python main.py short        # one <60s vertical Short (video clips + burned subs)
+python main.py story        # one Vietnamese toon micro-story Short (slot 3)
 python main.py long         # one >5min video
 python main.py plan         # only generate idea bank
 python main.py dashboard    # local log dashboard (port 5050)
 python main.py retry VIDEO_ID
 python main.py delete YT_VIDEO_ID   # delete a YouTube upload
 ```
+
+## Story mode (slot 3)
+
+`story` dùng Gemini 4 Hydrogen để viết một tập micro-story tiếng Việt gốc
+(series "Ở thị trấn Bún..."), rồi render bằng `pipeline/toon.py`:
+
+- nhân vật đầu to, mắt biểu cảm, tóc/quần áo riêng
+- bối cảnh vector nhiều lớp, prop, camera zoom/pan/shake
+- text overlay, SFX, caption karaoke
+- 8–12 scene, 45–55 giây
+
+Cấu hình chính:
+
+```env
+VISUAL_STYLE=toon3d
+STORY_MODE=1
+STORY_SERIES=Ở thị trấn Bún...
+STORY_TARGET_SEC=50
+TOON_FPS=30
+TOON_W=1080
+TOON_H=1920
+GEMINI_MODEL=gemini-4-hydrogen
+GEMINI_MODELS=gemini-4-hydrogen,gemini-3.8-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite
+GEMINI_RPM=18
+```
+
+`GEMINI_RPM=18` giữ dưới giới hạn free tier 20 req/phút; một tập story chỉ
+gọi Gemini khoảng 1 lần (viết episode), phần render/TTS không gọi Gemini.
+
+`pipeline/toon.py` là renderer 2.5D (Pillow + ffmpeg), không phải Roblox 3D
+thật. Muốn đúng chất 3D/Roblox cần thay lớp render bằng Blender hoặc engine
+3D; phần story/schema/camera/timeline đã sẵn để cắm vào.
 
 ## Automation
 

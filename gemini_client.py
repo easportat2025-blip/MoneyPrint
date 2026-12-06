@@ -1,6 +1,6 @@
 import time
 from google import genai
-from google.genai import errors
+from google.genai import errors, types
 import config
 import state
 
@@ -20,8 +20,37 @@ class GeminiClient:
         else:
             self.models = config.model_chain()
         self.max_retries = max_retries
+        self._min_interval = 60.0 / max(int(getattr(config, "GEMINI_RPM", 18) or 18), 1)
+        self._last_call = 0.0
         if not self.keys:
             raise GeminiError("no GEMINI keys configured")
+
+    def _throttle(self) -> None:
+        wait = self._min_interval - (time.time() - self._last_call)
+        if wait > 0:
+            time.sleep(wait)
+        self._last_call = time.time()
+
+    @staticmethod
+    def _config(model: str, *, temperature: float | None = None,
+                thinking_level: str | None = None,
+                max_output_tokens: int | None = None,
+                response_schema=None):
+        kwargs = {}
+        if temperature is not None:
+            # Gemini 4 ignores in-range sampling params; keeping them is harmless
+            # for older models and avoids a branch in every call site.
+            kwargs["temperature"] = temperature
+        if max_output_tokens:
+            kwargs["max_output_tokens"] = max_output_tokens
+        if response_schema is not None:
+            kwargs["response_mime_type"] = "application/json"
+            kwargs["response_schema"] = response_schema
+        if thinking_level and model.startswith("gemini-4"):
+            kwargs["thinking_config"] = types.ThinkingConfig(
+                thinking_level=thinking_level
+            )
+        return types.GenerateContentConfig(**kwargs)
 
     @staticmethod
     def _model_dead(msg: str) -> bool:
@@ -38,7 +67,15 @@ class GeminiClient:
             )
         )
 
-    def generate(self, prompt: str, temperature: float = 0.7) -> str:
+    def _call(self, model: str, key: str, prompt: str, cfg):
+        self._throttle()
+        state.bump_gemini()
+        client = genai.Client(api_key=key)
+        return client.models.generate_content(model=model, contents=prompt, config=cfg)
+
+    def generate(
+        self, prompt: str, temperature: float = 0.7, thinking_level: str | None = None
+    ) -> str:
         failures = []
         for model in self.models:
             if config.kill_requested():
@@ -48,17 +85,76 @@ class GeminiClient:
             while attempts < self.max_retries:
                 key = self.keys[idx % len(self.keys)]
                 try:
-                    state.bump_gemini()
-                    client = genai.Client(api_key=key)
-                    resp = client.models.generate_content(
-                        model=model,
-                        contents=prompt,
-                        config={"temperature": temperature},
+                    resp = self._call(
+                        model,
+                        key,
+                        prompt,
+                        self._config(
+                            model,
+                            temperature=temperature,
+                            thinking_level=thinking_level,
+                        ),
                     )
                     text = (resp.text or "").strip()
                     if not text:
                         raise GeminiError("empty response")
                     return text
+                except errors.APIError as e:
+                    code = getattr(e, "code", None)
+                    if self._model_dead(str(e)):
+                        failures.append(f"{model}: dead ({e})")
+                        break
+                    if code in (429, 503, 500, None):
+                        failures.append(f"{model}: {code}")
+                        idx += 1
+                        attempts += 1
+                        time.sleep(min(2**attempts, 30))
+                        continue
+                    raise GeminiError(str(e)) from e
+                except Exception as e:
+                    failures.append(f"{model}: {e}")
+                    idx += 1
+                    attempts += 1
+                    time.sleep(min(2**attempts, 30))
+        raise GeminiError(f"all models failed: {' | '.join(failures[-8:])}")
+
+    def generate_structured(
+        self,
+        prompt: str,
+        schema,
+        thinking_level: str = "high",
+        max_output_tokens: int = 8192,
+    ):
+        """JSON output constrained by a Pydantic schema (Gemini 4 structured output)."""
+        failures = []
+        for model in self.models:
+            if config.kill_requested():
+                raise GeminiError("kill switch on")
+            attempts = 0
+            idx = 0
+            while attempts < self.max_retries:
+                key = self.keys[idx % len(self.keys)]
+                try:
+                    resp = self._call(
+                        model,
+                        key,
+                        prompt,
+                        self._config(
+                            model,
+                            thinking_level=thinking_level,
+                            max_output_tokens=max_output_tokens,
+                            response_schema=schema,
+                        ),
+                    )
+                    parsed = getattr(resp, "parsed", None)
+                    if isinstance(parsed, dict):
+                        return schema.model_validate(parsed)
+                    if parsed is not None:
+                        return parsed
+                    text = (resp.text or "").strip()
+                    if not text:
+                        raise GeminiError("empty structured response")
+                    return schema.model_validate_json(text)
                 except errors.APIError as e:
                     code = getattr(e, "code", None)
                     if self._model_dead(str(e)):

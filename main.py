@@ -14,6 +14,10 @@ def cmd_long(_args):
     _run_kind("long")
 
 
+def cmd_story(_args):
+    _run_kind("story")
+
+
 def _run_kind(kind: str):
     from runner import run_one
 
@@ -155,6 +159,9 @@ def main():
 
     sub.add_parser("short", help="run one <60s video").set_defaults(fn=cmd_short)
     sub.add_parser("long", help="run one >5min video").set_defaults(fn=cmd_long)
+    sub.add_parser(
+        "story", help="run one Vietnamese toon micro-story Short"
+    ).set_defaults(fn=cmd_story)
 
     sp = sub.add_parser("plan", help="generate idea bank")
     sp.add_argument("--count", type=int, default=5)

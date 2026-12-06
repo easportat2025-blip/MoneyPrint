@@ -580,7 +580,13 @@ def fetch_all(
 ) -> list[tuple[Path, bool, str, str]]:
     skip = set(skip or set())
     niche = config.NICHE.lower()
-    lifestyle = ("everyday life" in niche) or ("animation" in niche)
+    lifestyle = (
+        ("everyday life" in niche)
+        or ("animation" in niche)
+        or ("hoat hinh" in niche)
+        or ("hoạt hình" in niche)
+        or config.CHANNEL == "3"
+    )
     if config.MEDIA_MODE == "stills":
         suffixes = STILLS_SUFFIX
     elif lifestyle:

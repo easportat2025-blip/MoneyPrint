@@ -63,7 +63,12 @@ def upload(
     privacy = "public"
     category = "28"
     if kind == "short":
-        tags = list({*(tags or []), "shorts", "space", "science"})
+        base_tags = ["shorts"]
+        if config.LANG == "vi" or config.VISUAL_STYLE == "toon3d":
+            base_tags += ["hoathinh", "truyenhinh", "vietnam"]
+        else:
+            base_tags += ["space", "science"]
+        tags = list({*(tags or []), *base_tags})
         title = title[:90]
         if "#Shorts" not in title and not description.startswith("#Shorts"):
             description = "#Shorts " + description
@@ -131,8 +136,10 @@ CAPTION_URL = "https://www.googleapis.com/upload/youtube/v3/captions"
 
 
 def upload_captions(
-    video_id: str, srt_path: Path, language: str = "en", name: str = "English"
+    video_id: str, srt_path: Path, language: str | None = None, name: str | None = None
 ) -> str:
+    language = language or config.LANG
+    name = name or ("Tiếng Việt" if language == "vi" else "English")
     if not _budget(COST["captions"], reserve=200):
         return ""
     token = get_access_token()

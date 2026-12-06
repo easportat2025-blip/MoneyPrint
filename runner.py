@@ -10,6 +10,8 @@ from pipeline import assemble as assemble_mod
 from pipeline import music as music_mod
 from pipeline import upload as upload_mod
 from pipeline import cleanup as cleanup_mod
+from pipeline import story as story_mod
+from pipeline import toon as toon_mod
 
 
 def pick_keyframes(n: int, k: int) -> set:
@@ -79,7 +81,20 @@ def run_one(kind: str = "short") -> dict:
     if not _check_quota():
         raise RuntimeError("daily upload quota reached")
 
-    if kind == "short":
+    story_mode = kind == "story" or (
+        kind == "short" and (config.STORY_MODE or config.VISUAL_STYLE == "toon3d")
+    )
+    if story_mode:
+        # Story content is Vietnamese; keep it that way even when invoked on
+        # channel 1/2 for local testing.
+        config.LANG = "vi"
+        config.LANG_NAME = "Vietnamese"
+        if not str(config.VOICE).startswith("vi-"):
+            config.VOICE = "vi-VN-NamMinhNeural"
+        config.SUB_FONT_ASS = "DejaVu Sans"
+        duration = config.STORY_TARGET_SEC
+        scene_sec = config.TOON_SCENE_SEC
+    elif kind == "short":
         duration = config.SHORT_MAX_SEC - 5
         scene_sec = config.SHORT_SCENE_SEC
     else:
@@ -88,23 +103,42 @@ def run_one(kind: str = "short") -> dict:
     stickman_mode = config.VISUAL_STYLE == "stickman"
     research_sec = config.STICKMAN_SCENE_SEC if stickman_mode else scene_sec
 
-    idea = plan_mod.next_idea(kind)
-    rec = state.create(kind, idea, config.CHANNEL_NAME, config.CHANNEL)
+    if story_mode:
+        idea = story_mod.next_episode()
+        rec = state.create("story", idea, config.CHANNEL_NAME, config.CHANNEL)
+    else:
+        idea = plan_mod.next_idea(kind)
+        rec = state.create(kind, idea, config.CHANNEL_NAME, config.CHANNEL)
     rec_id = rec["id"]
     workdir = config.CACHE_DIR / rec_id
     workdir.mkdir(parents=True, exist_ok=True)
 
     try:
-        state.update(rec_id, status="researching")
-        scenes = research_mod.research(idea, duration, research_sec)
-        state.stage(rec_id, "research", True, f"{len(scenes)} scenes")
-        state.update(rec_id, scenes=scenes)
+        if story_mode:
+            state.update(rec_id, status="story")
+            scenes = story_mod.to_scenes(idea)
+            state.stage(rec_id, "story", True, f"{len(scenes)} scenes")
+            state.update(rec_id, scenes=scenes)
+        else:
+            state.update(rec_id, status="researching")
+            scenes = research_mod.research(idea, duration, research_sec)
+            state.stage(rec_id, "research", True, f"{len(scenes)} scenes")
+            state.update(rec_id, scenes=scenes)
 
         state.update(rec_id, status="scripting")
-        target_chars = 700 if kind == "short" else 5800
-        script = script_mod.build(idea, scenes, target_chars)
+        if story_mode:
+            script = {
+                "voiceover": story_mod.voiceover(idea),
+                "description": story_mod.description(idea),
+                "question": idea.get("question") or idea.get("moral", ""),
+            }
+        else:
+            target_chars = 700 if kind == "short" else 5800
+            script = script_mod.build(idea, scenes, target_chars)
         vo, trimmed = tts_mod.fit_to_cap(
-            script["voiceover"], (duration if kind == "short" else 600) - 3, config.LANG
+            script["voiceover"],
+            (duration if kind in ("short", "story") else 600) - 3,
+            config.LANG,
         )
         if trimmed:
             script["voiceover"] = vo
@@ -113,7 +147,7 @@ def run_one(kind: str = "short") -> dict:
             "script",
             True,
             f"{len(script['voiceover'])} chars"
-            + (f" (cat {trimmed} de vua 55s)" if trimmed else ""),
+            + (f" (cat {trimmed} de vua {duration}s)" if trimmed else ""),
         )
 
         state.update(rec_id, status="tts")
@@ -148,24 +182,52 @@ def run_one(kind: str = "short") -> dict:
         )
         state.stage(rec_id, "music", True, credit or "voice only")
 
-        target = duration if kind == "short" else max(duration, int(audio_dur) + 10)
-        eff_sec = research_sec if stickman_mode else scene_sec
-        n_scenes = max(len(scenes), int(target / eff_sec) + 1)
-        if n_scenes > len(scenes):
-            extra = research_mod.research(
-                idea, n_scenes * eff_sec, eff_sec
-            )
-            seen = {s["narration"] for s in scenes}
-            for s in extra:
-                if s["narration"] not in seen and len(scenes) < n_scenes:
-                    scenes.append(s)
-                    seen.add(s["narration"])
-            state.update(rec_id, scenes=scenes)
+        target = (
+            duration
+            if kind in ("short", "story")
+            else max(duration, int(audio_dur) + 10)
+        )
+        if not story_mode:
+            eff_sec = research_sec if stickman_mode else scene_sec
+            n_scenes = max(len(scenes), int(target / eff_sec) + 1)
+            if n_scenes > len(scenes):
+                extra = research_mod.research(
+                    idea, n_scenes * eff_sec, eff_sec
+                )
+                seen = {s["narration"] for s in scenes}
+                for s in extra:
+                    if s["narration"] not in seen and len(scenes) < n_scenes:
+                        scenes.append(s)
+                        seen.add(s["narration"])
+                state.update(rec_id, scenes=scenes)
 
         state.update(rec_id, status="fetching_media")
-        vertical = kind == "short"
+        vertical = kind in ("short", "story")
         credits = []
-        if config.VISUAL_STYLE == "stickman":
+        if story_mode:
+            base = workdir / "render" / "base.mp4"
+            cap_total = min(audio_dur, duration)
+            toon_mod.render(
+                scenes,
+                base,
+                total_sec=cap_total,
+                w=config.TOON_W,
+                h=config.TOON_H,
+                fps=config.TOON_FPS,
+                watermark="",
+                title=idea.get("title", ""),
+                hook="",
+                draw_captions=False,
+                draw_hook=False,
+            )
+            items = [(base, True, "", "")]
+            state.stage(
+                rec_id,
+                "media",
+                True,
+                f"toon3d {len(scenes)} scenes {base.stat().st_size} bytes",
+            )
+        elif config.VISUAL_STYLE == "stickman":
             from pipeline import stickman
 
             base = workdir / "render" / "base.mp4"
@@ -242,7 +304,12 @@ def run_one(kind: str = "short") -> dict:
         )
 
         state.update(rec_id, status="rendering")
-        title_text = idea.get("title") or config.CHANNEL_NAME
+        title_text = (
+            (idea.get("thumbnail_text") or idea.get("hook") or idea.get("title"))
+            if story_mode
+            else (idea.get("title") or config.CHANNEL_NAME)
+        )
+        assemble_kind = "short" if story_mode else kind
         final, srt_path = attempt(
             rec_id,
             "render",
@@ -254,8 +321,9 @@ def run_one(kind: str = "short") -> dict:
             audio_dur,
             title_text,
             workdir / "render",
-            kind,
+            assemble_kind,
             idea.get("beats"),
+            allow_variant=not story_mode,
         )
         info = assemble_mod.probe(final)
         state.stage(
@@ -267,7 +335,11 @@ def run_one(kind: str = "short") -> dict:
         )
 
         state.update(rec_id, status="uploading")
-        tags = idea.get("tags") or ["space", "science"]
+        tags = idea.get("tags") or (
+            ["hoathinh", "truyenhinh", "vietnam", "shorts"]
+            if story_mode
+            else ["space", "science"]
+        )
         description = script["description"]
         if credit:
             description += f"\n\nMusic: {credit}"
@@ -282,6 +354,7 @@ def run_one(kind: str = "short") -> dict:
                 state.stage(
                     rec_id, "chapters", True, f"{chapters.count(chr(10)) + 1} chapters"
                 )
+        upload_kind = "short" if story_mode else kind
         result = attempt(
             rec_id,
             "upload",
@@ -290,7 +363,7 @@ def run_one(kind: str = "short") -> dict:
             idea.get("title", "ReZain"),
             description,
             tags,
-            kind,
+            upload_kind,
         )
         state.update(
             rec_id,
@@ -302,7 +375,7 @@ def run_one(kind: str = "short") -> dict:
         state.stage(rec_id, "upload", True, result["youtube_url"])
 
         vid = result["youtube_id"]
-        series = f"{config.CHANNEL_NAME} Shorts"
+        series = config.STORY_SERIES if story_mode else f"{config.CHANNEL_NAME} Shorts"
         no_scope = False
 
         def _skip(name: str) -> bool:
@@ -316,7 +389,12 @@ def run_one(kind: str = "short") -> dict:
 
         if config.ENABLE_CAPTIONS and not no_scope:
             try:
-                cap_id = upload_mod.upload_captions(vid, srt_path)
+                cap_id = upload_mod.upload_captions(
+                    vid,
+                    srt_path,
+                    language=config.LANG,
+                    name="Tiếng Việt" if config.LANG == "vi" else "English",
+                )
                 state.stage(rec_id, "captions", bool(cap_id), cap_id or "het quota units")
             except upload_mod.MissingScopeError:
                 no_scope = True
@@ -340,7 +418,10 @@ def run_one(kind: str = "short") -> dict:
         if config.ENABLE_COMMENT and not no_scope:
             try:
                 q = script.get("question") or ""
-                txt = f"{q}\n\nFollow for more {config.NICHE.split(',')[0]} shorts.".strip()
+                if story_mode:
+                    txt = f"{q}\n\n{config.STORY_SERIES} #shorts".strip()
+                else:
+                    txt = f"{q}\n\nFollow for more {config.NICHE.split(',')[0]} shorts.".strip()
                 cid = upload_mod.insert_comment(vid, txt)
                 state.stage(rec_id, "comment", bool(cid), cid or "het quota")
             except upload_mod.MissingScopeError:

@@ -27,7 +27,13 @@ def generate_ideas(n: int = 5) -> list:
     used = ", ".join(sorted(state.used_titles())) or "none"
     niche = config.NICHE.lower()
     history = "history" in niche
-    lifestyle = ("everyday life" in niche) or ("animation" in niche)
+    lifestyle = (
+        ("everyday life" in niche)
+        or ("animation" in niche)
+        or ("hoat hinh" in niche)
+        or ("hoạt hình" in niche)
+        or config.CHANNEL == "3"
+    )
     if history:
         imagery = "public-domain paintings, engravings, portraits, busts, old maps, archival photos"
         exclude = (

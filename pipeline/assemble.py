@@ -219,13 +219,10 @@ def _chunk_words(words: list, max_words: int = 7, max_sec: float = 2.6) -> list:
     for w in words:
         cur.append(w)
         span = cur[-1]["end"] - cur[0]["start"]
-        full = len(" ".join(x["w"] for x in cur))
-        if len(cur) >= max_words or span >= max_sec:
-            # khong cat ngay sau dau cham - do la het mot y
-            joined = " ".join(x["w"] for x in cur).rstrip(".,;:!?")
-            if len(cur) >= 3 and not joined.endswith((".", "!", "?", "…")):
-                out.append(cur)
-                cur = []
+        end_sentence = str(w["w"]).endswith((".", "!", "?", "…"))
+        if (len(cur) >= max_words or span >= max_sec or end_sentence) and len(cur) >= 3:
+            out.append(cur)
+            cur = []
     if cur:
         out.append(cur)
     return out
@@ -238,11 +235,12 @@ def build_karaoke(
         size, margin, res_x, res_y = 104, 430, 1080, 1920
     else:
         size, margin, res_x, res_y = 78, 150, 1920, 1080
-    fname = (
-        config.SUB_FONT_ASS
-        if (config.MEDIA_POLISH and (config.FONTS_DIR / "Poppins-Bold.ttf").exists())
-        else "DejaVu Sans"
-    )
+    if config.LANG == "vi":
+        fname = "DejaVu Sans"
+    elif config.MEDIA_POLISH and (config.FONTS_DIR / "Poppins-Bold.ttf").exists():
+        fname = config.SUB_FONT_ASS
+    else:
+        fname = "DejaVu Sans"
     words = _words_from_sentences(sentences, cap)
     groups = _chunk_words(words)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -307,6 +305,8 @@ def _ass_header(res_x: int, res_y: int, styles: str) -> str:
 
 
 def _ass_font() -> str:
+    if config.LANG == "vi":
+        return "DejaVu Sans"
     if config.MEDIA_POLISH and (config.FONTS_DIR / "Poppins-Bold.ttf").exists():
         return config.SUB_FONT_ASS
     return "DejaVu Sans"
@@ -635,6 +635,8 @@ def _thumb_variants(txt: Path, size: int, w: int, h: int, frac: str, border: int
             f"x=(w-text_w)/2:y={frac}:line_spacing={int(size * 0.16)}"
         )
 
+    if config.LANG == "vi":
+        return [",".join([bar, _main("font='DejaVu Sans'")]), None]
     if anton:
         return [",".join([bar, _main(f"fontfile={anton}")]), None]
     return [",".join([bar, _main("font='DejaVu Sans'")]), None]
@@ -737,6 +739,7 @@ def assemble(
     workdir: Path,
     kind: str,
     beats: list | None = None,
+    allow_variant: bool = True,
 ) -> tuple[Path, Path]:
     if kind == "short":
         w, h, fps, cap, fade = (
@@ -766,7 +769,7 @@ def assemble(
         if config.kill_requested():
             raise RuntimeError("kill switch on")
         clip = workdir / f"clip_{i:02d}.mp4"
-        extra = fx_mod.variant(f"{workdir.name}:{i}")
+        extra = fx_mod.variant(f"{workdir.name}:{i}") if allow_variant else ""
         if is_video:
             fit_clip(path, clip, d, w, h, fps, extra)
         else:
