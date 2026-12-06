@@ -1,5 +1,162 @@
 [
   {
+    "id": "9d3572771f",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Persian King Who Covered a Judge’s Chair in Human Skin",
+    "idea": {
+      "title": "The Persian King Who Covered a Judge’s Chair in Human Skin",
+      "hook": "When King Cambyses discovered a royal judge took a bribe, he executed him and turned his skin into a chair to force his son to stay honest.",
+      "beats": [
+        "Persian judge Sisamnes accepted a bribe to deliver an unfair verdict in court.",
+        "King Cambyses II ordered Sisamnes executed, flayed, and his skin stretched over the judge's seat.",
+        "Cambyses then appointed Sisamnes' own son, Otanes, to succeed him on the bench.",
+        "Otanes was forced to sit on his father's flayed skin every single day while delivering justice.",
+        "The terrifying punishment effectively wiped out judicial corruption across the Persian Empire."
+      ],
+      "keywords": [
+        "persian king cambyses",
+        "ancient court judge",
+        "sisamnes engraving",
+        "persian empire history",
+        "ancient justice painting"
+      ],
+      "tags": [
+        "history",
+        "persianempire",
+        "ancienthistory",
+        "cambyses",
+        "documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "A Persian king once turned a corrupt judge into furniture.",
+        "search": "judgment of cambyses Gerard David oil painting detail",
+        "caption": "A king turned a corrupt judge into furniture"
+      },
+      {
+        "narration": "In 525 BC, King Cambyses II ruled the vast Achaemenid Empire with absolute authority.",
+        "search": "king cambyses II achaemenid empire relief carving",
+        "caption": "King Cambyses II ruled Persia around 525 BC"
+      },
+      {
+        "narration": "Royal judge Sisamnes held supreme power over ancient Persian court rulings.",
+        "search": "ancient persian judge court scene engraving",
+        "caption": "Judge Sisamnes held supreme court authority"
+      },
+      {
+        "narration": "However, Sisamnes accepted a massive bribe to deliver an unfair verdict.",
+        "search": "ancient Persian gold coins hoard artifacts photo",
+        "caption": "Sisamnes accepted a bribe for a false verdict"
+      },
+      {
+        "narration": "When King Cambyses discovered the bribery, he devised a terrifying imperial punishment.",
+        "search": "cambyses persian king throne oil painting",
+        "caption": "Cambyses discovered the judicial betrayal"
+      },
+      {
+        "narration": "The king ordered Sisamnes executed, completely flayed, and his skin stripped into leather.",
+        "search": "flaying of sisamnes Gerard David oil painting",
+        "caption": "The judge was executed and flayed"
+      },
+      {
+        "narration": "Artisans then stretched the judge's skin over the official court bench.",
+        "search": "ancient wooden judge chair leather engraving",
+        "caption": "The judicial bench was covered in human skin"
+      },
+      {
+        "narration": "Cambyses immediately appointed Sisamnes' own son, Otanes, to succeed him.",
+        "search": "persian prince otanes portrait engraving",
+        "caption": "His son Otanes was appointed to the bench"
+      },
+      {
+        "narration": "Otanes was forced to sit on his own father's flayed skin every day while delivering official court verdicts.",
+        "search": "judgment of cambyses oil painting detail judge bench",
+        "caption": "Otanes judged court while sitting on his father's skin"
+      },
+      {
+        "narration": "King Cambyses II ordered the young magistrate to constantly remember the origin of his seat before issuing any decree.",
+        "search": "persian king achaemenid empire stone relief sculpture",
+        "caption": "Cambyses demanded absolute integrity under constant threat of death"
+      },
+      {
+        "narration": "This gruesome act of terror effectively eliminated judicial bribery across the Achaemenid Persian Empire in the sixth century BC.",
+        "search": "ancient achaemenid empire map engraving",
+        "caption": "The terrifying punishment permanently wiped out judicial corruption across Persia"
+      },
+      {
+        "narration": "Can a chair made of human skin end judicial corruption?",
+        "search": "Gerard David judgment of cambyses oil painting detail",
+        "caption": "Can human skin end judicial corruption?"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-06T12:19:46.609053+00:00",
+    "updated_at": "2026-12-06T12:24:59.189350+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-06T12:22:28.891279+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "336 chars (cat 195 de vua 55s)",
+        "at": "2026-12-06T12:22:39.255320+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "21.7s en-US-GuyNeural 5 cau",
+        "at": "2026-12-06T12:22:44.030825+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T12:22:44.839398+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-06T12:24:15.444361+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-06T12:24:15.500375+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 21.7s 15639606 bytes",
+        "at": "2026-12-06T12:24:58.898296+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-06T12:24:59.189336+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/26924247/pexels-photo-26924247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34111443/pexels-photo-34111443.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37895010/pexels-photo-37895010.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37213587/pexels-photo-37213587.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35493549/pexels-photo-35493549.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40662914/pexels-photo-40662914.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6077089/pexels-photo-6077089.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8652162/pexels-photo-8652162.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6932222/pexels-photo-6932222.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20081436/pexels-photo-20081436.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37998611/pexels-photo-37998611.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7232829/pexels-photo-7232829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "a87496ffdd",
     "kind": "short",
     "channel": "Channel2",
