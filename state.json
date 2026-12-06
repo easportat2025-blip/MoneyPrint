@@ -1,5 +1,162 @@
 [
   {
+    "id": "5a1fb3dd89",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "The Roman Emperor Who Burned Alive in a Wooden Hut",
+    "idea": {
+      "title": "The Roman Emperor Who Burned Alive in a Wooden Hut",
+      "hook": "Emperor Valens refused to wait for reinforcements out of pure vanity, leading his legions into a trap before burning alive in a wooden hut.",
+      "beats": [
+        "Valens wants sole glory for defeating the migrating Goths at Adrianople in 378 AD.",
+        "He ignores warnings from his co-emperor and orders a rushed attack on the Gothic camp.",
+        "Gothic cavalry returns unexpectedly, completely encircling and slaughtering two-thirds of the Roman army.",
+        "A wounded Valens flees to a nearby wooden farm cottage with his elite guard.",
+        "Enemy soldiers set the building on fire, unknowingly burning the Emperor of Rome alive."
+      ],
+      "keywords": [
+        "Emperor Valens",
+        "Battle of Adrianople",
+        "Gothic War",
+        "Roman Empire painting",
+        "Ancient battle engraving"
+      ],
+      "tags": [
+        "#history",
+        "#ancientrome",
+        "#romanempire",
+        "#historyfacts",
+        "#documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "An emperor burned alive inside a peasant's wooden hut.",
+        "search": "Emperor Valens roman coin portraiture",
+        "caption": "An emperor's vanity sealed his fate"
+      },
+      {
+        "narration": "In 378 AD, Emperor Valens sought sole glory against the migrating Goths.",
+        "search": "Roman empire map engraving 4th century",
+        "caption": "Adrianople, 378 AD"
+      },
+      {
+        "narration": "He refused to wait for western reinforcements, marching straight into a trap.",
+        "search": "Roman legions marching in formation oil painting",
+        "caption": "Rushing into disaster"
+      },
+      {
+        "narration": "The Roman vanguard attacked the Gothic wagon circle at Adrianople prematurely.",
+        "search": "ancient battle painting clash of armies",
+        "caption": "A reckless attack"
+      },
+      {
+        "narration": "Suddenly, returning Gothic cavalry slammed into the exposed Roman flank.",
+        "search": "cavalry charge ancient battle illustration",
+        "caption": "The trap snaps shut"
+      },
+      {
+        "narration": "Two-thirds of the Roman army were slaughtered on the bloody plain.",
+        "search": "fallen roman soldiers battlefield historical art",
+        "caption": "Two-thirds of the army lost"
+      },
+      {
+        "narration": "A wounded Valens fled the carnage to a nearby farm cottage.",
+        "search": "ancient roman wooden hut interior painting",
+        "caption": "Seeking desperate refuge"
+      },
+      {
+        "narration": "Gothic soldiers blockaded the doors and set the building ablaze, killing their supreme enemy.",
+        "search": "burning medieval wooden cottage illustration",
+        "caption": "Burning alive in a peasant hut"
+      },
+      {
+        "narration": "In 378 AD, the catastrophic defeat at Adrianople shattered Roman military supremacy in the Balkans.",
+        "search": "Ancient battle engraving Roman army defeat",
+        "caption": "Adrianople shattered Roman supremacy."
+      },
+      {
+        "narration": "Emperor Valens chose vanity over strategy, refusing to wait for his western co-emperor Gratian.",
+        "search": "Roman Emperor Valens marble bust statue",
+        "caption": "Valens refused to wait for reinforcements."
+      },
+      {
+        "narration": "This fatal tactical blunder permanently altered the balance of power, paving the way for the fall of Rome.",
+        "search": "Roman Empire map ancient manuscript illustration",
+        "caption": "A fatal blunder that changed history."
+      },
+      {
+        "narration": "In 378 AD, migrating Goths threatened the borders of the Eastern Roman Empire.",
+        "search": "ancient map engraving of Roman Empire provinces",
+        "caption": "Gothic tribes threatened the Eastern Roman Empire."
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-06T01:20:19.636140+00:00",
+    "updated_at": "2026-12-06T01:28:00.320292+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-06T01:22:47.198627+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "343 chars (cat 314 de vua 55s)",
+        "at": "2026-12-06T01:26:27.425449+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "22.8s en-US-GuyNeural 5 cau",
+        "at": "2026-12-06T01:26:31.605569+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T01:26:32.178849+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-06T01:27:31.794820+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-06T01:27:31.834587+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 22.8s 13970482 bytes",
+        "at": "2026-12-06T01:28:00.085508+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-06T01:28:00.320273+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/33611525/pexels-photo-33611525.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31502205/pexels-photo-31502205.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17053616/pexels-photo-17053616.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18326499/pexels-photo-18326499.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4261003/pexels-photo-4261003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33118636/pexels-photo-33118636.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39307057/pexels-photo-39307057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31721649/pexels-photo-31721649.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13670862/pexels-photo-13670862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10819063/pexels-photo-10819063.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29131832/pexels-photo-29131832.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41139290/pexels-photo-41139290.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "f320d6a125",
     "kind": "short",
     "channel": "Channel2",
