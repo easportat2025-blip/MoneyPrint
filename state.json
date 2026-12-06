@@ -1,5 +1,197 @@
 [
   {
+    "id": "2d4bc3523c",
+    "kind": "short",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Tại sao rửa tay bằng nước nóng không hề diệt sạch vi khuẩn hơn?",
+    "idea": {
+      "title": "Tại sao rửa tay bằng nước nóng không hề diệt sạch vi khuẩn hơn?",
+      "hook": "Bạn nghĩ rửa tay bằng nước nóng sẽ diệt sạch vi khuẩn hơn nước lạnh? Sự thật là bạn chỉ đang làm hỏng làn da tay của mình mà thôi.",
+      "beats": [
+        "Để diệt được vi khuẩn, nước phải đạt nhiệt độ gần 100 độ C - mức nhiệt sẽ làm bỏng da tay bạn ngay lập tức.",
+        "Nước ấm sinh hoạt (35-40 độ C) hoàn toàn không đủ độ nóng để tiêu diệt vi sinh vật.",
+        "Nước nóng làm trôi mất lớp màng lipid tự nhiên, khiến da tay khô ráp và dễ bị vi khuẩn xâm nhập hơn.",
+        "Yếu tố duy nhất diệt khuẩn là xà phòng và việc chà tay đủ 20 giây, nhiệt độ nước không hề có tác dụng."
+      ],
+      "keywords": [
+        "washing hands hot water",
+        "skin barrier dry hands",
+        "bacteria microscope animation",
+        "soap hand washing sink",
+        "running water faucet"
+      ],
+      "tags": [
+        "rua tay dung cach",
+        "suc khoe doi song",
+        "vi khuan",
+        "meo hay quy gia",
+        "chăm sóc da"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Nước nóng không hề diệt khuẩn tốt hơn nước lạnh.",
+        "search": "washing hands hot water faucet 3d animation",
+        "caption": "Nước nóng không hề diệt sạch vi khuẩn hơn"
+      },
+      {
+        "narration": "Hàng triệu người có thói quen bật nước ấm rửa tay vì nghĩ nhiệt độ cao sẽ tiêu diệt vi trùng.",
+        "search": "soap hand washing sink bathroom animation",
+        "caption": "Thói quen rửa tay nước ấm để diệt vi trùng"
+      },
+      {
+        "narration": "Nhưng sự thật là, để tiêu diệt vi khuẩn, nước phải đạt nhiệt độ gần 100 độ C.",
+        "search": "boiling water steam 3d animation",
+        "caption": "Vi khuẩn chỉ chết ở nhiệt độ gần 100 độ C"
+      },
+      {
+        "narration": "Mức nhiệt này sẽ gây bỏng nặng và hủy hoại làn da tay của bạn ngay lập tức.",
+        "search": "hand skin burn temperature motion graphics",
+        "caption": "Nhiệt độ diệt khuẩn sẽ làm bỏng da ngay"
+      },
+      {
+        "narration": "Trong khi đó, nước ấm sinh hoạt 35 đến 40 độ C hoàn toàn vô tác dụng với vi sinh vật.",
+        "search": "bacteria microscope animation 3d render",
+        "caption": "Nước ấm 35-40 độ không thể diệt vi khuẩn"
+      },
+      {
+        "narration": "Tệ hơn, rửa nước nóng thường xuyên sẽ làm trôi mất lớp màng lipid bảo vệ tự nhiên.",
+        "search": "skin barrier dry hands damaged 3d explainer",
+        "caption": "Nước nóng làm bào mòn lớp màng lipid bảo vệ"
+      },
+      {
+        "narration": "Làn da bị khô ráp và nứt nẻ lại trở thành nơi cho vi khuẩn dễ dàng xâm nhập.",
+        "search": "skin layer bacteria entering isometric render",
+        "caption": "Da nứt nẻ khiến vi khuẩn dễ xâm nhập hơn"
+      },
+      {
+        "narration": "Chìa khóa diệt khuẩn duy nhất là xà phòng và chà tay đủ 20 giây, bất kể nước nóng hay lạnh.",
+        "search": "washing hands soap bubbles timer 3d loop animation",
+        "caption": "Xà phòng và chà tay 20 giây mới diệt khuẩn"
+      },
+      {
+        "narration": "Xà phòng làm suy yếu lớp vỏ lipid của vi khuẩn, trong khi lực ma sát khi chà tay mới là thứ cuốn trôi chúng đi.",
+        "search": "xa phong rua tay ma sat vi khuan 3d animation",
+        "caption": "Ma sát và xà phòng mới đánh bật vi khuẩn"
+      },
+      {
+        "narration": "Nước ấm 40 độ C sinh hoạt chỉ giúp xà phòng dễ tạo bọt hơn, chứ hoàn toàn không đủ độ nóng để tiêu diệt vi sinh vật.",
+        "search": "nhiet do nuoc 40 do c rua tay explainer animation",
+        "caption": "Nước 40 độ C không thể tiêu diệt vi khuẩn"
+      },
+      {
+        "narration": "Để thực sự diệt sạch vi khuẩn bằng nhiệt độ, bạn phải dùng nước sôi 100 độ C - mức nhiệt sẽ làm bỏng da tay ngay lập tức.",
+        "search": "nuoc soi 100 do c hieu ung bong da tay 3d render",
+        "caption": "Nước 100 độ C mới diệt khuẩn nhưng gây bỏng"
+      },
+      {
+        "narration": "Thay vì tốn điện đun nước nóng, bạn chỉ cần chà xát xà phòng đủ 20 giây dưới vòi nước mát thông thường.",
+        "search": "dong ho dem nguoc 20 giay rua tay cartoony 3d",
+        "caption": "Chà tay với xà phòng đủ 20 giây"
+      },
+      {
+        "narration": "Rửa bằng nước mát vừa bảo vệ trọn vẹn lớp màng lipid tự nhiên của da, vừa đảm bảo sạch khuẩn tuyệt đối.",
+        "search": "lan da tay khoe man bao ve 3d motion graphics",
+        "caption": "Nước mát bảo vệ da và sạch khuẩn tuyệt đối"
+      }
+    ],
+    "error": "",
+    "youtube_id": "yHxCHDTubfI",
+    "youtube_url": "https://www.youtube.com/watch?v=yHxCHDTubfI",
+    "created_at": "2026-12-06T22:34:49.611595+00:00",
+    "updated_at": "2026-12-06T22:39:23.120504+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "13 scenes",
+        "at": "2026-12-06T22:35:12.457096+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "532 chars (cat 51 de vua 55s)",
+        "at": "2026-12-06T22:37:21.414606+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "33.0s vi-VN-NamMinhNeural 6 cau",
+        "at": "2026-12-06T22:37:53.078030+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T22:37:53.968073+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "13 video clips + 0 images",
+        "at": "2026-12-06T22:38:25.540959+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-06T22:38:25.594759+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 33.0s 16262705 bytes",
+        "at": "2026-12-06T22:39:16.779893+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=yHxCHDTubfI",
+        "at": "2026-12-06T22:39:19.932164+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaYALPhEv3wXhF_jVjVuZA8b10oMZLuByGjAC8yP4b9e9i4HoF-l",
+        "at": "2026-12-06T22:39:21.094091+00:00"
+      },
+      "thumbnail": {
+        "ok": false,
+        "detail": "thumbnail failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"mess",
+        "at": "2026-12-06T22:39:21.880338+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-06T22:39:22.149943+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'resource.snippet.resource_id' (type.googleapis.com/youtube.api.v3.ResourceId), \\\"yHxCHDTubfI\\\"\",\n    \"errors\"",
+        "at": "2026-12-06T22:39:22.912909+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "450/10000 used today",
+        "at": "2026-12-06T22:39:22.961914+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T22:39:23.120485+00:00"
+      }
+    },
+    "media_urls": [
+      "https://videos.pexels.com/video-files/4109494/4109494-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/10251371/10251371-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/30728863/13146023_1440_2560_30fps.mp4",
+      "https://videos.pexels.com/video-files/11066064/11066064-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/5839081/5839081-hd_1080_1920_24fps.mp4",
+      "https://videos.pexels.com/video-files/10204159/10204159-uhd_1440_2732_25fps.mp4",
+      "https://videos.pexels.com/video-files/16561467/16561467-hd_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/6666360/6666360-uhd_1440_2496_30fps.mp4",
+      "https://videos.pexels.com/video-files/8816954/8816954-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/40754219/17405946_1440_2560_24fps.mp4",
+      "https://videos.pexels.com/video-files/8816955/8816955-hd_1080_1920_25fps.mp4",
+      "https://videos.pexels.com/video-files/35713053/15135744_1080_1920_30fps.mp4",
+      "https://videos.pexels.com/video-files/15440319/15440319-hd_1080_1920_30fps.mp4"
+    ]
+  },
+  {
     "id": "12e9e86091",
     "kind": "long",
     "channel": "seigh",
