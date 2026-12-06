@@ -1,5 +1,629 @@
 [
   {
+    "id": "12e9e86091",
+    "kind": "long",
+    "channel": "seigh",
+    "slot": "2",
+    "status": "done",
+    "title": "The Chinese Emperor Who Executed His Greatest Love",
+    "idea": {
+      "title": "The Chinese Emperor Who Executed His Greatest Love",
+      "hook": "In 756 AD, Emperor Xuanzong was forced by his own starving army to execute the woman he loved more than his empire—a shocking betrayal he regretted until his final breath.",
+      "beats": [
+        "Introduction to Emperor Xuanzong and the golden age of the Tang Dynasty.",
+        "The rise of Yang Guifei, the most captivating concubine in Chinese history, who bewitches the aging emperor.",
+        "The heavy political influence of the Yang family and growing resentment across the empire.",
+        "The outbreak of the devastating An Lushan Rebellion that shatters the peace of Chang'an.",
+        "The chaotic imperial flight westward into the mountains as rebel forces close in.",
+        "Exhaustion, starvation, and growing mutiny within the imperial guards.",
+        "The guards demand a scapegoat, laying the blame for the crisis squarely on Yang Guifei.",
+        "Xuanzong's desperate attempts to protect her before facing the harsh reality of military revolt.",
+        "The tragic surrender at the Mawei Courier Station shrine.",
+        "The execution of Yang Guifei by strangulation while a heartbroken Xuanzong watches.",
+        "The psychological collapse of the emperor and his immediate abdication of the throne.",
+        "Xuanzong's final years haunted by grief, sorrow, and memories captured in imperial portraits."
+      ],
+      "keywords": [
+        "Emperor Xuanzong",
+        "Yang Guifei",
+        "Tang Dynasty",
+        "An Lushan Rebellion",
+        "ancient China history",
+        "tragic romance history",
+        "Chinese emperors",
+        "Mawei Post Station",
+        "lost civilizations",
+        "historical love stories"
+      ],
+      "tags": [
+        "Emperor Xuanzong",
+        "Yang Guifei",
+        "Tang Dynasty",
+        "Ancient China",
+        "Chinese History",
+        "Tragic Romance",
+        "An Lushan Rebellion",
+        "History Documentary",
+        "Historical Figures",
+        "Royal Scandals"
+      ],
+      "kind": "long",
+      "thumbnail_text": "THE EMPEROR'S FATAL CHOICE"
+    },
+    "scenes": [
+      {
+        "narration": "In 756 AD, Emperor Xuanzong was forced by his own starving army to execute the woman he loved.",
+        "search": "Emperor Xuanzong Tang dynasty ancient silk portrait painting",
+        "caption": "An emperor forced to execute his greatest love."
+      },
+      {
+        "narration": "Emperor Xuanzong once presided over the golden age of the Tang Dynasty in Chang'an.",
+        "search": "Chang an ancient Chinese city historical map engraving",
+        "caption": "The golden age of the Tang Dynasty."
+      },
+      {
+        "narration": "The aging monarch became utterly captivated by Yang Guifei, the most famous beauty in Chinese history.",
+        "search": "Yang Guifei ancient Chinese concubine traditional ink painting",
+        "caption": "Yang Guifei bewitches the aging emperor."
+      },
+      {
+        "narration": "Soon, the extravagant political influence of the Yang family sparked deep resentment across the empire.",
+        "search": "Tang dynasty imperial court officials arguing woodblock print",
+        "caption": "Growing resentment over imperial favoritism."
+      },
+      {
+        "narration": "In 755 AD, the devastating An Lushan Rebellion shattered the peaceful foundations of Chang'an.",
+        "search": "ancient Chinese army marching through mountain pass ink wash painting",
+        "caption": "The devastating outbreak of the An Lushan Rebellion."
+      },
+      {
+        "narration": "The imperial court suffered a chaotic flight westward into the mountains as rebel forces closed in.",
+        "search": "imperial caravan escaping ancient Chinese mountains scroll painting",
+        "caption": "A chaotic imperial flight into the mountains."
+      },
+      {
+        "narration": "Exhaustion and starvation drove the imperial guards into a state of open mutiny.",
+        "search": "starving ancient Chinese soldiers resting camp illustration",
+        "caption": "Starvation and mutiny among the guards."
+      },
+      {
+        "narration": "The desperate soldiers demanded a deadly scapegoat, laying the blame for the empire's collapse squarely on Yang Guifei.",
+        "search": "ancient Chinese military guard holding spear engraving",
+        "caption": "Guards demand a deadly scapegoat."
+      },
+      {
+        "narration": "In July 756 AD, Emperor Xuanzong pleaded with his generals to spare Yang Guifei, insisting she had no role in state treason.",
+        "search": "Emperor Xuanzong of Tang traditional Chinese silk painting portrait",
+        "caption": "Emperor Xuanzong pleaded with his generals to spare her life."
+      },
+      {
+        "narration": "Commander Chen Xuanli warned that the starving imperial troops would revolt completely unless the consort was killed at Mawei Post Station.",
+        "search": "Mawei Post Station Shaanxi ancient Chinese map ink painting",
+        "caption": "Imperial guards issued a fatal ultimatum at Mawei Station."
+      },
+      {
+        "narration": "Realizing his empire and own life hung in the balance, the seventy-one-year-old monarch finally yielded to military command.",
+        "search": "Tang Dynasty soldiers illustration silk painting ancient China",
+        "caption": "Xuanzong surrendered his consort to save his falling empire."
+      },
+      {
+        "narration": "Chief eunuch Gao Lishi led Yang Guifei to a nearby Buddhist shrine, where she was strangled with a white silk scarf.",
+        "search": "Yang Guifei Chinese silk hanging scroll painting portrait",
+        "caption": "Yang Guifei was executed at a Buddhist shrine in 756 AD."
+      },
+      {
+        "narration": "Her corpse was presented to the mutinous soldiers outside the shrine gates before the army agreed to resume their march.",
+        "search": "ancient Chinese temple gate silk painting Tang dynasty",
+        "caption": "Her body was displayed to satisfy the mutinous troops."
+      },
+      {
+        "narration": "Devastated by her death, Xuanzong formally abdicated the throne later in 756 AD in favor of his son, Emperor Suzong.",
+        "search": "Emperor Suzong of Tang Chinese silk painting portrait",
+        "caption": "Xuanzong abdicated the throne later in 756 AD."
+      },
+      {
+        "narration": "When royal forces recaptured the ruined capital of Chang'an in 757 AD, the deposed monarch retreated into total isolation.",
+        "search": "Chang'an Tang dynasty capital map ancient Chinese ink drawing",
+        "caption": "Xuanzong lived in total isolation after returning to Chang'an."
+      },
+      {
+        "narration": "Until his death in 762 AD, Xuanzong reportedly sat daily before a portrait of Yang Guifei, consumed by overwhelming remorse.",
+        "search": "Tang dynasty palace court Chinese silk painting artwork",
+        "caption": "The emperor mourned Yang Guifei until his death in 762 AD."
+      },
+      {
+        "narration": "Long before the rebellion, Emperor Xuanzong scandalized his court in 733 AD by taking Yang Yuhuan from his own son, Prince Li Mao.",
+        "search": "Tang Dynasty silk scroll painting Emperor Xuanzong court figures",
+        "caption": "Imperial scandal of 733 AD"
+      },
+      {
+        "narration": "To bypass imperial protocol, Xuanzong forced Yang to enter a Taoist monastery in 740 AD before secretly moving her into his private palace.",
+        "search": "Ancient Chinese silk painting Taoist priestess Tang Dynasty",
+        "caption": "Forced monastic retreat in 740 AD"
+      },
+      {
+        "narration": "Upon receiving the title of Noble Consort in 745 AD, Yang Guifei secured imperial titles and immense wealth for her entire extended family.",
+        "search": "Tang Dynasty handscroll painting Yang Guifei royal entourage",
+        "caption": "Elevation to Noble Consort in 745 AD"
+      },
+      {
+        "narration": "Her cousin, Yang Guozhong, exploited this royal favor to seize the position of chief minister, fueling widespread outrage among court officials.",
+        "search": "Chinese imperial court official ink painting Tang Dynasty",
+        "caption": "Corrupt Chancellor Yang Guozhong"
+      },
+      {
+        "narration": "To protect his expanding borders, Xuanzong created the Jiedushi system, placing massive regional armies under autonomous military governors.",
+        "search": "Ancient Chinese map engraving Tang Dynasty frontier garrison provinces",
+        "caption": "Creation of autonomous border commands"
+      },
+      {
+        "narration": "General An Lushan exploited this decentralized system, gaining complete command over three northern garrisons totaling 150,000 battle-hardened troops.",
+        "search": "Tang Dynasty stone relief carving Chinese cavalry soldiers cavalrymen",
+        "caption": "An Lushan commands 150,000 troops"
+      },
+      {
+        "narration": "Escalating political clashes between Chancellor Yang Guozhong and General An Lushan throughout 754 AD pushed the empire toward inevitable military confrontation.",
+        "search": "Ancient Chinese ink drawing imperial palace ministers argument",
+        "caption": "Feud between chancellor and general"
+      },
+      {
+        "narration": "In December 755 AD, An Lushan mobilized his northern legions and crossed the Yellow River, sweeping toward the unprepared imperial heartland.",
+        "search": "Tang Dynasty silk painting ancient Chinese armies marching battle",
+        "caption": "Rebellion begins in December 755 AD"
+      },
+      {
+        "narration": "In January 756 AD, An Lushan captured the eastern capital of Luoyang and proclaimed himself emperor of the new Yan dynasty.",
+        "search": "ancient Tang dynasty Luoyang city wall ink painting",
+        "caption": "Luoyang Falls to Rebel Forces, January 756 AD"
+      },
+      {
+        "narration": "Emperor Xuanzong ordered General Geshu Han to defend the narrow Tong Pass, the final mountain barrier protecting Chang'an.",
+        "search": "Geshu Han Tang dynasty general portrait ink on silk",
+        "caption": "General Geshu Han Dispatched to Tong Pass"
+      },
+      {
+        "narration": "Fearing Geshu Han's military power, Chancellor Yang Guozhong pressured the emperor to force the general out of his defensive fortifications into an open trap.",
+        "search": "Yang Guozhong chancellor Tang dynasty portrait painting",
+        "caption": "Political Intrigue Undermines Imperial Defense Strategy"
+      },
+      {
+        "narration": "In July 756 AD, the imperial forces were annihilated at Tong Pass, leaving the road to Chang'an completely undefended.",
+        "search": "ancient Chinese mountain pass battle ink painting manuscript",
+        "caption": "Imperial Forces Annihilated at Tong Pass, July 756 AD"
+      },
+      {
+        "narration": "News of the military collapse sparked widespread panic across Chang'an as citizens and officials fled the doomed capital.",
+        "search": "Tang dynasty Chang'an city map historical engraving",
+        "caption": "Panic Engulfs Tang Capital as Rebels Advance"
+      },
+      {
+        "narration": "On July 13, 756 AD, Emperor Xuanzong secretly fled the capital at dawn, accompanied by Yang Guifei, her family, and a small elite guard.",
+        "search": "Emperor Xuanzong flight to Sichuan silk painting museum exhibit",
+        "caption": "Xuanzong Flees Chang'an at Dawn, July 756 AD"
+      },
+      {
+        "narration": "The imperial convoy struggled through the treacherous Qinling Mountains, facing intense heat, exhaustion, and severe food shortages.",
+        "search": "Qinling mountains landscape ancient Chinese ink painting",
+        "caption": "Treacherous Retreat Through the Qinling Mountains"
+      },
+      {
+        "narration": "Starving and exhausted, the imperial guards began openly muttering against the Yang family, holding them responsible for the empire's ruin.",
+        "search": "Tang dynasty imperial guard soldier statue museum",
+        "caption": "Mutinous Tension Rises Among Starving Imperial Guards"
+      },
+      {
+        "narration": "In the scorching summer of 756 AD, at the isolated Mawei Courier Station, the starving imperial guards finally reached their breaking point.",
+        "search": "ancient Chinese relay station mountain pass ink painting",
+        "caption": "The Mawei Courier Station mountain pass in 756 AD"
+      },
+      {
+        "narration": "General Chen Xuanli informed the devastated Emperor Xuanzong that the troops refused to march another step while Yang Guifei lived.",
+        "search": "Tang Dynasty military general armor illustration",
+        "caption": "Imperial guards demand the execution of Yang Guifei"
+      },
+      {
+        "narration": "The mutinous soldiers blamed the emperor's favorite concubine and her powerful relatives for plunging the Tang Dynasty into catastrophic warfare.",
+        "search": "ancient Chinese court concubine silk scroll painting",
+        "caption": "Blame cast upon Yang Guifei for the rebellion"
+      },
+      {
+        "narration": "Xuanzong initially resisted the horrifying ultimatum, reminding the commanders of his absolute authority over the empire.kes",
+        "search": "Tang Dynasty emperor throne room mural art",
+        "caption": "Emperor Xuanzong rejects the mutinous demands"
+      },
+      {
+        "narration": "However, as angry sword-wielding guards surrounded the royal compound, the aging monarch realized his life and crown were slipping away.",
+        "search": "ancient Chinese palace guards armed rebellion scroll",
+        "caption": "Armed guards surround the imperial compound at Mawei"
+      },
+      {
+        "narration": "Faced with imminent slaughter and the total collapse of his remaining loyal forces, Xuanzong made the agonizing choice to sacrifice his beloved.",
+        "search": "sad ancient Chinese emperor portrait painting",
+        "caption": "The emperor faces an agonizing final choice"
+      },
+      {
+        "narration": "Yang Guifei was led to a quiet Buddhist shrine within the courier station grounds to meet her tragic fate.kes",
+        "search": "ancient Chinese Buddhist temple shrine watercolor art",
+        "caption": "Yang Guifei led to a remote shrine"
+      },
+      {
+        "narration": "In July 756 AD, the twenty-six-year-old imperial consort was executed by strangulation, leaving the emperor completely broken.kes",
+        "search": "traditional Chinese silk mourning illustration historical",
+        "caption": "The tragic execution at Mawei Station in 756 AD"
+      },
+      {
+        "narration": "Did sacrificing his beloved consort truly save the Tang Dynasty? Following Yang Guifei's execution in 756 AD, Emperor Xuanzong discovered that blood could not buy victory.",
+        "search": "Tang Dynasty battle scene Chinese ink painting scroll",
+        "caption": "Did sacrificing Yang Guifei save the empire from destruction?"
+      },
+      {
+        "narration": "Though the mutinous soldiers resumed their march, rebel forces under An Lushan seized the imperial capital of Chang'an later that year.",
+        "search": "An Lushan rebellion burning city Chinese manuscript illustration",
+        "caption": "Rebel forces captured the imperial capital of Chang'an in 756."
+      },
+      {
+        "narration": "Devastated by grief and stripped of authority, Emperor Xuanzong formally abdicated the throne to his son, Emperor Suzong, in August 756 AD.",
+        "search": "Emperor Xuanzong of Tang portrait painting scroll",
+        "caption": "Broken by grief, Xuanzong abdicated the throne to his son."
+      },
+      {
+        "narration": "The new emperor launched a ruthless counter-offensive, initiating seven years of brutal warfare that cost tens of millions of lives across northern China.",
+        "search": "ancient Chinese soldiers warfare ink scroll painting",
+        "caption": "The An Lushan Rebellion devastated China for seven brutal years."
+      },
+      {
+        "narration": "Upon returning to the reclaimed capital in 757 AD, the retired emperor attempted to secretly exhume Yang Guifei's body to grant her a proper royal burial.",
+        "search": "Mawei Post Station ancient Chinese architecture ink painting",
+        "caption": "Xuanzong attempted to secretly recover Yang Guifei's body in 757."
+      },
+      {
+        "narration": "His ministers blocked a public reburial out of fear of political unrest, leaving Xuanzong with only a single perfume sachet recovered from her grave.",
+        "search": "ancient Tang Dynasty silk sachet artifact museum photo",
+        "caption": "Ministers forbade a public funeral, leaving him only her sachet."
+      },
+      {
+        "narration": "Confined to a secluded palace for his remaining years, Xuanzong commissioned endless portraits of Yang Guifei to gaze upon until his death in May 762 AD.",
+        "search": "Tang dynasty palace courtyard silk scroll painting",
+        "caption": "Xuanzong lived his final years surrounded by her portraits."
+      },
+      {
+        "narration": "Xuanzong's tragic sacrifice ended the Tang Dynasty's golden age forever, inspiring Bai Juyi's famous 806 AD epic poem, The Song of Everlasting Sorrow.",
+        "search": "Song of Everlasting Sorrow ancient Chinese calligraphy scroll",
+        "caption": "The tragic sacrifice marked the end of Tang China's golden era."
+      },
+      {
+        "narration": "Did a royal romance destroy forty million human lives?",
+        "search": "Tang Dynasty Chinese ink painting war battle scene",
+        "caption": "Tang Dynasty population collapsed by tens of millions following 755 AD."
+      },
+      {
+        "narration": "In December 755 AD, General An Lushan mobilized two hundred thousand rebel troops from northern border garrisons against Chang'an.",
+        "search": "An Lushan portrait painting Chinese silk historical",
+        "caption": "General An Lushan launched his rebellion in December 755 AD."
+      },
+      {
+        "narration": "Imperial forces suffered total defeat at Tong Pass in July 756 AD, leaving the Tang capital completely defenseless.",
+        "search": "ancient Chinese mountain pass ink landscape painting",
+        "caption": "The fall of Tong Pass in July 756 AD left Chang'an exposed."
+      },
+      {
+        "narration": "Prime Minister Yang Guozhong persuaded seventy-year-old Emperor Xuanzong to flee toward Sichuan with Lady Yang Guifei under armed escort.",
+        "search": "Yang Guozhong Tang dynasty minister silk painting illustration",
+        "caption": "Chancellor Yang Guozhong urged the imperial court to flee west."
+      },
+      {
+        "narration": "Upon reaching Mawei Courier Station on July 15, 756 AD, starving imperial guards mutinied and slaughtered Chancellor Yang Guozhong.",
+        "search": "Mawei Post Station ancient Chinese ink painting historical manuscript",
+        "caption": "Exhausted imperial guards mutinied at Mawei Post Station in July 756 AD."
+      },
+      {
+        "narration": "Commander Chen Xuanli informed Xuanzong that the troops would not march further until Lady Yang Guifei was executed.",
+        "search": "Tang dynasty commander warrior ceramic statue figure",
+        "caption": "Commander Chen Xuanli demanded Yang Guifei's immediate execution."
+      },
+      {
+        "narration": "Chief Eunuch Gao Lishi led Yang Guifei to a Buddhist shrine garden, executing her by strangulation with a white silk cord.",
+        "search": "Gao Lishi Tang dynasty eunuch portrait silk painting illustration",
+        "caption": "Yang Guifei was executed at a Buddhist shrine near Mawei."
+      },
+      {
+        "narration": "Xuanzong abdicated to his son Emperor Suzong, leaving the Tang throne forever altered by the tragedy of 756 AD.",
+        "search": "Emperor Suzong of Tang portrait painting traditional art",
+        "caption": "Emperor Suzong assumed power in 756 AD as Tang power collapsed."
+      },
+      {
+        "narration": "Could an emperor's grief destroy a three-hundred-year empire? In 756 AD, Emperor Xuanzong surrendered his true love to mutinous soldiers at Mawei Station.",
+        "search": "tang dynasty Chinese silk painting emperor on horseback",
+        "caption": "A throne traded for a tragic sacrifice in 756 AD"
+      },
+      {
+        "narration": "Before the catastrophe at Mawei, the Tang Dynasty under Xuanzong experienced an unprecedented golden age of art and commerce across Asia.",
+        "search": "tang dynasty changan city map illustration ancient china",
+        "caption": "Chang'an flourished as the world's most populous imperial capital"
+      },
+      {
+        "narration": "When Xuanzong elevated Yang Guifei as his primary consort in 745 AD, her family amassed immense political authority that alienated traditional court nobles.",
+        "search": "noble woman tang dynasty silk painting portrait",
+        "caption": "Lady Yang's ascension reshaped the imperial power balance"
+      },
+      {
+        "narration": "General An Lushan launched a massive rebellion in December 755 AD, capturing key cities and driving straight toward the imperial capital.",
+        "search": "ancient chinese cavalry battle ink wash painting",
+        "caption": "General An Lushan ignited devastating civil war in 755 AD"
+      },
+      {
+        "narration": "Fleeing toward Sichuan in July 756 AD, exhausted imperial guards mutinied at Mawei, blaming the Yang family for the empire's total collapse.",
+        "search": "chinese soldiers ancient army woodblock print",
+        "caption": "Starving imperial guards mutinied at Mawei Courier Station"
+      },
+      {
+        "narration": "Unable to quell the revolt, Xuanzong permitted Chief Eunuch Gao Lishi to strangle Yang Guifei with a silk cord inside a shrine garden.",
+        "search": "buddhist shrine temple ancient china ink painting",
+        "caption": "Chief Eunuch Gao Lishi executed Lady Yang in secret"
+      },
+      {
+        "narration": "Stripped of military authority and paralyzed by grief, Xuanzong abdicated the imperial throne to his son Emperor Suzong later that year.",
+        "search": "emperor suzong tang dynasty portrait painting",
+        "caption": "Xuanzong abdicated to Emperor Suzong following the tragedy"
+      },
+      {
+        "narration": "Xuanzong spent his remaining years until 762 AD haunted by memories, a sorrow immortalized by poet Bai Juyi in the Song of Everlasting Sorrow.",
+        "search": "chinese portrait painting emperor elderly mourning tang dynasty",
+        "caption": "The tragedy inspired the immortal Song of Everlasting Sorrow"
+      },
+      {
+        "narration": "Did executing Yang Guifei in 756 AD save China?",
+        "search": "tang dynasty ancient map engraving",
+        "caption": "Did executing Yang Guifei in 756 AD save China?"
+      },
+      {
+        "narration": "Though her death satisfied the mutinous guards at Mawei Station, the An Lushan Rebellion continued to devastate northern China until 763 AD.",
+        "search": "an lushan rebellion tang battle ink painting",
+        "caption": "The An Lushan Rebellion devastated China until 763 AD"
+      },
+      {
+        "narration": "Emperor Suzong recaptured Chang'an in late 757 AD, but imperial census records indicate the war claimed tens of millions of lives.",
+        "search": "tang dynasty ancient census scroll painting",
+        "caption": "War census records registered over thirty million casualties"
+      },
+      {
+        "narration": "Upon returning to Chang'an as retired emperor, Xuanzong secretly dispatched imperial agents to exhume Yang Guifei's body from her roadside grave.",
+        "search": "emperor xuanzong tang dynasty portrait ink painting",
+        "caption": "Xuanzong secretly sent agents to exhume her body"
+      },
+      {
+        "narration": "Historical texts like the Old Book of Tang record that only a fragrant embroidered silk sachet remained intact inside her tomb.",
+        "search": "ancient chinese silk sachet artifact photo",
+        "caption": "Only a fragrant silk sachet remained in the grave"
+      },
+      {
+        "narration": "In 806 AD, poet Bai Juyi authored the Song of Everlasting Sorrow, transforming the political execution into China's central romance legend.",
+        "search": "yang guifei portrait tang dynasty ink painting",
+        "caption": "Poet Bai Juyi codified the romance in 806 AD"
+      },
+      {
+        "narration": "The military revolt at Mawei Courier Station permanently shattered the Tang monarchy's central authority over regional warlords.",
+        "search": "mawei courier station shaanxi site photo",
+        "caption": "The Mawei mutiny shattered central imperial authority forever"
+      },
+      {
+        "narration": "Xuanzong's tragic surrender preserved his life for six solitary years, but permanently ended the golden age of the Tang Dynasty.",
+        "search": "tang dynasty imperial palace ink painting",
+        "caption": "Xuanzong's surrender marked the permanent downfall of Tang"
+      },
+      {
+        "narration": "In 756 AD, Emperor Xuanzong was forced by his own starving army to execute the woman he loved more than his empire—a shocking betrayal he regretted until his final breath.",
+        "search": "Emperor Xuanzong Tang dynasty traditional silk scroll painting portrait",
+        "caption": "The emperor who chose his empire over love."
+      },
+      {
+        "narration": "During the Kaiyuan era of the Tang Dynasty, Emperor Xuanzong presided over a brilliant golden age in Chang'an, featuring unprecedented cultural and economic prosperity.",
+        "search": "ancient Chang'an Tang dynasty city architecture model museum display",
+        "caption": "The golden age of the Tang Dynasty."
+      },
+      {
+        "narration": "The aging emperor became utterly captivated by Yang Guifei, a woman renowned as one of the Four Beauties of ancient China.",
+        "search": "Yang Guifei ancient Chinese concubine court dancer ink painting",
+        "caption": "The rise of the captivating Yang Guifei."
+      },
+      {
+        "narration": "In 756 AD, Emperor Xuanzong ordered his beloved concubine's execution.",
+        "search": "tang dynasty emperor xuanzong portrait painting",
+        "caption": "In 756 AD, Emperor Xuanzong sacrificed his greatest love."
+      },
+      {
+        "narration": "During the early eighth century, Emperor Xuanzong presided over the Tang Dynasty's golden age from the imperial capital of Chang'an.",
+        "search": "tang dynasty changan city silk painting illustration",
+        "caption": "Emperor Xuanzong ruled the golden age of Tang Dynasty China."
+      },
+      {
+        "narration": "In 741 AD, the aging emperor became consumed by Yang Yuhuan, later titled Yang Guifei, granting her family immense political power.",
+        "search": "yang guifei portrait silk painting",
+        "caption": "Yang Guifei captivated the emperor and elevated her powerful family."
+      },
+      {
+        "narration": "Widespread resentment against the Yang family erupted in December 755 AD when General An Lushan launched a devastating civil war.",
+        "search": "ancient chinese war battle silk painting illustration",
+        "caption": "General An Lushan launched a devastating civil war in 755 AD."
+      },
+      {
+        "narration": "As rebel armies breached the capital's defenses in July 756 AD, Xuanzong abandoned Chang'an and fled into the western mountains.",
+        "search": "tang dynasty royal procession mountain travel silk painting",
+        "caption": "Imperial forces fled Chang'an as rebel armies breached the capital."
+      },
+      {
+        "narration": "Exhausted and starving at Mawei Courier Station, imperial guards mutinied and slaughtered Yang Guifei's cousin, blaming her family for the collapse.",
+        "search": "ancient chinese soldiers rebellion ink painting",
+        "caption": "Starving imperial guards mutinied at Mawei Post Station."
+      }
+    ],
+    "error": "",
+    "youtube_id": "M7wGJ-djMSk",
+    "youtube_url": "https://www.youtube.com/watch?v=M7wGJ-djMSk",
+    "created_at": "2026-12-06T21:41:47.454283+00:00",
+    "updated_at": "2026-12-06T22:05:55.895633+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "75 scenes",
+        "at": "2026-12-06T21:53:43.243587+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "3566 chars",
+        "at": "2026-12-06T21:54:04.669606+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "214.7s en-US-GuyNeural 34 cau",
+        "at": "2026-12-06T21:54:33.760386+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Isolated by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T21:54:38.016211+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 81 images",
+        "at": "2026-12-06T22:01:40.886047+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-06T22:01:40.929563+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1920x1080 214.8s 147878058 bytes",
+        "at": "2026-12-06T22:05:40.215530+00:00"
+      },
+      "chapters": {
+        "ok": true,
+        "detail": "6 chapters",
+        "at": "2026-12-06T22:05:40.303994+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=M7wGJ-djMSk",
+        "at": "2026-12-06T22:05:52.519792+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaZ7vrS8Lu_HuB1k-7M5X2L5DXq2ooC5KOdnF4QOQ3n62QtKHgxf",
+        "at": "2026-12-06T22:05:53.775130+00:00"
+      },
+      "thumbnail": {
+        "ok": false,
+        "detail": "thumbnail failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"mess",
+        "at": "2026-12-06T22:05:54.747670+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-06T22:05:54.992128+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'resource.snippet.resource_id' (type.googleapis.com/youtube.api.v3.ResourceId), \\\"M7wGJ-djMSk\\\"\",\n    \"errors\"",
+        "at": "2026-12-06T22:05:55.719642+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "450/10000 used today",
+        "at": "2026-12-06T22:05:55.763506+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-06T22:05:55.895619+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/35096740/pexels-photo-35096740.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33480873/pexels-photo-33480873.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8844014/pexels-photo-8844014.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7961881/pexels-photo-7961881.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28848370/pexels-photo-28848370.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40066547/pexels-photo-40066547.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28844766/pexels-photo-28844766.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41329666/pexels-photo-41329666.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1070393/pexels-photo-1070393.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1749721/pexels-photo-1749721.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8622468/pexels-photo-8622468.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32258693/pexels-photo-32258693.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32662254/pexels-photo-32662254.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36679433/pexels-photo-36679433.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5305562/pexels-photo-5305562.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20683340/pexels-photo-20683340.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/29725253/pexels-photo-29725253.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17510247/pexels-photo-17510247.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30687510/pexels-photo-30687510.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18706744/pexels-photo-18706744.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34502245/pexels-photo-34502245.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35978626/pexels-photo-35978626.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18549401/pexels-photo-18549401.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38115190/pexels-photo-38115190.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5305580/pexels-photo-5305580.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17510249/pexels-photo-17510249.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33059802/pexels-photo-33059802.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6391532/pexels-photo-6391532.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/22609440/pexels-photo-22609440.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30311891/pexels-photo-30311891.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30109795/pexels-photo-30109795.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27870557/pexels-photo-27870557.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10738311/pexels-photo-10738311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37245404/pexels-photo-37245404.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6724115/pexels-photo-6724115.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5342720/pexels-photo-5342720.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/2846034/pexels-photo-2846034.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32976996/pexels-photo-32976996.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39162004/pexels-photo-39162004.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30311888/pexels-photo-30311888.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30169208/pexels-photo-30169208.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16229619/pexels-photo-16229619.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36145126/pexels-photo-36145126.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5907795/pexels-photo-5907795.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/24702003/pexels-photo-24702003.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39892813/pexels-photo-39892813.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/2846053/pexels-photo-2846053.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34027142/pexels-photo-34027142.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/6305824/pexels-photo-6305824.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20062227/pexels-photo-20062227.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39778779/pexels-photo-39778779.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/1204001/pexels-photo-1204001.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9276224/pexels-photo-9276224.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/27060943/pexels-photo-27060943.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9287693/pexels-photo-9287693.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41348758/pexels-photo-41348758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28999603/pexels-photo-28999603.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32502793/pexels-photo-32502793.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9839605/pexels-photo-9839605.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/7859016/pexels-photo-7859016.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11105685/pexels-photo-11105685.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14647083/pexels-photo-14647083.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33550311/pexels-photo-33550311.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18137273/pexels-photo-18137273.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34649502/pexels-photo-34649502.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/2022026/pexels-photo-2022026.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30050830/pexels-photo-30050830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9478284/pexels-photo-9478284.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36017168/pexels-photo-36017168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8843964/pexels-photo-8843964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40991976/pexels-photo-40991976.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/3587765/pexels-photo-3587765.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/30050830/pexels-photo-30050830.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9466387/pexels-photo-9466387.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/22682041/pexels-photo-22682041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41326749/pexels-photo-41326749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/38304172/pexels-photo-38304172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8100120/pexels-photo-8100120.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41402705/pexels-photo-41402705.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/12035287/pexels-photo-12035287.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34004795/pexels-photo-34004795.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "8bd79973ee",
     "kind": "short",
     "channel": "Channel3",
