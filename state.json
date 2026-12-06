@@ -1,5 +1,161 @@
 [
   {
+    "id": "a87496ffdd",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "failed",
+    "title": "How Russia Shot a Fake Tsar’s Ashes Out of a Cannon",
+    "idea": {
+      "title": "How Russia Shot a Fake Tsar’s Ashes Out of a Cannon",
+      "hook": "In 1606, Russian nobles assassinated their fake Tsar, burned his body, and shot his ashes out of a cannon back toward Poland.",
+      "beats": [
+        "An anonymous monk claimed to be Prince Dmitry, the dead son of Ivan the Terrible, and seized the Russian throne.",
+        "He ruled Moscow for less than a year before angry boyars exposed his foreign secret alliances and stormed the Kremlin.",
+        "After executing him, widespread panic spread among the public that the imposter might somehow return from the dead.",
+        "To ensure he was gone forever, they cremated his remains, mixed his ashes with gunpowder, and fired him out of a heavy cannon."
+      ],
+      "keywords": [
+        "Russian Tsar engraving",
+        "Kremlin historical painting",
+        "Boyars portrait",
+        "Old cannon art",
+        "17th century Russia map"
+      ],
+      "tags": [
+        "#history",
+        "#documentary",
+        "#russia",
+        "#tsar",
+        "#historyfacts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 1606, Russia shot a fake Tsar's ashes from a cannon.",
+        "search": "17th century cannon oil painting",
+        "caption": "In 1606, Russia shot a fake Tsar's ashes from a cannon."
+      },
+      {
+        "narration": "Following the death of Ivan the Terrible, Russia collapsed into total chaos during the Time of Troubles.",
+        "search": "Ivan the Terrible portrait oil painting",
+        "caption": "Russia collapsed into total chaos after Ivan the Terrible died."
+      },
+      {
+        "narration": "An anonymous monk emerged claiming to be Ivan's youngest son, Prince Dmitry, who allegedly survived assassination.",
+        "search": "False Dmitry I portrait oil painting",
+        "caption": "A rogue monk claimed to be the surviving Prince Dmitry."
+      },
+      {
+        "narration": "Backed by Polish nobles and foreign mercenaries, the imposter seized the Moscow throne in 1605.",
+        "search": "Kremlin historical painting Moscow",
+        "caption": "Backed by Polish troops, False Dmitry seized the Moscow throne."
+      },
+      {
+        "narration": "He ruled for less than a year before Russian boyars exposed his secret foreign alliances.",
+        "search": "Russian boyars portrait oil painting",
+        "caption": "Russian boyars discovered the fake Tsar's secret foreign alliances."
+      },
+      {
+        "narration": "In May 1606, angry boyars stormed the Kremlin courtyard and executed the imposter.",
+        "search": "Kremlin storming 17th century engraving",
+        "caption": "Angry nobles stormed the Kremlin and executed the fake ruler."
+      },
+      {
+        "narration": "Widespread panic spread through Moscow over rumors that the imposter used sorcery to survive.",
+        "search": "17th century Russia map engraving",
+        "caption": "Panic spread over rumors the imposter would return from death."
+      },
+      {
+        "narration": "To destroy him forever, the nobles cremated his body and mixed his ashes with gunpowder.",
+        "search": "Old cannon art 17th century painting",
+        "caption": "Nobles cremated his body and mixed the ashes with gunpowder."
+      },
+      {
+        "narration": "In May 1606, Moscow's boyars crammed the ash-gunpowder mixture into a heavy artillery piece, aiming its barrel directly toward the Polish border.",
+        "search": "17th century cannon engraving art Moscow Kremlin",
+        "caption": "Boyars loaded the ash mixture into a cannon aimed toward Poland."
+      },
+      {
+        "narration": "With a massive explosion, they fired the remains across the horizon, symbolically blasting the fake ruler back to the country he came from.",
+        "search": "17th century battle oil painting cannon smoke blast",
+        "caption": "The cannon blasted the fake Tsar's ashes back toward Poland."
+      },
+      {
+        "narration": "Though False Dmitry I was permanently erased, his bizarre execution triggered years of brutal civil war during Russia's Time of Troubles.",
+        "search": "Time of Troubles Russian history painting 17th century",
+        "caption": "The brutal execution plunged Russia into the Time of Troubles."
+      },
+      {
+        "narration": "Why did seventeenth-century Russia execute a Tsar using a cannon?",
+        "search": "False Dmitry I engraving 17th century",
+        "caption": "Why Russia executed a Tsar using a cannon"
+      }
+    ],
+    "error": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+    "youtube_id": "",
+    "youtube_url": "",
+    "created_at": "2026-12-06T08:41:24.637953+00:00",
+    "updated_at": "2026-12-06T08:45:11.077144+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-06T08:41:48.398860+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "400 chars (cat 308 de vua 55s)",
+        "at": "2026-12-06T08:41:58.131041+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.5s en-US-GuyNeural 5 cau",
+        "at": "2026-12-06T08:42:03.271291+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-06T08:42:03.910569+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-06T08:44:35.940814+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-06T08:44:35.981286+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.5s 17785418 bytes",
+        "at": "2026-12-06T08:45:10.870667+00:00"
+      },
+      "error": {
+        "ok": false,
+        "detail": "token refresh failed: 400 {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Bad Request\"\n}",
+        "at": "2026-12-06T08:45:11.077132+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/41330800/pexels-photo-41330800.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/34397522/pexels-photo-34397522.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37060942/pexels-photo-37060942.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/10181096/pexels-photo-10181096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20895759/pexels-photo-20895759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/4588790/pexels-photo-4588790.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/24286514/pexels-photo-24286514.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17235992/pexels-photo-17235992.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32122799/pexels-photo-32122799.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16034679/pexels-photo-16034679.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5539850/pexels-photo-5539850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36065435/pexels-photo-36065435.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "4a569717cf",
     "kind": "short",
     "channel": "Channel3",
