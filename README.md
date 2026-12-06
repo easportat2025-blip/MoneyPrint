@@ -40,12 +40,20 @@ python main.py delete YT_VIDEO_ID   # delete a YouTube upload
 ## Story mode (slot 3)
 
 `story` dùng Gemini 4 Hydrogen để viết một tập micro-story tiếng Việt gốc
-(series "Ở thị trấn Bún..."), rồi render bằng `pipeline/toon.py`:
+(series "Ở thị trấn Bún..."), rồi render bằng **`pipeline/toon3d.py`** (3D thật:
+Three.js + headless Chromium) và tự fallback về `pipeline/toon.py` (2.5D) nếu
+môi trường chưa có Node/Chromium:
 
-- nhân vật đầu to, mắt biểu cảm, tóc/quần áo riêng
-- bối cảnh vector nhiều lớp, prop, camera zoom/pan/shake
+- nhân vật 3D đầu to, mắt biểu cảm, tóc/quần áo riêng
+- bối cảnh 3D nhiều lớp, đèn + bóng đổ, prop, camera zoom/pan/shake
 - text overlay, SFX, caption karaoke
 - 8–12 scene, 45–55 giây
+
+Cài renderer 3D:
+
+```bash
+npm ci
+```
 
 Cấu hình chính:
 
@@ -54,6 +62,7 @@ VISUAL_STYLE=toon3d
 STORY_MODE=1
 STORY_SERIES=Ở thị trấn Bún...
 STORY_TARGET_SEC=50
+TOON_3D=1
 TOON_FPS=30
 TOON_W=1080
 TOON_H=1920
@@ -65,9 +74,26 @@ GEMINI_RPM=18
 `GEMINI_RPM=18` giữ dưới giới hạn free tier 20 req/phút; một tập story chỉ
 gọi Gemini khoảng 1 lần (viết episode), phần render/TTS không gọi Gemini.
 
-`pipeline/toon.py` là renderer 2.5D (Pillow + ffmpeg), không phải Roblox 3D
-thật. Muốn đúng chất 3D/Roblox cần thay lớp render bằng Blender hoặc engine
-3D; phần story/schema/camera/timeline đã sẵn để cắm vào.
+`pipeline/toon3d.py` là renderer 3D thật (Three.js + headless Chromium):
+nhân vật, bối cảnh, prop đều là mesh 3D có perspective, đèn và bóng đổ.
+`pipeline/toon.py` vẫn giữ làm fallback 2.5D (Pillow + ffmpeg) khi CI/local
+chưa cài `npm ci` hoặc không có Chromium. Muốn đúng chất asset Roblox như
+Rô Tới Chơi thì bước tiếp theo là thay model primitive bằng GLB/GLTF nhân vật
+và set 3D; phần story/schema/camera/timeline đã sẵn để cắm vào.
+
+## Mỗi acc một chủ đề
+
+Không trộn niche giữa các kênh. Mỗi workflow chỉ set `NICHE`, `VOICE`,
+`VISUAL_STYLE` cho đúng một acc:
+
+| Acc | Kênh | Chủ đề cố định | Ngôn ngữ | Định dạng |
+| --- | --- | --- | --- | --- |
+| 1 | ReZain | khoa học & công nghệ đời sống | EN | long-form |
+| 2 | seigh | phim tài liệu lịch sử nhân loại | EN | short + long |
+| 3 | rescey | truyện ngắn hoạt hình 3D "Ở thị trấn Bún..." | VI | short story |
+
+`config.ACCOUNT_TOPICS` là bản đồ chuẩn; `NICHE`/`NICHE_2`/`NICHE_3` trong
+workflow phải khớp bảng này.
 
 ## Automation
 

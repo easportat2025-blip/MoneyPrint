@@ -79,10 +79,10 @@ def hook_vf(text: str, font: str = "") -> str:
     big = {1: 94, 2: 84, 3: 72}.get(len(lines), 72)
     step = int(big * 1.2)
     total = big * len(lines) + step * (len(lines) - 1)
-    top = f"(h-{total})/2"
+    top = "h*0.16"
     accent = (config.ACCENT or "0xFFD700").replace("#", "")
     parts = [
-        "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.32:t=fill:enable='lt(t\\,3.0)'",
+        "drawbox=x=0:y=0:w=iw:h=ih:color=black@0.1:t=fill:enable='lt(t\\,3.0)'",
         (
             f"drawbox=x='(iw-iw*0.16)/2':y={top}+{total}+26:w='iw*0.16':h=10:"
             f"color={accent}@0.95:t=fill:enable='lt(t\\,3.0)'"
@@ -110,6 +110,6 @@ def hook_fallback(text: str) -> str:
     safe = lines[0].replace("'", "").replace(":", "")[:30]
     return (
         f"drawtext=text='{safe}':font='DejaVu Sans':fontsize=80:fontcolor=white:"
-        f"borderw=6:bordercolor=black@0.92:x=(w-text_w)/2:y=(h-text_h)/2"
+        f"borderw=6:bordercolor=black@0.92:x=(w-text_w)/2:y=h*0.16"
         f":enable='lt(t\\,3.0)'"
     )

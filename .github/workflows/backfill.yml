@@ -28,11 +28,17 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
       - name: Install ffmpeg + deps
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -r requirements.txt
+          npm ci --no-audit --no-fund
 
       - name: Pull state.json from logs branch
         run: |
@@ -72,6 +78,7 @@ jobs:
           TARGET_LONG_ACC1: ${{ vars.TARGET_LONG_ACC1 || '0' }}
           TARGET_LONG_ACC2: ${{ vars.TARGET_LONG_ACC2 || '1' }}
           NICHE: ${{ vars.NICHE || 'explained - how everyday technology and science actually works - sleep, memory, money, internet, phones, human body, physics of daily life, psychology of habits' }}
+          TOON_3D: "1"
           MAX_DAILY_UPLOADS: "40"
         run: python main.py backfill --max "${{ github.event.inputs.max || '20' }}"
 

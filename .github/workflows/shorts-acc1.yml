@@ -61,7 +61,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           CHANNEL_1_NAME: ${{ vars.CHANNEL_1_NAME || 'ReZain' }}
-          NICHE: ${{ vars.NICHE || 'space science documentary facts' }}
+          NICHE: ${{ vars.NICHE || 'explained - how everyday technology and science actually works - sleep, memory, money, internet, phones, human body, physics of daily life, psychology of habits' }}
           VOICE: ${{ vars.VOICE || 'en-US-ChristopherNeural' }}
           MAX_DAILY_UPLOADS: "30"
         run: |

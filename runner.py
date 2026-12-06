@@ -12,6 +12,7 @@ from pipeline import upload as upload_mod
 from pipeline import cleanup as cleanup_mod
 from pipeline import story as story_mod
 from pipeline import toon as toon_mod
+from pipeline import toon3d as toon3d_mod
 
 
 def pick_keyframes(n: int, k: int) -> set:
@@ -207,25 +208,45 @@ def run_one(kind: str = "short") -> dict:
         if story_mode:
             base = workdir / "render" / "base.mp4"
             cap_total = min(audio_dur, duration)
-            toon_mod.render(
-                scenes,
-                base,
-                total_sec=cap_total,
-                w=config.TOON_W,
-                h=config.TOON_H,
-                fps=config.TOON_FPS,
-                watermark="",
-                title=idea.get("title", ""),
-                hook="",
-                draw_captions=False,
-                draw_hook=False,
-            )
+            render_name = "toon2.5d"
+            if config.TOON_3D and toon3d_mod.available():
+                try:
+                    toon3d_mod.render(
+                        scenes,
+                        base,
+                        total_sec=cap_total,
+                        w=config.TOON_W,
+                        h=config.TOON_H,
+                        fps=config.TOON_FPS,
+                        watermark="",
+                        title=idea.get("title", ""),
+                        hook="",
+                        draw_captions=False,
+                        draw_hook=False,
+                    )
+                    render_name = "toon3d"
+                except Exception as exc:
+                    print(f"[render] toon3d failed ({exc}); using 2.5D", flush=True)
+            if render_name != "toon3d":
+                toon_mod.render(
+                    scenes,
+                    base,
+                    total_sec=cap_total,
+                    w=config.TOON_W,
+                    h=config.TOON_H,
+                    fps=config.TOON_FPS,
+                    watermark="",
+                    title=idea.get("title", ""),
+                    hook="",
+                    draw_captions=False,
+                    draw_hook=False,
+                )
             items = [(base, True, "", "")]
             state.stage(
                 rec_id,
                 "media",
                 True,
-                f"toon3d {len(scenes)} scenes {base.stat().st_size} bytes",
+                f"{render_name} {len(scenes)} scenes {base.stat().st_size} bytes",
             )
         elif config.VISUAL_STYLE == "stickman":
             from pipeline import stickman

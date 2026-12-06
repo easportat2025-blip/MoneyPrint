@@ -100,6 +100,13 @@ DEFAULT_VOICE = {
     "3": "vi-VN-NamMinhNeural",
 }
 
+# One account = one topic. Do not mix niches between channels.
+ACCOUNT_TOPICS = {
+    "1": "science & everyday technology explained (EN)",
+    "2": "human history documentaries (EN)",
+    "3": "Vietnamese 3D toon micro-stories (VI)",
+}
+
 YOUTUBE_CLIENT_ID = env("YOUTUBE_CLIENT_ID")
 YOUTUBE_CLIENT_SECRET = env("YOUTUBE_CLIENT_SECRET")
 
@@ -165,6 +172,7 @@ TOON_FPS = int(env("TOON_FPS", "30"))
 TOON_W = int(env("TOON_W", "1080"))
 TOON_H = int(env("TOON_H", "1920"))
 TOON_SCENE_SEC = float(env("TOON_SCENE_SEC", "4.0"))
+TOON_3D = env("TOON_3D", "1") == "1"
 
 FONTS_DIR = ROOT / "assets" / "fonts"
 FONT_ANTON = FONTS_DIR / "Anton-Regular.ttf"

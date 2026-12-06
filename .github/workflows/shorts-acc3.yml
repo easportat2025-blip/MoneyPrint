@@ -34,11 +34,17 @@ jobs:
           python-version: "3.12"
           cache: pip
 
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
       - name: Install ffmpeg + deps
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
           pip install -r requirements.txt
+          npm ci --no-audit --no-fund
 
       - name: Pull state.json from logs branch
         run: |
@@ -70,6 +76,7 @@ jobs:
           STORY_MODE: "1"
           STORY_SERIES: ${{ vars.STORY_SERIES || 'Ở thị trấn Bún...' }}
           STORY_TARGET_SEC: ${{ vars.STORY_TARGET_SEC || '50' }}
+          TOON_3D: "1"
           TOON_FPS: ${{ vars.TOON_FPS || '30' }}
           TOON_W: ${{ vars.TOON_W || '1080' }}
           TOON_H: ${{ vars.TOON_H || '1920' }}
