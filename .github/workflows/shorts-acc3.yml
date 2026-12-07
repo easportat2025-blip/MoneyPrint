@@ -10,6 +10,9 @@ on:
         description: Render only, do not upload
         default: "true"
 
+  push:
+    branches: [preview]
+
 permissions:
   contents: write
 
