@@ -148,8 +148,8 @@ Yêu cầu bắt buộc:
 - 2-12 giây: neo cảm xúc — nhân vật chính, quan hệ, thứ họ sắp mất.
 - 12-35 giây: thị trấn coi luật là bình thường; một tổ chức/người kiếm lời từ luật.
 - 35-60 giây: nhân vật thử phá luật hoặc dùng kẽ hở; cái giá lộ dần.
-- 60-75 giây: twist đổi nghĩa toàn bộ luật.
-- 75-{target} giây: kết bằng hình ảnh hoặc một câu nói cảm xúc.
+- 60-68 giây: twist đổi nghĩa toàn bộ luật.
+- 68-{target} giây: kết bằng hình ảnh hoặc một câu nói cảm xúc.
 - TUYỆT ĐỐI KHÔNG kết bằng "bài học là...", "hãy...", hay câu giảng đạo.
 - Không dùng lại dàn nhân vật Mít/Tí/Hùng/Bà Tư. Tạo 2-4 nhân vật mới.
 - Phải có 1 vật thể/chi tiết cụ thể làm linh hồn câu chuyện.
