@@ -440,9 +440,9 @@ def _diversify_settings(scenes: list[dict]) -> None:
         return
     dominant = max(counts, key=counts.get)
     plan = [
-        "town_street", dominant, dominant, "alley", "house", dominant,
-        "market", "house", "alley", "house", "town_street", dominant,
-        "house", "town_street",
+        "town_street", dominant, "alley", "house", "market", dominant,
+        "house", "alley", "town_street", dominant, "market", "house",
+        "alley", "town_street", "house",
     ]
     for index, scene in enumerate(scenes):
         if index == 0:

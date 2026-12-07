@@ -371,20 +371,24 @@ function buildShop(variant = 0) {
   addBox(setGroup, 0xb9854e, -4.8 + shift, 0.4, 1.8, 0.8, 0.8, 0.8, { roughness: 0.9 });
 }
 
-function buildHouse() {
-  addRoom(0x9f7048, 0xf2d9c8);
-  addRug(0, 0.3, 3.0, 2.0, 0x7a3d43);
-  addPlant(-4.8, -2.8, 0.9);
-  addPoster(4.7, 2.8, -4.45, 0x5fb5e8);
-  addBox(setGroup, 0xd94f4f, -2.1, 0.85, -2.5, 3.2, 0.8, 1.3, { roughness: 0.95 });
-  addBox(setGroup, 0xd94f4f, -2.1, 1.65, -3.1, 3.2, 0.9, 0.35, { roughness: 0.95 });
-  addBox(setGroup, 0xf2c94c, -2.1, 1.12, -2.35, 3.0, 0.22, 0.8, { roughness: 0.9 });
-  addBox(setGroup, 0x5a4030, 1.6, 0.55, -1.2, 2.1, 0.16, 1.0, { roughness: 0.9 });
-  addBox(setGroup, 0x2e3440, 2.6, 1.0, -4.45, 2.6, 1.5, 0.12, { metalness: 0.3, roughness: 0.4 });
-  addBox(setGroup, 0x7ed6ff, 2.6, 1.0, -4.37, 2.35, 1.28, 0.03, {
+function buildHouse(variant = 0) {
+  const shift = ((variant % 3) - 1) * 0.3;
+  const tone = (variant + EP_SEED) % 3;
+  const walls = [0xf2d9c8, 0xeed6c4, 0xe8cdb8];
+  addRoom(0x9f7048, walls[tone]);
+  addRug(shift, 0.3, 3.0, 2.0, [0x7a3d43, 0x4a6b8a, 0x7a6b3d][tone]);
+  addPlant(-4.8 + shift, -2.8, 0.9);
+  addPoster(4.7 - shift, 2.8, -4.45, [0x5fb5e8, 0x7ccf78, 0xf2c94c][tone]);
+  addBox(setGroup, 0xd94f4f, -2.1 + shift, 0.85, -2.5, 3.2, 0.8, 1.3, { roughness: 0.95 });
+  addBox(setGroup, 0xd94f4f, -2.1 + shift, 1.65, -3.1, 3.2, 0.9, 0.35, { roughness: 0.95 });
+  addBox(setGroup, 0xf2c94c, -2.1 + shift, 1.12, -2.35, 3.0, 0.22, 0.8, { roughness: 0.9 });
+  addBox(setGroup, 0x5a4030, 1.6 + shift, 0.55, -1.2, 2.1, 0.16, 1.0, { roughness: 0.9 });
+  addBox(setGroup, 0x2e3440, 2.6 - shift, 1.0, -4.45, 2.6, 1.5, 0.12, { metalness: 0.3, roughness: 0.4 });
+  addBox(setGroup, 0x7ed6ff, 2.6 - shift, 1.0, -4.37, 2.35, 1.28, 0.03, {
     emissive: 0x3b9dca, emissiveIntensity: 0.5, castShadow: false,
   });
-  addBox(setGroup, 0xb46a3c, 0, 0.02, 0.4, 4.2, 0.06, 2.4, { roughness: 1 });
+  addBox(setGroup, 0xb46a3c, shift, 0.02, 0.4, 4.2, 0.06, 2.4, { roughness: 1 });
+  addBox(setGroup, 0x8a5a34, -4.4 + shift, 0.5, 1.6, 0.9, 0.7, 0.9, { roughness: 0.9 });
 }
 
 function buildKitchen() {
@@ -820,7 +824,7 @@ function buildSet(setting) {
   }
   if (setting === 'classroom') buildClassroom();
   else if (setting === 'shop') buildShop(use);
-  else if (setting === 'house') buildHouse();
+  else if (setting === 'house') buildHouse(use);
   else if (setting === 'kitchen') buildKitchen();
   else if (setting === 'bedroom') buildBedroom();
   else if (setting === 'market') buildMarket();
