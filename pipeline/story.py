@@ -462,6 +462,8 @@ def _normalize(data: dict) -> dict:
     data["twist_type"] = str(data.get("twist_type") or "hidden_sacrifice").strip().lower()
     data["ending_line"] = str(data.get("ending_line") or "").strip()
     data["moral"] = str(data.get("moral") or "").strip()
+    if data["ending_line"] and data["ending_line"] not in data["voiceover"]:
+        data["voiceover"] = (data["voiceover"].rstrip() + " " + data["ending_line"]).strip()
 
     data["title"] = " ".join(str(data.get("title") or "Tập mới").split())[:70]
     data["thumbnail_text"] = " ".join(str(data.get("thumbnail_text") or data["title"]).split())[:40]
