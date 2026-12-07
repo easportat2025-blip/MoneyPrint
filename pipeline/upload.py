@@ -17,6 +17,10 @@ CAPTION_URL = "https://www.googleapis.com/upload/youtube/v3/captions"
 COST = {"captions": 400, "comment": 50, "playlist": 50, "item": 50, "thumb": 50}
 
 
+class ThumbnailPermissionError(RuntimeError):
+    """Channel is not allowed to set custom thumbnails."""
+
+
 class MissingScopeError(RuntimeError):
     pass
 
@@ -203,6 +207,8 @@ def set_thumbnail(video_id: str, png_path: Path) -> bool:
         timeout=120,
     )
     if r.status_code not in (200, 201):
+        if r.status_code == 403 and "custom video thumbnails" in r.text:
+            raise ThumbnailPermissionError("kenh chua duoc cap quyen custom thumbnail")
         raise RuntimeError(f"thumbnail failed: {r.status_code} {r.text[:300]}")
     _spend("thumb")
     return True
@@ -250,7 +256,7 @@ def ensure_playlist(title: str) -> str:
             "Content-Type": "application/json",
         },
         json={
-            "snippet": {"title": title, "description": "Auto series - ReZain pipeline"},
+            "snippet": {"title": title, "description": f"Auto series - {config.CHANNEL_NAME}"},
             "contentDetails": {"itemOrder": "dateAdded"},
         },
         timeout=60,
@@ -281,7 +287,7 @@ def add_to_playlist(playlist_id: str, video_id: str) -> bool:
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
         },
-        json={"snippet": {"playlistId": playlist_id, "resourceId": video_id}},
+        json={"snippet": {"playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
         timeout=60,
     )
     if r.status_code not in (200, 201):

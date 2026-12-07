@@ -436,6 +436,8 @@ def run_one(kind: str = "short") -> dict:
                     assemble_mod.build_short_thumb(final, idea.get("title", ""), tp)
                 ok = upload_mod.set_thumbnail(vid, tp)
                 state.stage(rec_id, "thumbnail", ok, f"{tp.stat().st_size} bytes")
+            except upload_mod.ThumbnailPermissionError as e:
+                state.stage(rec_id, "thumbnail", True, f"bo qua: {e}")
             except Exception as e:
                 print(f"[thumbnail] FULL ERROR: {e}", flush=True)
                 state.stage(rec_id, "thumbnail", False, str(e)[:200])
@@ -447,8 +449,11 @@ def run_one(kind: str = "short") -> dict:
                     txt = f"{q}\n\n{config.STORY_SERIES} #shorts".strip()
                 else:
                     txt = f"{q}\n\nFollow for more {config.NICHE.split(',')[0]} shorts.".strip()
-                cid = upload_mod.insert_comment(vid, txt)
-                state.stage(rec_id, "comment", bool(cid), cid or "het quota")
+                if not txt.strip():
+                    state.stage(rec_id, "comment", True, "bo qua: khong co cau hoi")
+                else:
+                    cid = upload_mod.insert_comment(vid, txt)
+                    state.stage(rec_id, "comment", bool(cid), cid or "het quota")
             except upload_mod.MissingScopeError:
                 no_scope = True
                 _skip("comment")
