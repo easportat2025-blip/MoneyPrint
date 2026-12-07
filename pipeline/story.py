@@ -1,11 +1,12 @@
-"""Story mode: micro-story tiếng Việt kiểu "ở thị trấn này..." bằng Gemini 4 Hydrogen.
+"""Story mode: anthology tiếng Việt kiểu "ở thị trấn này..." bằng Gemini 4 Hydrogen.
 
-Kênh tham khảo (Rô Tới Chơi) chỉ dùng để học nhịp kể: luật kỳ quặc, nhân vật
-có nhược điểm, twist, bài học. Nhân vật/series ở đây là IP gốc, không sao chép.
+Học nhịp kể của kênh tham khảo: luật kỳ quặc, neo cảm xúc, hệ thống tiếp tay,
+twist, kết bằng hình ảnh. Nhân vật/series ở đây là IP gốc, không sao chép.
 """
 from __future__ import annotations
 
 import copy
+import random
 import re
 import time
 from typing import List
@@ -22,6 +23,7 @@ class SceneModel(BaseModel):
     shot: str = Field(description="wide|medium|close|two_shot|pov")
     camera: str = Field(description="static|zoom_in|zoom_out|pan_left|pan_right|shake")
     speaker: str = Field(description="Tên nhân vật đang nói/chính trong scene")
+    other: str = Field(default="", description="Tên nhân vật thứ hai khi shot two_shot, nếu có")
     expression: str = Field(description="neutral|happy|sad|angry|shock|smug|cry|laugh|confused|scared|tired|thinking")
     pose: str = Field(description="idle|point|run|hold|eat|sleep|shrug|facepalm|celebrate")
     action: str = Field(description="Hành động nhìn thấy trên màn hình")
@@ -69,14 +71,22 @@ class WorldModel(BaseModel):
 
 
 class EpisodeModel(BaseModel):
-    title: str = Field(description="Tiêu đề 3-7 từ, gây tò mò")
-    hook: str = Field(description="Câu mở đầu 0-1 giây")
+    title: str = Field(description="Tiêu đề 3-5 từ, danh từ cụ thể, gây tò mò")
+    hook: str = Field(description="Câu mở đầu 0-2 giây: luật + cái giá")
     rule: str = Field(description="Luật kỳ quặc của thị trấn trong tập này")
+    cost: str = Field(description="Cái giá cụ thể khi vi phạm luật")
+    loophole: str = Field(description="Kẽ hở hoặc cách luật bị lách")
+    protagonist: str = Field(description="Tên, tuổi, khuyết điểm và điều đang muốn")
+    characters: List[str] = Field(description="2-4 nhân vật mới, gồm protagonist")
+    relationship: str = Field(description="Quan hệ cảm xúc trung tâm của tập")
+    institution: str = Field(description="Tổ chức/người vận hành luật")
+    emotional_target: str = Field(description="Người mà câu chuyện muốn bảo vệ")
+    twist_type: str = Field(description="hidden_sacrifice|identity|system|protection|loop|memory|rescue|transfer")
     logline: str = Field(description="Tóm tắt 1 câu")
-    characters: List[str] = Field(description="Các nhân vật xuất hiện")
-    scenes: List[SceneModel] = Field(description="8-12 scene")
+    scenes: List[SceneModel] = Field(description="14-18 scene")
     twist: str = Field(description="Cú twist")
-    moral: str = Field(description="Bài học 1 câu, không giảng đạo")
+    ending_line: str = Field(description="Câu kết hình ảnh/cảm xúc, KHÔNG bài học")
+    moral: str = Field(default="", description="Ghi chú nội bộ, không đưa vào lời kể")
     thumbnail_text: str = Field(description="Text thumbnail 3-5 từ")
     description: str = Field(description="Mô tả YouTube 2-3 câu + hashtag")
     tags: List[str] = Field(description="5-10 tag")
@@ -84,16 +94,14 @@ class EpisodeModel(BaseModel):
     question: str = Field(description="Câu hỏi ghim comment")
 
 
-SERIES_BIBLE = """SERIES GỐC: "Ở thị trấn Bún..."
-- Nhân vật chính: Mít, 12 tuổi, nhỏ con, nói hơi ngọng, tốt bụng nhưng hay bị hiểu lầm.
-- Bạn thân: Tí, nhanh nhảu, hay mách lẻo nhưng thương Mít.
-- Người bắt nạt: Hùng, to con, thích khoe mẽ, không ác đến mức phản diện.
-- Người lớn: Bà Tư, bán tạp hoá, nói câu nào cũng có ẩn ý; Cô giáo Hạnh, công bằng.
-- Thế giới: thị trấn Bún, mỗi tập có một luật kỳ quặc được mọi người coi là bình thường.
-- Giọng kể: ngôi thứ nhất của Mít, hài nhẹ, châm biếm nhẹ, không độc ác.
-- Bài học: về nói thật, tự tin, tiền, tình bạn, gia đình, thói quen, điện thoại.
-- TUYỆT ĐỐI KHÔNG dùng tên Rô, series "Ở thị trấn này...", hay cốt truyện
-  của kênh Rô Tới Chơi. Chỉ học nhịp: luật lạ -> bất lợi -> thử sai -> twist -> bài học.
+SERIES_BIBLE = """SERIES GỐC: "Ở thị trấn Bún..." (anthology)
+- Mỗi tập là một câu chuyện độc lập, dàn nhân vật MỚI. Không dùng lại Mít/Tí/Hùng/Bà Tư.
+- Thị trấn Bún chỉ là bối cảnh chung, không phải một nhóm nhân vật cố định.
+- Nhân vật chính: người thường 10-70 tuổi, có khuyết điểm, bí mật và một điều đang muốn.
+- Mỗi tập có 1-2 người thân/bạn/hàng xóm và 1 tổ chức hoặc người vận hành luật.
+- Giọng kể ngôi thứ nhất, câu ngắn, chi tiết cụ thể, hài nhẹ nhưng có cảm xúc thật.
+- Học nhịp của kênh tham khảo: luật lạ -> neo cảm xúc -> hệ thống tiếp tay -> thử phá luật -> twist.
+- TUYỆT ĐỐI KHÔNG dùng tên Rô, "Rô Tới Chơi", nhân vật hay cốt truyện của họ.
 """
 
 
@@ -130,45 +138,60 @@ Quy tắc:
 
 EPISODE_PROMPT = """{bible}
 
-Hãy viết MỘT tập Shorts mới cho series trên.
+Hãy viết MỘT Shorts mới (khoảng {target} giây) cho series trên.
 
-Yêu cầu:
-- Tiếng Việt tự nhiên, xưng "tôi" (Mít kể), câu ngắn, dễ nghe.
-- Độ dài voiceover 45-55 giây khi đọc (khoảng 650-800 ký tự).
-- 8-12 scene, mỗi scene 3-6 giây.
-- Mở đầu bằng hook 0-1 giây, không chào hỏi.
-- Luật kỳ quặc phải được giới thiệu bằng một ví dụ cụ thể trong 3-5 giây.
-- Mít gặp bất lợi vì luật, thử cách sai, rồi twist bằng chính nhược điểm.
-- Kết bằng 1 câu bài học ngắn, không giảng đạo; câu cuối có thể loop lại hook.
-- Hình ảnh dựng bằng hoạt hình 3D toon (nhân vật đầu to, bối cảnh khối 3D):
-  nhân vật, bối cảnh, prop, biểu cảm, camera. Mỗi scene chọn
-  setting/shot/camera/prop/expression/pose trong đúng danh sách.
+Yêu cầu bắt buộc:
+- Tiếng Việt tự nhiên, ngôi thứ nhất, câu ngắn, dễ nghe.
+- 14-18 scene, mỗi scene 3.5-6.5 giây; voiceover khoảng {target} giây.
+- Voiceover khoảng 1.000-1.100 ký tự (270-300 từ), đọc tự nhiên ~70 giây.
+- 0-2 giây: hook nêu luật + cái giá, không chào hỏi, không giải thích dài.
+- 2-12 giây: neo cảm xúc — nhân vật chính, quan hệ, thứ họ sắp mất.
+- 12-35 giây: thị trấn coi luật là bình thường; một tổ chức/người kiếm lời từ luật.
+- 35-60 giây: nhân vật thử phá luật hoặc dùng kẽ hở; cái giá lộ dần.
+- 60-75 giây: twist đổi nghĩa toàn bộ luật.
+- 75-{target} giây: kết bằng hình ảnh hoặc một câu nói cảm xúc.
+- TUYỆT ĐỐI KHÔNG kết bằng "bài học là...", "hãy...", hay câu giảng đạo.
+- Không dùng lại dàn nhân vật Mít/Tí/Hùng/Bà Tư. Tạo 2-4 nhân vật mới.
+- Phải có 1 vật thể/chi tiết cụ thể làm linh hồn câu chuyện.
+- Phải có ít nhất một con số, ngày tháng, giá tiền hoặc thời hạn cụ thể.
+- Ưu tiên twist thuộc một trong các loại:
+  hidden_sacrifice, identity, system, protection, loop, memory, rescue, transfer.
+- Tiêu đề 3-5 từ, là danh từ/cụm danh từ cụ thể; KHÔNG bắt đầu bằng "Luật",
+  KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
+- Hình ảnh 3D toon: mỗi scene chọn setting/shot/camera/prop/expression/pose
+  trong đúng danh sách; thêm "other" nếu two_shot.
 - Không bạo lực máu me, không tục tĩu, không chính trị, an toàn 13+.
-- Không dùng lại các tiêu đề đã có: {used}
-- Chủ đề gợi ý cho tập này: {theme}
-- Tạo bất ngờ, có thể hơi phi lý nhưng phải có logic cảm xúc.
+- Tránh trùng ý tưởng với các tập gần đây:
+{recent}
+- Không dùng lại tiêu đề: {used}
+- Hướng ý tưởng cho tập này (chỉ là gợi ý, đừng bám máy móc): {theme}
+- Có thể phi lý nhưng phải có logic cảm xúc; ưu tiên chi tiết đời thường.
 
 Trả JSON đúng schema. Không thêm chữ ngoài JSON.
 """
 
 
-THEMES = [
-    "nói dối và cái mũi dài",
-    "luật ai khen nhiều được quà",
-    "luật ai đến muộn phải hát",
-    "luật ai dùng điện thoại nhiều bị mất tiếng",
-    "luật ai ăn nhanh nhất được về sớm",
-    "luật ai khóc to nhất được thương",
-    "luật ai mặc đẹp nhất không được vào chợ",
-    "luật ai nói tiếng Anh giỏi được miễn bài",
-    "luật ai ngủ muộn bị đổi giờ",
-    "luật ai cho tiền người khác sẽ giàu hơn",
-    "luật ai giúp người lạ bị phạt",
-    "luật ai cười nhiều bị coi là khóc",
-    "luật ai thông minh phải giả ngu",
-    "luật ai thấp nhất được ngồi bàn đầu",
-    "luật ai nói thật bị mất quà",
-    "luật ai xin lỗi trước là người thắng",
+THEME_FAMILIES = [
+    "một thứ trên cơ thể bị đem ra đổi",
+    "tên hoặc ký ức bị mua bán",
+    "thời gian bị đánh cắp",
+    "một vật thể tưởng vô hại",
+    "một tổ chức biến luật thành dịch vụ",
+    "người thân che giấu cái giá",
+    "đứa trẻ phát hiện sự thật của người lớn",
+    "cả thị trấn cùng tiếp tay",
+    "một nghề mới sinh ra từ luật",
+    "giá trị bị đảo ngược",
+    "một lời hứa bị hiểu sai",
+    "thứ bị cấm lại là thứ duy nhất cứu người",
+    "người hùng hoá ra là người gây ra luật",
+    "một món quà có điều kiện",
+    "nơi chốn biết nhiều hơn con người",
+    "một đêm thay đổi tất cả",
+    "người chết vẫn còn một việc chưa xong",
+    "sự thật bị giấu trong một vật nhỏ",
+    "một cuộc thi có luật kỳ quặc",
+    "người yếu thế dùng luật để phản kháng",
 ]
 
 
@@ -204,101 +227,68 @@ def _fallback_world() -> dict:
 
 
 def _fallback_episode() -> dict:
-    """Episode mẫu để test renderer khi không có GEMINI key."""
+    """Episode mẫu 75 giây để test renderer khi không có GEMINI key."""
+
+    def scene(setting, shot, speaker, other, expression, pose, prop, caption, narration, duration=5.2):
+        return {
+            "setting": setting, "shot": shot, "camera": "static",
+            "speaker": speaker, "other": other, "expression": expression, "pose": pose,
+            "action": narration, "dialogue": "", "caption": caption,
+            "sfx": "none", "prop": prop, "narration": narration, "duration": duration,
+        }
+
     scenes = [
-        {
-            "setting": "town_street", "shot": "wide", "camera": "zoom_in",
-            "speaker": "Mít", "expression": "neutral", "pose": "idle",
-            "action": "Mít đi học ngang biển thị trấn Bún.",
-            "dialogue": "", "caption": "THỊ TRẤN BÚN",
-            "sfx": "whoosh", "prop": "sign",
-            "narration": "Ở thị trấn Bún, nói dối là mũi dài ra.",
-            "duration": 4.5,
-        },
-        {
-            "setting": "school", "shot": "two_shot", "camera": "pan_right",
-            "speaker": "Hùng", "expression": "smug", "pose": "point",
-            "action": "Hùng khoe mũi thẳng với cả lớp.",
-            "dialogue": "Mũi tôi thẳng nhất trường!",
-            "caption": "MŨI THẲNG NHẤT",
-            "sfx": "laugh", "prop": "mirror",
-            "narration": "Hùng khoe mũi thẳng nhất trường, còn tôi thì mũi tẹt từ bé.",
-            "duration": 5.0,
-        },
-        {
-            "setting": "classroom", "shot": "close", "camera": "static",
-            "speaker": "Mít", "expression": "confused", "pose": "shrug",
-            "action": "Mít nhìn gương, chạm vào mũi.",
-            "dialogue": "", "caption": "MŨI TẸT",
-            "sfx": "pop", "prop": "mirror",
-            "narration": "Tôi ghét cái mũi tẹt của mình, nên quyết định nói dối một lần.",
-            "duration": 4.0,
-        },
-        {
-            "setting": "market", "shot": "medium", "camera": "zoom_in",
-            "speaker": "Mít", "expression": "smug", "pose": "hold",
-            "action": "Mít khoe với Tí là mình biết bay.",
-            "dialogue": "Tớ biết bay thật mà!",
-            "caption": "TỚ BIẾT BAY",
-            "sfx": "ding", "prop": "none",
-            "narration": "Tôi bảo với Tí rằng tôi biết bay. Mũi tôi dài ra một đốt ngay lập tức.",
-            "duration": 4.5,
-        },
-        {
-            "setting": "market", "shot": "close", "camera": "shake",
-            "speaker": "Tí", "expression": "shock", "pose": "point",
-            "action": "Tí chỉ vào mũi Mít đang dài ra.",
-            "dialogue": "Mũi cậu dài kìa!",
-            "caption": "MŨI DÀI RA",
-            "sfx": "gasp", "prop": "none",
-            "narration": "Tí hét lên. Mũi tôi dài ra, vướng vào cái biển tạp hoá.",
-            "duration": 4.5,
-        },
-        {
-            "setting": "shop", "shot": "wide", "camera": "pan_left",
-            "speaker": "Bà Tư", "expression": "smug", "pose": "point",
-            "action": "Bà Tư nhìn Mít bị mũi mắc vào cửa.",
-            "dialogue": "Nói thật đi cháu.",
-            "caption": "NÓI THẬT ĐI",
-            "sfx": "boom", "prop": "sign",
-            "narration": "Bà Tư bảo: nói thật đi. Tôi đành thú nhận mình chẳng biết bay.",
-            "duration": 5.0,
-        },
-        {
-            "setting": "shop", "shot": "close", "camera": "zoom_out",
-            "speaker": "Mít", "expression": "cry", "pose": "facepalm",
-            "action": "Mũi Mít co lại, nước mắt chảy.",
-            "dialogue": "Tớ xin lỗi...",
-            "caption": "MŨI CO LẠI",
-            "sfx": "pop", "prop": "none",
-            "narration": "Mũi tôi co lại. Tí cười, nhưng lần này tôi thấy nhẹ cả người.",
-            "duration": 4.5,
-        },
-        {
-            "setting": "town_street", "shot": "medium", "camera": "static",
-            "speaker": "Mít", "expression": "happy", "pose": "idle",
-            "action": "Mít và Tí đi bộ về nhà, hoàng hôn.",
-            "dialogue": "Mũi tẹt cũng được, miễn là thật.",
-            "caption": "MIỄN LÀ THẬT",
-            "sfx": "ding", "prop": "none",
-            "narration": "Hóa ra mũi tẹt cũng được, miễn là mình không phải nói dối.",
-            "duration": 5.0,
-        },
+        scene("town_street", "wide", "Ly", "Bà Bảy", "neutral", "idle", "clock",
+              "ĐỒNG HỒ TÊN", "Ở thị trấn Bún, mỗi người có một chiếc đồng hồ đếm số lần được gọi tên. Kim về 0 thì họ quên mất mình là ai."),
+        scene("house", "close", "Ly", "", "scared", "hold", "clock",
+              "BA NGÀY", "Đồng hồ của bà Bảy chỉ còn đúng ba ngày. Bà vẫn cười, bảo bà già rồi, quên cũng được."),
+        scene("shop", "medium", "Ông Chín", "Ly", "smug", "point", "money",
+              "TIỆM THỜI GIAN", "Ông Chín mở tiệm cầm đồ thời gian. Ai muốn thêm một năm, chỉ cần bán một ký ức."),
+        scene("shop", "close", "Ly", "", "thinking", "hold", "money",
+              "BÁN KÝ ỨC", "Tôi đem ký ức đầu tiên ra đổi: ngày bà dạy tôi đi xe đạp. Ông Chín trả tôi một tháng."),
+        scene("school", "two_shot", "Na", "Ly", "happy", "point", "none",
+              "GỌI TÊN", "Na bảo muốn giữ tên thì phải có người gọi mỗi ngày. Tôi nhờ Na gọi tên bà Bảy thật to."),
+        scene("town_street", "medium", "Ly", "Na", "neutral", "run", "sign",
+              "MỖI NGƯỜI MỘT TÊN", "Cả thị trấn gọi tên nhau như gọi đò."),
+        scene("house", "close", "Bà Bảy", "Ly", "confused", "idle", "clock",
+              "BÀ QUÊN", "Sáng hôm sau, bà hỏi tôi là ai. Đồng hồ của bà vẫn chạy, nhưng kim tên đã quay ngược."),
+        scene("shop", "close", "Ly", "", "cry", "hold", "money",
+              "MẤT TUỔI THƠ", "Tôi bán tiếp ký ức thứ hai, rồi thứ ba. Tôi quên Na, quên cả bánh bà làm."),
+        scene("town_street", "wide", "Bà Bảy", "Ly", "tired", "run", "clock",
+              "BÀ VẪN NHỚ", "Bà chạy ra giữa phố, gọi đúng tên tôi dù đồng hồ đã về 0."),
+        scene("house", "close", "Bà Bảy", "Ly", "sad", "hold", "clock",
+              "BÀ CẦN CON", "Tôi định bán nốt ký ức cuối cùng. Bà giữ tay tôi lại: Bà không cần thêm thời gian, bà cần con gọi bà."),
+        scene("town_street", "close", "Ly", "", "cry", "idle", "none",
+              "BÀ BẢY", "Tôi gọi: Bà Bảy ơi. Chiếc đồng hồ trên tay bà kêu một tiếng, rồi kim dừng hẳn."),
+        scene("house", "two_shot", "Ly", "Bà Bảy", "happy", "hold", "clock",
+              "KIM DỪNG", "Bà vẫn quên ngày tháng, quên tên mình. Nhưng mỗi sáng, bà vẫn mở cửa khi nghe tôi gọi."),
+        scene("town_street", "wide", "Ly", "Bà Bảy", "happy", "idle", "none",
+              "TÊN CỦA BÀ", "Ông Chín dẹp tiệm. Cả thị trấn tập gọi tên nhau. Còn tôi, tôi gọi bà mỗi ngày."),
+        scene("house", "close", "Ly", "", "happy", "idle", "clock",
+              "BÀ VẪN ĐỢI", "Bà bảo bà giỏi nhớ tên con hơn nhớ tuổi mình. Tôi tin bà."),
     ]
     return {
-        "title": "Luật Nói Dối Ở Thị Trấn Bún",
-        "hook": "Ở thị trấn này, nói dối là mũi dài ra.",
-        "rule": "Ai nói dối thì mũi dài thêm một đốt.",
-        "logline": "Mít nói dối để khoe mình biết bay và bị mũi dài mắc vào cửa hàng.",
-        "characters": ["Mít", "Tí", "Hùng", "Bà Tư"],
+        "title": "Chiếc Đồng Hồ Của Bà",
+        "hook": "Ở thị trấn này, ai bị quên tên quá lâu sẽ quên luôn mình là ai.",
+        "rule": "Mỗi người có một chiếc đồng hồ đếm số lần được gọi tên; kim về 0 thì họ quên mất bản thân.",
+        "cost": "Bán một ký ức để mua thêm thời gian.",
+        "loophole": "Một người có thể giữ tên người khác bằng cách gọi tên họ mỗi ngày.",
+        "protagonist": "Ly, 12 tuổi, hay quên, sống với bà Bảy.",
+        "characters": ["Ly", "Bà Bảy", "Ông Chín", "Na"],
+        "relationship": "bà cháu",
+        "institution": "tiệm cầm đồ thời gian của ông Chín",
+        "emotional_target": "Bà Bảy",
+        "twist_type": "hidden_sacrifice",
+        "logline": "Ly bán ký ức để mua thời gian cho bà, rồi phát hiện bà chỉ cần được gọi tên.",
         "scenes": scenes,
-        "twist": "Mít thắng nhờ thú nhận sự thật, không phải nhờ mũi đẹp.",
-        "moral": "Mũi tẹt cũng được, miễn là thật.",
-        "thumbnail_text": "NÓI DỐI MŨI DÀI",
-        "description": "Ở thị trấn Bún, ai nói dối thì mũi dài thêm một đốt. Mít thử nói dối một lần và học được bài học nhớ đời. #shorts #hoathinh #truyenhinh #vietnam",
-        "tags": ["hoathinh", "truyenhinh", "vietnam", "shorts", "baihoc", "treem"],
+        "twist": "Bà Bảy đã quên mình từ lâu, nhưng vẫn nhớ tên Ly vì Ly gọi bà mỗi ngày.",
+        "ending_line": "Bà bảo bà giỏi nhớ tên con hơn nhớ tuổi mình.",
+        "moral": "",
+        "thumbnail_text": "ĐỒNG HỒ CỦA BÀ",
+        "description": "Ở thị trấn Bún, mỗi người có một chiếc đồng hồ đếm số lần được gọi tên. Ly bán ký ức để mua thời gian cho bà. #shorts #hoathinh #truyenhinh #vietnam",
+        "tags": ["hoathinh", "truyenhinh", "vietnam", "shorts", "giadinh", "bi"],
         "voiceover": " ".join(s["narration"] for s in scenes),
-        "question": "Nếu nói dối mà mũi dài ra, bạn có dám nói thật không?",
+        "question": "Nếu quên tên một người, bạn có còn nhớ họ là ai?",
         "world": _fallback_world(),
     }
 
@@ -433,26 +423,46 @@ def _generate_world(episode: dict) -> dict:
 
 def _normalize(data: dict) -> dict:
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
-    if len(scenes) < 6:
+    if len(scenes) < 8:
         return _fallback_episode()
-    scenes = scenes[:12]
+    scenes = scenes[:20]
     for s in scenes:
         s["narration"] = (s.get("narration") or s.get("dialogue") or s.get("caption") or "").strip()
         s["caption"] = " ".join(str(s.get("caption") or "").split())[:60]
         s["setting"] = str(s.get("setting") or "town_street").strip().lower()
         s["shot"] = str(s.get("shot") or "medium").strip().lower()
         s["camera"] = str(s.get("camera") or "static").strip().lower()
+        s["speaker"] = str(s.get("speaker") or "").strip()
+        s["other"] = str(s.get("other") or "").strip()
         s["expression"] = str(s.get("expression") or "neutral").strip().lower()
         s["pose"] = str(s.get("pose") or "idle").strip().lower()
         s["sfx"] = str(s.get("sfx") or "none").strip().lower()
         s["prop"] = str(s.get("prop") or "none").strip().lower()
         try:
-            s["duration"] = max(2.5, min(float(s.get("duration") or 4.0), 7.0))
+            s["duration"] = max(3.0, min(float(s.get("duration") or 4.8), 6.5))
         except (TypeError, ValueError):
-            s["duration"] = 4.0
+            s["duration"] = 4.8
     data["scenes"] = scenes
     if not (data.get("voiceover") or "").strip():
         data["voiceover"] = " ".join(s["narration"] for s in scenes)
+
+    characters = [str(c).strip() for c in (data.get("characters") or []) if str(c).strip()]
+    if not characters:
+        characters = list(dict.fromkeys(
+            s["speaker"] for s in scenes if s.get("speaker")
+        ))
+    data["characters"] = characters or ["Nhân vật chính"]
+
+    data["protagonist"] = str(data.get("protagonist") or data["characters"][0]).strip()
+    data["relationship"] = str(data.get("relationship") or "gia đình").strip()
+    data["institution"] = str(data.get("institution") or "một tổ chức trong thị trấn").strip()
+    data["emotional_target"] = str(data.get("emotional_target") or data["relationship"]).strip()
+    data["cost"] = str(data.get("cost") or "mất một thứ không thể lấy lại").strip()
+    data["loophole"] = str(data.get("loophole") or "một kẽ hở tưởng vô hại").strip()
+    data["twist_type"] = str(data.get("twist_type") or "hidden_sacrifice").strip().lower()
+    data["ending_line"] = str(data.get("ending_line") or "").strip()
+    data["moral"] = str(data.get("moral") or "").strip()
+
     data["title"] = " ".join(str(data.get("title") or "Tập mới").split())[:70]
     data["thumbnail_text"] = " ".join(str(data.get("thumbnail_text") or data["title"]).split())[:40]
     data["description"] = str(data.get("description") or data.get("logline") or "").strip()
@@ -461,8 +471,10 @@ def _normalize(data: dict) -> dict:
         if t not in tags:
             tags.append(t)
     data["tags"] = tags[:12]
-    data["characters"] = data.get("characters") or ["Mít", "Tí", "Hùng", "Bà Tư"]
-    data["question"] = str(data.get("question") or data.get("moral") or "").strip()
+    data["question"] = str(
+        data.get("question")
+        or "Nếu bạn ở trong hoàn cảnh này, bạn sẽ chọn gì?"
+    ).strip()
     data["kind"] = "story"
     data["series"] = config.STORY_SERIES
     data["beats"] = [s["caption"] for s in scenes if s["caption"]]
@@ -470,18 +482,49 @@ def _normalize(data: dict) -> dict:
     return data
 
 
+def _recent_story_ideas(limit: int = 8) -> str:
+    lines = []
+    for rec in state.load():
+        if rec.get("kind") != "story":
+            continue
+        idea = rec.get("idea") or {}
+        title = str(idea.get("title") or rec.get("title") or "").strip()
+        if not title:
+            continue
+        rule = str(idea.get("rule") or "").strip()
+        twist = str(idea.get("twist") or "").strip()
+        line = f"- {title}"
+        if rule:
+            line += f" | luật: {rule[:100]}"
+        if twist:
+            line += f" | twist: {twist[:80]}"
+        lines.append(line)
+        if len(lines) >= limit:
+            break
+    return "\n".join(lines) or "- chưa có tập story nào"
+
+
+def _pick_theme() -> str:
+    recent = _recent_story_ideas(10).lower()
+    fresh = [t for t in THEME_FAMILIES if t.lower() not in recent]
+    return random.choice(fresh or THEME_FAMILIES)
+
+
 def next_episode() -> dict:
     used = ", ".join(sorted(state.used_titles())) or "chưa có"
-    theme = THEMES[len(state.load()) % len(THEMES)]
+    recent = _recent_story_ideas(8)
+    theme = _pick_theme()
     prompt = EPISODE_PROMPT.format(
         bible=SERIES_BIBLE,
         used=used,
         theme=theme,
+        recent=recent,
+        target=max(60, int(config.STORY_TARGET_SEC)),
     )
     try:
         client = GeminiClient()
         ep = client.generate_structured(
-            prompt, EpisodeModel, thinking_level="high", max_output_tokens=8192
+            prompt, EpisodeModel, thinking_level="high", max_output_tokens=12000
         )
         data = ep.model_dump() if hasattr(ep, "model_dump") else dict(ep)
         data = _normalize(data)

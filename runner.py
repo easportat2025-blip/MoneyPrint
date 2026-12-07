@@ -366,6 +366,11 @@ def run_one(kind: str = "short") -> dict:
             f"{final.stat().st_size} bytes",
         )
 
+        if config.SKIP_UPLOAD:
+            state.update(rec_id, status="rendered", video_path=str(final))
+            state.stage(rec_id, "upload", False, "SKIP_UPLOAD=1: giu video local")
+            return state.get(rec_id) or rec
+
         state.update(rec_id, status="uploading")
         tags = idea.get("tags") or (
             ["hoathinh", "truyenhinh", "vietnam", "shorts"]

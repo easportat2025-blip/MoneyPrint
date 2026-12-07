@@ -824,6 +824,7 @@ function buildSet(setting) {
 function normName(name) {
   const n = String(name || '').toLowerCase().normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, ' ').trim();
+  if (CAST[n]) return n;
   if (n.includes('ba tu')) return 'batu';
   if (n.includes('co hanh') || n === 'co') return 'co';
   if (n.includes('hung')) return 'hung';

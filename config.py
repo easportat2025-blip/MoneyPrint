@@ -20,6 +20,11 @@ def env(key: str, default: str = "") -> str:
     return v if v else default
 
 
+def env_bool(key: str, default: bool = False) -> bool:
+    v = env(key, "1" if default else "0").lower()
+    return v in {"1", "true", "yes", "on"}
+
+
 GEMINI_KEYS = [k for k in (env("GEMINI_KEY_A"), env("GEMINI_KEY_B")) if k]
 GEMINI_MODEL = env("GEMINI_MODEL", "gemini-4-hydrogen")
 GEMINI_MODEL_FALLBACK = env("GEMINI_MODEL_FALLBACK", "gemini-3.5-flash")
@@ -167,7 +172,8 @@ LONG_TARGET_SEC = int(env("LONG_TARGET_SEC", "420"))
 # Không dùng tên/cốt truyện của kênh tham khảo; chỉ học nhịp kể + twist.
 STORY_MODE = env("STORY_MODE", "0") == "1"
 STORY_SERIES = env("STORY_SERIES", "Ở thị trấn Bún...")
-STORY_TARGET_SEC = int(env("STORY_TARGET_SEC", "50"))
+STORY_TARGET_SEC = int(env("STORY_TARGET_SEC", "75"))
+SKIP_UPLOAD = env_bool("SKIP_UPLOAD", False)
 TOON_FPS = int(env("TOON_FPS", "30"))
 TOON_W = int(env("TOON_W", "1080"))
 TOON_H = int(env("TOON_H", "1920"))

@@ -6,6 +6,9 @@ on:
       count:
         description: How many shorts
         default: "1"
+      skip_upload:
+        description: Render only, do not upload
+        default: "true"
 
 permissions:
   contents: write
@@ -77,7 +80,8 @@ jobs:
           VISUAL_STYLE: toon3d
           STORY_MODE: "1"
           STORY_SERIES: ${{ vars.STORY_SERIES || 'Ở thị trấn Bún...' }}
-          STORY_TARGET_SEC: ${{ vars.STORY_TARGET_SEC || '50' }}
+          STORY_TARGET_SEC: ${{ vars.STORY_TARGET_SEC || '75' }}
+          SKIP_UPLOAD: ${{ github.event.inputs.skip_upload || 'true' }}
           TOON_3D: "1"
           TOON_3D_STRICT: "1"
           TOON_FPS: ${{ vars.TOON_FPS || '30' }}
@@ -92,6 +96,15 @@ jobs:
             python main.py story || failed=1
           done
           exit $failed
+
+      - name: Upload preview artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: story-preview
+          path: output/**
+          if-no-files-found: warn
+          retention-days: 3
 
       - name: Push state to logs branch
         if: always()
