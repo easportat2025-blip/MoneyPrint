@@ -1,5 +1,593 @@
 [
   {
+    "id": "0d66c223fb",
+    "kind": "story",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Đi Muộn Một Giây Thành Ca Sĩ",
+    "idea": {
+      "title": "Đi Muộn Một Giây Thành Ca Sĩ",
+      "hook": "Ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay.",
+      "rule": "Ai đến muộn ở bất kỳ đâu trong thị trấn đều phải đứng hát trọn một bài ngay tại chỗ.",
+      "logline": "Mít nói ngọng bị bắt hát phạt vì đi học trễ, cậu định hát nhép gian lận nhưng thất bại và bất ngờ toả sáng nhờ chính giọng thật của mình.",
+      "characters": [
+        "Mít",
+        "Tí",
+        "Hùng",
+        "Bà Tư",
+        "Cô giáo Hạnh"
+      ],
+      "scenes": [
+        {
+          "setting": "town_street",
+          "shot": "wide",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "run",
+          "action": "Mít đầu to chạy hớt hải trên con đường khối 3D đầy màu sắc, tay ôm đồng hồ báo thức khổng lồ kêu inh ỏi.",
+          "dialogue": "",
+          "caption": "Trễ 1 giây = Ca sĩ!",
+          "sfx": "boom",
+          "prop": "clock",
+          "narration": "Ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay. Luật mới bắt ai đến muộn phải hát trọn một bài tại chỗ.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "medium",
+          "camera": "pan_right",
+          "speaker": "Bà Tư",
+          "expression": "happy",
+          "pose": "hold",
+          "action": "Bà Tư đứng trước tiệm tạp hoá 3D, ôm ổ bánh mì giơ lên như micro hát say sưa trong khi Mít nhặt đồ rơi giúp bà.",
+          "dialogue": "Ối giời ơi, trễ nửa phút cũng phải ngân một câu!",
+          "caption": "Bà Tư trễ nửa phút",
+          "sfx": "ding",
+          "prop": "banh_mi",
+          "narration": "Sáng nay Bà Tư mở tiệm trễ nửa phút, phải ôm ổ bánh mì hát vang xóm. Tôi dừng phụ bà nên tới cổng trường trễ hai giây.",
+          "duration": 5.0
+        },
+        {
+          "setting": "school",
+          "shot": "medium",
+          "camera": "shake",
+          "speaker": "Hùng",
+          "expression": "smug",
+          "pose": "point",
+          "action": "Hùng to con đứng khoanh tay ở cổng trường, chỉ thẳng vào mặt đồng hồ rồi chỉ vào Mít đang thở dốc.",
+          "dialogue": "Hát đi Mít ngọng, trễ hai giây rồi kìa!",
+          "caption": "Hùng gác cổng bắt lỗi",
+          "sfx": "laugh",
+          "prop": "clock",
+          "narration": "Hùng gác cổng cười khoái chí bắt tôi hát phạt.",
+          "duration": 5.0
+        },
+        {
+          "setting": "school",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "scared",
+          "pose": "facepalm",
+          "action": "Cận cảnh khuôn mặt tròn 3D của Mít tái mét, hai tay ôm mặt tưởng tượng cảnh cả trường cười ồ.",
+          "dialogue": "Nàm sao giờ, hát nên thì quê chết!",
+          "caption": "Nỗi sợ nói ngọng",
+          "sfx": "gasp",
+          "prop": "none",
+          "narration": "Khổ nỗi tôi ngọng chữ L thành N, hát lên thì quê chết.",
+          "duration": 4.0
+        },
+        {
+          "setting": "school",
+          "shot": "two_shot",
+          "camera": "static",
+          "speaker": "Tí",
+          "expression": "thinking",
+          "pose": "hold",
+          "action": "Tí lén nấp sau lưng Mít, giơ chiếc điện thoại phát nhạc thật to trong khi Mít há miệng nhép theo.",
+          "dialogue": "Cứ nhép đi Mít, tao bật nhạc hộ cho!",
+          "caption": "Mưu kế hát nhép",
+          "sfx": "pop",
+          "prop": "phone",
+          "narration": "Tôi rủ Tí bật điện thoại hát nhép cho qua.",
+          "duration": 5.0
+        },
+        {
+          "setting": "school",
+          "shot": "medium",
+          "camera": "shake",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "facepalm",
+          "action": "Điện thoại trên tay Tí bỗng bốc khói xịt rồi tắt ngúm, chỉ còn giọng Mít vang lên giữa sân trường im phăng phắc.",
+          "dialogue": "Nên nà nên... ủa sao tắt nhạc rồi?",
+          "caption": "Loa tắt, lộ nguyên hình!",
+          "sfx": "none",
+          "prop": "phone",
+          "narration": "Nào ngờ loa tắt ngúm, lộ nguyên giọng ngọng của tôi.",
+          "duration": 5.0
+        },
+        {
+          "setting": "school",
+          "shot": "close",
+          "camera": "zoom_out",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "celebrate",
+          "action": "Mít nhắm mắt hít sâu rồi vung tay hát hết mình bằng chất giọng ngọng đặc trưng, xung quanh hiện lên các nốt nhạc 3D nhảy múa.",
+          "dialogue": "Nung ninh nà nên nuôn!",
+          "caption": "Liều hát giọng thật",
+          "sfx": "ding",
+          "prop": "none",
+          "narration": "Hết đường lui, tôi liều hát thẳng bằng giọng thật.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "wide",
+          "camera": "pan_left",
+          "speaker": "Cô giáo Hạnh",
+          "expression": "happy",
+          "pose": "celebrate",
+          "action": "Cô giáo Hạnh và cả lớp học 3D đứng dậy vỗ tay rào rào, nhún nhảy theo nhịp bài hát ngọng vui nhộn của Mít.",
+          "dialogue": "Giai điệu bắt tai quá, cả lớp vỗ tay khen bạn Mít nào!",
+          "caption": "Cả lớp mê tít!",
+          "sfx": "laugh",
+          "prop": "book",
+          "narration": "Ai dè kiểu ngọng lại bắt tai lạ thường, khiến cô Hạnh và cả lớp vỗ tay rào rào.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "medium",
+          "camera": "zoom_in",
+          "speaker": "Hùng",
+          "expression": "cry",
+          "pose": "shrug",
+          "action": "Hùng chạy vào lớp muộn với chiếc điện thoại trên tay, bị cô Hạnh chỉ lên bục giảng bắt hát lại bài vừa rồi.",
+          "dialogue": "Nung ninh... em không hát ngọng được cô ơi!",
+          "caption": "Quả báo tới trễ",
+          "sfx": "laugh",
+          "prop": "phone",
+          "narration": "Hùng mải quay clip nên vào muộn, bị cô bắt hát lại đúng giọng ngọng của tôi.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "close",
+          "camera": "zoom_out",
+          "speaker": "Mít",
+          "expression": "smug",
+          "pose": "idle",
+          "action": "Mít nháy mắt tự tin nhìn thẳng vào ống kính trên con phố thị trấn Bún, phía sau đồng hồ lớn lại reo vang.",
+          "dialogue": "",
+          "caption": "Đừng giấu khuyết điểm!",
+          "sfx": "whoosh",
+          "prop": "clock",
+          "narration": "Khuyết điểm chỉ đáng sợ khi bạn cố giấu, còn ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay.",
+          "duration": 4.0
+        }
+      ],
+      "twist": "Giọng hát ngọng của Mít vô tình tạo nên nhịp điệu vui tai khiến cả lớp vỗ tay, còn Hùng vì mải quay clip trêu Mít nên vào lớp muộn và bị cô Hạnh bắt hát lại đúng giọng ngọng đó.",
+      "moral": "Khuyết điểm chỉ đáng sợ khi bạn cố giấu nó đi.",
+      "thumbnail_text": "ĐI MUỘN PHẢI HÁT!",
+      "description": "Ở thị trấn Bún, đi học trễ một giây thôi là phải đứng hát trước toàn trường! Xem ngay cách cậu bé Mít nói ngọng biến sự cố thành màn trình diễn đỉnh cao nhé. #OThiTranBun #HoatHinh3D #ShortsVietNam",
+      "tags": [
+        "Ở thị trấn Bún",
+        "hoạt hình 3D",
+        "shorts hài",
+        "câu chuyện học đường",
+        "Mít nói ngọng",
+        "luật kỳ quặc",
+        "bài học cuộc sống",
+        "shorts",
+        "hoathinh",
+        "truyenhinh",
+        "vietnam"
+      ],
+      "voiceover": "Ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay. Luật mới bắt ai đến muộn phải hát trọn một bài tại chỗ. Sáng nay Bà Tư mở tiệm trễ nửa phút, phải ôm ổ bánh mì hát vang xóm. Tôi dừng phụ bà nên tới cổng trường trễ hai giây. Hùng gác cổng cười khoái chí bắt tôi hát phạt. Khổ nỗi tôi ngọng chữ L thành N, hát lên thì quê chết. Tôi rủ Tí bật điện thoại hát nhép cho qua. Nào ngờ loa tắt ngúm, lộ nguyên giọng ngọng của tôi. Hết đường lui, tôi liều hát thẳng bằng giọng thật. Ai dè kiểu ngọng lại bắt tai lạ thường, khiến cô Hạnh và cả lớp vỗ tay rào rào. Hùng mải quay clip nên vào muộn, bị cô bắt hát lại đúng giọng ngọng của tôi. Khuyết điểm chỉ đáng sợ khi bạn cố giấu, còn ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay.",
+      "question": "Nếu thị trấn của bạn có luật đi muộn phải hát, bạn sẽ chọn hát bài gì để thoát nạn?",
+      "kind": "story",
+      "series": "Ở thị trấn Bún...",
+      "beats": [
+        "Trễ 1 giây = Ca sĩ!",
+        "Bà Tư trễ nửa phút",
+        "Hùng gác cổng bắt lỗi",
+        "Nỗi sợ nói ngọng",
+        "Mưu kế hát nhép",
+        "Loa tắt, lộ nguyên hình!",
+        "Liều hát giọng thật",
+        "Cả lớp mê tít!",
+        "Quả báo tới trễ",
+        "Đừng giấu khuyết điểm!"
+      ],
+      "world": {
+        "name": "Sân Trường Thị Trấn Bún",
+        "description": "Sân trường rộn ràng buổi sáng nơi ai đến muộn đều phải đứng hát giữa sân.",
+        "sky_color": "#87ceeb",
+        "ground_color": "#d9c39e",
+        "time_of_day": "day",
+        "weather": "clear",
+        "road": true,
+        "buildings": [
+          {
+            "x": -3.5,
+            "z": -7.5,
+            "width": 4.2,
+            "height": 5.5,
+            "depth": 2.5,
+            "color": "#fff2cc",
+            "roof": "#c0504d"
+          },
+          {
+            "x": 2.2,
+            "z": -8.2,
+            "width": 3.5,
+            "height": 4.2,
+            "depth": 2.2,
+            "color": "#fde9d9",
+            "roof": "#d99694"
+          },
+          {
+            "x": 4.6,
+            "z": -6.5,
+            "width": 2.4,
+            "height": 3.5,
+            "depth": 2.0,
+            "color": "#ebf1de",
+            "roof": "#77933c"
+          }
+        ],
+        "props": [
+          {
+            "asset": "flag",
+            "x": -2.2,
+            "z": -5.2,
+            "scale": 1.3,
+            "color": "#da251d",
+            "rotation": 0.0
+          },
+          {
+            "asset": "tree",
+            "x": -3.1,
+            "z": -3.8,
+            "scale": 1.4,
+            "color": "#4f81bd",
+            "rotation": 25.0
+          },
+          {
+            "asset": "tree",
+            "x": 3.0,
+            "z": -4.2,
+            "scale": 1.3,
+            "color": "#77933c",
+            "rotation": -40.0
+          },
+          {
+            "asset": "bench",
+            "x": -2.5,
+            "z": -1.8,
+            "scale": 1.0,
+            "color": "#984807",
+            "rotation": 90.0
+          },
+          {
+            "asset": "bench",
+            "x": 2.6,
+            "z": -1.5,
+            "scale": 1.0,
+            "color": "#984807",
+            "rotation": -90.0
+          },
+          {
+            "asset": "sign",
+            "x": -2.3,
+            "z": 1.8,
+            "scale": 1.1,
+            "color": "#f79646",
+            "rotation": 15.0
+          },
+          {
+            "asset": "bike",
+            "x": 2.4,
+            "z": 1.6,
+            "scale": 1.0,
+            "color": "#4bacc6",
+            "rotation": -30.0
+          },
+          {
+            "asset": "flower",
+            "x": -2.9,
+            "z": 0.4,
+            "scale": 0.8,
+            "color": "#ff6699",
+            "rotation": 0.0
+          },
+          {
+            "asset": "flower",
+            "x": 2.9,
+            "z": 0.2,
+            "scale": 0.9,
+            "color": "#ffcc00",
+            "rotation": 45.0
+          },
+          {
+            "asset": "lamp",
+            "x": -3.2,
+            "z": -6.0,
+            "scale": 1.2,
+            "color": "#333333",
+            "rotation": 0.0
+          },
+          {
+            "asset": "fence",
+            "x": 1.8,
+            "z": -5.8,
+            "scale": 1.0,
+            "color": "#ffffff",
+            "rotation": 0.0
+          },
+          {
+            "asset": "bush",
+            "x": -2.8,
+            "z": 2.6,
+            "scale": 1.1,
+            "color": "#548235",
+            "rotation": 10.0
+          }
+        ],
+        "palette": [
+          "#8fd3ff",
+          "#7ccf78",
+          "#f0b35a",
+          "#e38f93",
+          "#7a4b2a"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "setting": "town_street",
+        "shot": "wide",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "run",
+        "action": "Mít đầu to chạy hớt hải trên con đường khối 3D đầy màu sắc, tay ôm đồng hồ báo thức khổng lồ kêu inh ỏi.",
+        "dialogue": "",
+        "caption": "Trễ 1 giây = Ca sĩ!",
+        "sfx": "boom",
+        "prop": "clock",
+        "narration": "Ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay. Luật mới bắt ai đến muộn phải hát trọn một bài tại chỗ.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "medium",
+        "camera": "pan_right",
+        "speaker": "Bà Tư",
+        "expression": "happy",
+        "pose": "hold",
+        "action": "Bà Tư đứng trước tiệm tạp hoá 3D, ôm ổ bánh mì giơ lên như micro hát say sưa trong khi Mít nhặt đồ rơi giúp bà.",
+        "dialogue": "Ối giời ơi, trễ nửa phút cũng phải ngân một câu!",
+        "caption": "Bà Tư trễ nửa phút",
+        "sfx": "ding",
+        "prop": "banh_mi",
+        "narration": "Sáng nay Bà Tư mở tiệm trễ nửa phút, phải ôm ổ bánh mì hát vang xóm. Tôi dừng phụ bà nên tới cổng trường trễ hai giây.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "medium",
+        "camera": "shake",
+        "speaker": "Hùng",
+        "expression": "smug",
+        "pose": "point",
+        "action": "Hùng to con đứng khoanh tay ở cổng trường, chỉ thẳng vào mặt đồng hồ rồi chỉ vào Mít đang thở dốc.",
+        "dialogue": "Hát đi Mít ngọng, trễ hai giây rồi kìa!",
+        "caption": "Hùng gác cổng bắt lỗi",
+        "sfx": "laugh",
+        "prop": "clock",
+        "narration": "Hùng gác cổng cười khoái chí bắt tôi hát phạt.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "scared",
+        "pose": "facepalm",
+        "action": "Cận cảnh khuôn mặt tròn 3D của Mít tái mét, hai tay ôm mặt tưởng tượng cảnh cả trường cười ồ.",
+        "dialogue": "Nàm sao giờ, hát nên thì quê chết!",
+        "caption": "Nỗi sợ nói ngọng",
+        "sfx": "gasp",
+        "prop": "none",
+        "narration": "Khổ nỗi tôi ngọng chữ L thành N, hát lên thì quê chết.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "two_shot",
+        "camera": "static",
+        "speaker": "Tí",
+        "expression": "thinking",
+        "pose": "hold",
+        "action": "Tí lén nấp sau lưng Mít, giơ chiếc điện thoại phát nhạc thật to trong khi Mít há miệng nhép theo.",
+        "dialogue": "Cứ nhép đi Mít, tao bật nhạc hộ cho!",
+        "caption": "Mưu kế hát nhép",
+        "sfx": "pop",
+        "prop": "phone",
+        "narration": "Tôi rủ Tí bật điện thoại hát nhép cho qua.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "medium",
+        "camera": "shake",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "facepalm",
+        "action": "Điện thoại trên tay Tí bỗng bốc khói xịt rồi tắt ngúm, chỉ còn giọng Mít vang lên giữa sân trường im phăng phắc.",
+        "dialogue": "Nên nà nên... ủa sao tắt nhạc rồi?",
+        "caption": "Loa tắt, lộ nguyên hình!",
+        "sfx": "none",
+        "prop": "phone",
+        "narration": "Nào ngờ loa tắt ngúm, lộ nguyên giọng ngọng của tôi.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "close",
+        "camera": "zoom_out",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "celebrate",
+        "action": "Mít nhắm mắt hít sâu rồi vung tay hát hết mình bằng chất giọng ngọng đặc trưng, xung quanh hiện lên các nốt nhạc 3D nhảy múa.",
+        "dialogue": "Nung ninh nà nên nuôn!",
+        "caption": "Liều hát giọng thật",
+        "sfx": "ding",
+        "prop": "none",
+        "narration": "Hết đường lui, tôi liều hát thẳng bằng giọng thật.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "wide",
+        "camera": "pan_left",
+        "speaker": "Cô giáo Hạnh",
+        "expression": "happy",
+        "pose": "celebrate",
+        "action": "Cô giáo Hạnh và cả lớp học 3D đứng dậy vỗ tay rào rào, nhún nhảy theo nhịp bài hát ngọng vui nhộn của Mít.",
+        "dialogue": "Giai điệu bắt tai quá, cả lớp vỗ tay khen bạn Mít nào!",
+        "caption": "Cả lớp mê tít!",
+        "sfx": "laugh",
+        "prop": "book",
+        "narration": "Ai dè kiểu ngọng lại bắt tai lạ thường, khiến cô Hạnh và cả lớp vỗ tay rào rào.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "medium",
+        "camera": "zoom_in",
+        "speaker": "Hùng",
+        "expression": "cry",
+        "pose": "shrug",
+        "action": "Hùng chạy vào lớp muộn với chiếc điện thoại trên tay, bị cô Hạnh chỉ lên bục giảng bắt hát lại bài vừa rồi.",
+        "dialogue": "Nung ninh... em không hát ngọng được cô ơi!",
+        "caption": "Quả báo tới trễ",
+        "sfx": "laugh",
+        "prop": "phone",
+        "narration": "Hùng mải quay clip nên vào muộn, bị cô bắt hát lại đúng giọng ngọng của tôi.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "close",
+        "camera": "zoom_out",
+        "speaker": "Mít",
+        "expression": "smug",
+        "pose": "idle",
+        "action": "Mít nháy mắt tự tin nhìn thẳng vào ống kính trên con phố thị trấn Bún, phía sau đồng hồ lớn lại reo vang.",
+        "dialogue": "",
+        "caption": "Đừng giấu khuyết điểm!",
+        "sfx": "whoosh",
+        "prop": "clock",
+        "narration": "Khuyết điểm chỉ đáng sợ khi bạn cố giấu, còn ở thị trấn Bún, đi trễ một giây là thành ca sĩ ngay.",
+        "duration": 4.0,
+        "search": ""
+      }
+    ],
+    "error": "",
+    "youtube_id": "INLN-hRde-o",
+    "youtube_url": "https://www.youtube.com/watch?v=INLN-hRde-o",
+    "created_at": "2026-12-07T05:45:03.781090+00:00",
+    "updated_at": "2026-12-07T05:57:19.330034+00:00",
+    "stages": {
+      "story": {
+        "ok": true,
+        "detail": "10 scenes · world=Sân Trường Thị Trấn Bún",
+        "at": "2026-12-07T05:45:03.905804+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "731 chars",
+        "at": "2026-12-07T05:45:04.063446+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "51.4s vi-VN-HoaiMyNeural 12 cau",
+        "at": "2026-12-07T05:45:47.928425+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T05:45:49.213002+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "toon3d 10 scenes 7504337 bytes",
+        "at": "2026-12-07T05:56:22.002182+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: motion-first-frame, first-word-instant",
+        "at": "2026-12-07T05:56:22.055090+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 51.4s 14436770 bytes",
+        "at": "2026-12-07T05:57:11.918628+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=INLN-hRde-o",
+        "at": "2026-12-07T05:57:14.667340+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaZPVq38amtbQx76qr4Qk8CdLzmewead3T5aSN0GuOfG4B8V8LOxwTEk7LOmRg",
+        "at": "2026-12-07T05:57:15.983427+00:00"
+      },
+      "thumbnail": {
+        "ok": true,
+        "detail": "bo qua: kenh chua duoc cap quyen custom thumbnail",
+        "at": "2026-12-07T05:57:16.787097+00:00"
+      },
+      "comment": {
+        "ok": true,
+        "detail": "UgxLnStwzsOolTHHC-54AaABAg",
+        "at": "2026-12-07T05:57:17.554927+00:00"
+      },
+      "playlist": {
+        "ok": true,
+        "detail": "Ở thị trấn Bún...",
+        "at": "2026-12-07T05:57:19.119534+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "550/10000 used today",
+        "at": "2026-12-07T05:57:19.170980+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T05:57:19.330013+00:00"
+      }
+    }
+  },
+  {
     "id": "d01472fc9f",
     "kind": "story",
     "channel": "Channel3",
