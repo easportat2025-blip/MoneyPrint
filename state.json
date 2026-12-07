@@ -1,5 +1,190 @@
 [
   {
+    "id": "c2632dbbee",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "done",
+    "title": "How Emperor Nero’s Traitorous Trap Destroyed His Mother",
+    "idea": {
+      "title": "How Emperor Nero’s Traitorous Trap Destroyed His Mother",
+      "hook": "In 59 AD, Emperor Nero invited his own mother to a feast, hiding a deadly secret that backfired into royal bloodshed.",
+      "beats": [
+        "Fearing his mother Agrippina was plotting a coup, Nero engineered a custom trick ship designed to collapse at sea.",
+        "Agrippina survived the treacherous sinking by swimming ashore, forcing Nero to dispatch armed executioners directly to her villa.",
+        "Before being struck down, she defiantly ordered the assassins to strike her womb, leaving Nero haunted by paranoia until his downfall."
+      ],
+      "keywords": [
+        "emperor nero painting",
+        "agrippina portrait",
+        "ancient rome engraving",
+        "roman empire map",
+        "roman legion bust"
+      ],
+      "tags": [
+        "History",
+        "RomanEmpire",
+        "EmperorNero",
+        "AncientHistory",
+        "Documentary"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 59 AD, Rome’s emperor executed his own mother.",
+        "search": "emperor nero painting",
+        "caption": "Emperor Nero ordered the murder of his mother in 59 AD."
+      },
+      {
+        "narration": "Emperor Nero ruled the Roman Empire, but his formidable mother, Agrippina the Younger, held immense political influence.",
+        "search": "roman empire map engraving",
+        "caption": "Agrippina the Younger wielded massive power over Roman politics."
+      },
+      {
+        "narration": "Fearing Agrippina was plotting a coup to replace him, Nero decided she had to die.",
+        "search": "agrippina portrait bust statue",
+        "caption": "Nero feared a coup by Agrippina to strip his power."
+      },
+      {
+        "narration": "In March of 59 AD, Nero invited Agrippina to a festive reconciliation dinner at Baiae.",
+        "search": "ancient rome banquet oil painting",
+        "caption": "Nero invited his mother to a feast to hide his trap."
+      },
+      {
+        "narration": "He presented her with a luxurious ship secretly engineered to collapse and sink at sea.",
+        "search": "ancient galley ship engraving",
+        "caption": "A custom trick ship was built to collapse in open water."
+      },
+      {
+        "narration": "The ceiling crushed her companion, but Agrippina survived the treacherous sinking by swimming ashore.",
+        "search": "ancient ship sinking painting",
+        "caption": "Agrippina survived the trap and swam safely to shore."
+      },
+      {
+        "narration": "Realizing his trick failed, a terrified Nero dispatched armed Roman soldiers directly to her villa.",
+        "search": "roman legion bust statue",
+        "caption": "Nero sent armed assassins directly to Agrippina's villa."
+      },
+      {
+        "narration": "Facing her killers, Agrippina defiantly commanded them to strike her womb, haunting Nero with paranoia until his death.",
+        "search": "death of agrippina history oil painting",
+        "caption": "Agrippina's final defiance left Nero haunted until his downfall."
+      },
+      {
+        "narration": "In 59 AD, Emperor Nero invited his own mother to a feast, hiding a deadly secret that backfired into royal bloodshed.",
+        "search": "emperor nero oil painting",
+        "caption": "Nero's deadly feast trap backfired."
+      },
+      {
+        "narration": "Fearing his mother Agrippina was plotting a coup, Nero engineered a custom trick ship designed to collapse at sea.",
+        "search": "agrippina portrait statue",
+        "caption": "A custom trick ship designed to collapse."
+      },
+      {
+        "narration": "Before being struck down, she defiantly ordered the assassins to strike her womb, leaving Nero haunted by paranoia until his downfall.",
+        "search": "ancient rome engraving",
+        "caption": "Paranoia haunted Nero until his downfall."
+      },
+      {
+        "narration": "Why did Emperor Nero try to murder his mother?",
+        "search": "emperor nero marble bust statue",
+        "caption": "Why Emperor Nero targeted his mother in 59 AD"
+      }
+    ],
+    "error": "",
+    "youtube_id": "6eqkfcE-YPw",
+    "youtube_url": "https://www.youtube.com/watch?v=6eqkfcE-YPw",
+    "created_at": "2026-12-07T03:41:53.467257+00:00",
+    "updated_at": "2026-12-07T03:44:26.594540+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-07T03:42:42.726544+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "409 chars (cat 200 de vua 55s)",
+        "at": "2026-12-07T03:43:14.840320+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "26.7s en-US-GuyNeural 5 cau",
+        "at": "2026-12-07T03:43:19.108588+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T03:43:19.699920+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-07T03:43:50.940351+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-07T03:43:50.978559+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 26.7s 15566539 bytes",
+        "at": "2026-12-07T03:44:20.579387+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=6eqkfcE-YPw",
+        "at": "2026-12-07T03:44:23.174015+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaYDgc1twUttdmMmZ4a9_rBkwJTO1EHVnk_LDcgdq0MYEC08sTXL",
+        "at": "2026-12-07T03:44:24.223083+00:00"
+      },
+      "thumbnail": {
+        "ok": false,
+        "detail": "thumbnail failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"mess",
+        "at": "2026-12-07T03:44:25.206751+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-07T03:44:25.426167+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'resource.snippet.resource_id' (type.googleapis.com/youtube.api.v3.ResourceId), \\\"6eqkfcE-YPw\\\"\",\n    \"errors\"",
+        "at": "2026-12-07T03:44:26.448229+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "450/10000 used today",
+        "at": "2026-12-07T03:44:26.483525+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T03:44:26.594522+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/19282915/pexels-photo-19282915.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/40151884/pexels-photo-40151884.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18043798/pexels-photo-18043798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/35839691/pexels-photo-35839691.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14979276/pexels-photo-14979276.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/37434067/pexels-photo-37434067.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33785369/pexels-photo-33785369.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/13007364/pexels-photo-13007364.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28802631/pexels-photo-28802631.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/20775322/pexels-photo-20775322.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/41010585/pexels-photo-41010585.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18908096/pexels-photo-18908096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "7d87ceff24",
     "kind": "short",
     "channel": "Channel2",
