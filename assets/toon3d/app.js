@@ -9,6 +9,7 @@ const SCENES = job.scenes;
 const CAST = job.cast;
 const OVERLAY = job.overlay || {};
 const WORLD = job.world && job.world.enabled ? job.world : null;
+const ROBLOX = true;
 
 const SFX = {
   pop: 'BỐP!', whoosh: 'VÙ!', boom: 'RẦM!', ding: 'TING!',
@@ -101,8 +102,8 @@ function init() {
 function material(color, opts = {}) {
   return new THREE.MeshStandardMaterial({
     color,
-    roughness: opts.roughness ?? 0.82,
-    metalness: opts.metalness ?? 0.02,
+    roughness: opts.roughness ?? (ROBLOX ? 0.52 : 0.82),
+    metalness: opts.metalness ?? (ROBLOX ? 0.0 : 0.02),
     flatShading: opts.flatShading ?? true,
     emissive: opts.emissive ?? 0x000000,
     emissiveIntensity: opts.emissiveIntensity ?? 0,
@@ -119,6 +120,7 @@ function mesh(geo, color, opts = {}) {
 }
 
 function addOutline(target, scale = 1.045) {
+  if (ROBLOX) return null;
   const outline = new THREE.Mesh(
     target.geometry,
     new THREE.MeshBasicMaterial({ color: 0x241b16, side: THREE.BackSide }),
@@ -176,9 +178,21 @@ function clearGroup(group) {
   }
 }
 
+function addStuds(y = 0) {
+  if (!ROBLOX) return;
+  for (let x = -5.4; x <= 5.4; x += 1.2) {
+    for (let z = -5.4; z <= 5.4; z += 1.2) {
+      addCyl(setGroup, 0x8bdc86, x, y + 0.025, z, 0.13, 0.13, 0.05, {
+        segments: 8, castShadow: false, roughness: 0.6,
+      });
+    }
+  }
+}
+
 function addGround(color = 0x7ccf78, y = 0, size = 40) {
   const g = addBox(setGroup, color, 0, y - 0.1, 0, size, 0.2, size, { roughness: 1 });
   g.receiveShadow = true;
+  addStuds(y);
   return g;
 }
 
@@ -854,7 +868,13 @@ function normName(name) {
 
 function makeArm(side, shirt, skin) {
   const pivot = new THREE.Group();
-  pivot.position.set(side * 0.56, 1.72, 0);
+  pivot.position.set(side * (ROBLOX ? 0.7 : 0.56), 1.72, 0);
+  if (ROBLOX) {
+    addBox(pivot, shirt, 0, -0.36, 0, 0.28, 0.72, 0.3, { roughness: 0.52 });
+    addBox(pivot, skin, 0, -0.78, 0, 0.3, 0.18, 0.32, { roughness: 0.52 });
+    pivot.rotation.z = side * 0.06;
+    return pivot;
+  }
   const arm = addCyl(pivot, shirt, 0, -0.34, 0, 0.13, 0.15, 0.72, { segments: 10 });
   arm.castShadow = true;
   addOutline(arm, 1.07);
@@ -868,6 +888,11 @@ function makeArm(side, shirt, skin) {
 function makeLeg(side, pants, shoe) {
   const pivot = new THREE.Group();
   pivot.position.set(side * 0.22, 1.02, 0);
+  if (ROBLOX) {
+    addBox(pivot, pants, 0, -0.42, 0, 0.34, 0.78, 0.36, { roughness: 0.52 });
+    addBox(pivot, shoe, 0, -0.86, 0.12, 0.36, 0.18, 0.56, { roughness: 0.52 });
+    return pivot;
+  }
   const leg = addCyl(pivot, pants, 0, -0.42, 0, 0.15, 0.16, 0.78, { segments: 10 });
   addOutline(leg, 1.07);
   const foot = addBox(pivot, shoe, 0, -0.86, 0.12, 0.32, 0.18, 0.55, { roughness: 0.8 });
@@ -908,31 +933,44 @@ function makeCharacter(key, role) {
   const root = new THREE.Group();
   root.userData = { key, role };
 
-  const body = mesh(new THREE.CapsuleGeometry(0.5, 0.58, 6, 14), c.shirt, { roughness: 0.9 });
+  const body = mesh(
+    ROBLOX ? new THREE.BoxGeometry(1.0, 1.15, 0.6) : new THREE.CapsuleGeometry(0.5, 0.58, 6, 14),
+    c.shirt, { roughness: 0.9 },
+  );
   body.position.y = 1.4;
   body.castShadow = true;
   addOutline(body, 1.045);
   root.add(body);
 
-  const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
-  neck.castShadow = true;
-  addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
+  if (ROBLOX) {
+    addBox(root, c.skin, 0, 1.94, 0, 0.34, 0.18, 0.34, { roughness: 0.52 });
+  } else {
+    const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
+    neck.castShadow = true;
+    addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
+  }
 
   const head = new THREE.Group();
   head.position.set(0, 2.4, 0);
   root.add(head);
-  const skull = addSphere(head, c.skin, 0, 0, 0, 0.72, { width: 24, height: 18 });
+  const skull = ROBLOX
+    ? addBox(head, c.skin, 0, 0, 0, 1.3, 1.15, 1.1, { roughness: 0.52 })
+    : addSphere(head, c.skin, 0, 0, 0, 0.72, { width: 24, height: 18 });
   skull.castShadow = true;
   addOutline(skull, 1.04);
-  for (const sx of [-0.7, 0.7]) {
-    addSphere(head, c.skin, sx, -0.02, 0, 0.13, { width: 10, height: 8 });
+  if (!ROBLOX) {
+    for (const sx of [-0.7, 0.7]) {
+      addSphere(head, c.skin, sx, -0.02, 0, 0.13, { width: 10, height: 8 });
+    }
   }
 
   const hairCap = mesh(
-    new THREE.SphereGeometry(0.74, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.4),
+    ROBLOX
+      ? new THREE.BoxGeometry(1.34, 0.26, 1.14)
+      : new THREE.SphereGeometry(0.74, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.4),
     c.hair, { roughness: 0.95 },
   );
-  hairCap.position.y = 0.03;
+  hairCap.position.y = ROBLOX ? 0.53 : 0.03;
   hairCap.castShadow = true;
   addOutline(hairCap, 1.045);
   head.add(hairCap);
@@ -941,29 +979,37 @@ function makeCharacter(key, role) {
   const eyes = [];
   const pupils = [];
   for (const sx of [-0.24, 0.24]) {
-    const white = addSphere(head, 0xffffff, sx, 0.06, 0.62, 0.17, { width: 14, height: 10 });
+    const white = ROBLOX
+      ? addBox(head, 0xffffff, sx, 0.06, 0.58, 0.24, 0.24, 0.04, { castShadow: false })
+      : addSphere(head, 0xffffff, sx, 0.06, 0.62, 0.17, { width: 14, height: 10 });
     white.castShadow = false;
-    const pupil = addSphere(head, 0x17110d, sx, 0.06, 0.76, 0.075, { width: 10, height: 8 });
+    const pupil = ROBLOX
+      ? addBox(head, 0x17110d, sx, 0.06, 0.61, 0.11, 0.13, 0.035, { castShadow: false })
+      : addSphere(head, 0x17110d, sx, 0.06, 0.76, 0.075, { width: 10, height: 8 });
     pupil.castShadow = false;
-    const shine = addSphere(head, 0xffffff, sx + 0.02, 0.1, 0.82, 0.026, {
-      width: 8, height: 6, castShadow: false,
-    });
-    shine.castShadow = false;
+    if (!ROBLOX) {
+      const shine = addSphere(head, 0xffffff, sx + 0.02, 0.1, 0.82, 0.026, {
+        width: 8, height: 6, castShadow: false,
+      });
+      shine.castShadow = false;
+    }
     eyes.push(white);
     pupils.push(pupil);
   }
 
   const brows = [];
   for (const sx of [-0.24, 0.24]) {
-    const brow = addBox(head, c.hair, sx, 0.25, 0.78, 0.28, 0.055, 0.05, { castShadow: false });
+    const brow = addBox(head, c.hair, sx, 0.25, ROBLOX ? 0.6 : 0.78, 0.28, 0.055, 0.05, { castShadow: false });
     brows.push(brow);
   }
 
-  const mouth = addBox(head, 0x5a1717, 0, -0.26, 0.69, 0.25, 0.08, 0.04, { castShadow: false });
-  const nose = addCone(head, c.skin, 0, -0.1, 0.73, 0.075, 0.2, {
-    rx: Math.PI / 2, segments: 8, castShadow: false,
-  });
-  nose.rotation.x = Math.PI / 2;
+  const mouth = addBox(head, 0x5a1717, 0, -0.26, ROBLOX ? 0.6 : 0.69, 0.25, 0.08, 0.04, { castShadow: false });
+  if (!ROBLOX) {
+    const nose = addCone(head, c.skin, 0, -0.1, 0.73, 0.075, 0.2, {
+      rx: Math.PI / 2, segments: 8, castShadow: false,
+    });
+    nose.rotation.x = Math.PI / 2;
+  }
 
   const tears = new THREE.Group();
   for (const sx of [-0.24, 0.24]) {
