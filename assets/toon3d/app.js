@@ -70,8 +70,16 @@ function init() {
   sun.shadow.camera.near = 0.5;
   sun.shadow.camera.far = 35;
   sun.shadow.bias = -0.0005;
+  sun.shadow.radius = 2.5;
   scene.add(sun);
   scene.add(sun.target);
+
+  const rim = new THREE.DirectionalLight(0x9fd8ff, 0.85);
+  rim.position.set(-7, 6, -9);
+  scene.add(rim);
+  const fill = new THREE.PointLight(0xfff2d0, 0.3, 28, 2);
+  fill.position.set(0, 3.2, 7);
+  scene.add(fill);
 
   stage = new THREE.Group();
   setGroup = new THREE.Group();
@@ -99,6 +107,18 @@ function mesh(geo, color, opts = {}) {
   m.castShadow = opts.castShadow ?? true;
   m.receiveShadow = opts.receiveShadow ?? true;
   return m;
+}
+
+function addOutline(target, scale = 1.045) {
+  const outline = new THREE.Mesh(
+    target.geometry,
+    new THREE.MeshBasicMaterial({ color: 0x241b16, side: THREE.BackSide }),
+  );
+  outline.scale.setScalar(scale);
+  outline.castShadow = false;
+  outline.receiveShadow = false;
+  target.add(outline);
+  return outline;
 }
 
 function addBox(parent, color, x, y, z, w, h, d, opts = {}) {
@@ -190,6 +210,18 @@ function addLamp(x, z) {
   });
 }
 
+function addWindow(x, y, z, w = 0.55, h = 0.7) {
+  addBox(setGroup, 0xfff4d8, x, y, z, w + 0.12, h + 0.12, 0.07, { roughness: 0.7 });
+  addBox(setGroup, 0x9ed8ff, x, y, z + 0.045, w, h, 0.05, {
+    emissive: 0x5aa8d8, emissiveIntensity: 0.3, roughness: 0.4,
+  });
+  addBox(setGroup, 0xffffff, x, y, z + 0.08, 0.055, h, 0.035, { castShadow: false });
+  addBox(setGroup, 0xffffff, x, y, z + 0.08, w, 0.055, 0.035, { castShadow: false });
+  addBox(setGroup, 0xc9b18e, x, y - h / 2 - 0.08, z + 0.06, w + 0.22, 0.11, 0.2, {
+    roughness: 0.9,
+  });
+}
+
 function addBuilding(x, z, w, h, d, color, roofColor) {
   addBox(setGroup, color, x, h / 2, z, w, h, d, { roughness: 0.95 });
   addBox(setGroup, roofColor, x, h + 0.18, z, w + 0.35, 0.36, d + 0.35, { roughness: 0.9 });
@@ -199,19 +231,31 @@ function addBuilding(x, z, w, h, d, color, roofColor) {
     for (let c = 0; c < cols; c += 1) {
       const wx = x - w / 2 + 0.62 + c * ((w - 1.24) / Math.max(cols - 1, 1));
       const wy = 0.95 + r * ((h - 1.5) / Math.max(rows - 1, 1));
-      addBox(setGroup, 0xffe9a8, wx, wy, z + d / 2 + 0.03, 0.38, 0.5, 0.06, {
-        emissive: 0xffcf5a, emissiveIntensity: 0.25, roughness: 0.6,
-      });
+      addWindow(wx, wy, z + d / 2 + 0.03, 0.4, 0.5);
     }
   }
   addBox(setGroup, 0x5a4030, x, 0.72, z + d / 2 + 0.05, 0.62, 1.44, 0.08, { roughness: 0.8 });
+  addBox(setGroup, roofColor, x, 1.55, z + d / 2 + 0.32, 1.2, 0.12, 0.72, {
+    roughness: 0.85,
+  });
+  addBox(setGroup, 0xfff4d8, x, 2.05, z + d / 2 + 0.05, w * 0.62, 0.42, 0.06, {
+    roughness: 0.7,
+  });
+  addBox(setGroup, 0xd94f4f, x, 2.05, z + d / 2 + 0.1, w * 0.52, 0.25, 0.04, {
+    emissive: 0x7a1f1f, emissiveIntensity: 0.2, roughness: 0.6,
+  });
 }
 
 function addRoad() {
   addBox(setGroup, 0x4b515c, 0, -0.02, 2.6, 40, 0.08, 6.0, { roughness: 1 });
-  addBox(setGroup, 0xd6cdbb, 0, 0.02, 5.8, 40, 0.14, 0.7, { roughness: 1 });
+  addBox(setGroup, 0xc9b18e, 0, 0.0, 5.8, 40, 0.14, 2.2, { roughness: 1 });
+  addBox(setGroup, 0x8d8f94, 0, 0.04, 4.75, 40, 0.1, 0.24, { roughness: 1 });
   for (let x = -12; x <= 12; x += 3.0) {
     addBox(setGroup, 0xf2d16b, x, 0.04, 2.6, 1.5, 0.06, 0.22, { roughness: 1 });
+  }
+  for (const x of [-10.5, -8.0, -5.5, 5.5, 8.0, 10.5]) {
+    addSphere(setGroup, 0x3fa34d, x, 0.38, 6.6, 0.42, { width: 10, height: 8 });
+    addSphere(setGroup, 0x4fbb5a, x + 0.35, 0.32, 6.5, 0.3, { width: 8, height: 7 });
   }
 }
 
@@ -245,8 +289,38 @@ function addDesk(x, z) {
   addBox(setGroup, 0x8d5c36, x, 0.55, z - 0.52, 0.7, 0.1, 0.42, { roughness: 0.9 });
 }
 
+function addRug(x, z, w, d, color) {
+  addBox(setGroup, color, x, 0.02, z, w, 0.04, d, { roughness: 1 });
+  addBox(setGroup, 0xfff4d8, x, 0.045, z, w * 0.78, 0.02, d * 0.78, { roughness: 1 });
+}
+
+function addPlant(x, z, scale = 1) {
+  addCyl(setGroup, 0xb46a3c, x, 0.28 * scale, z, 0.2 * scale, 0.26 * scale, 0.55 * scale, {
+    segments: 10,
+  });
+  addSphere(setGroup, 0x3fa34d, x, 0.85 * scale, z, 0.42 * scale);
+  addSphere(setGroup, 0x4fbb5a, x - 0.28 * scale, 0.7 * scale, z + 0.12, 0.26 * scale);
+  addSphere(setGroup, 0x2f8f42, x + 0.28 * scale, 0.78 * scale, z - 0.1, 0.24 * scale);
+}
+
+function addClock(x, y, z) {
+  addCyl(setGroup, 0xfff4d8, x, y, z, 0.3, 0.3, 0.06, { rx: Math.PI / 2, segments: 18 });
+  addBox(setGroup, 0x2e3440, x, y + 0.12, z + 0.04, 0.035, 0.2, 0.03, { castShadow: false });
+  addBox(setGroup, 0x2e3440, x + 0.08, y, z + 0.04, 0.16, 0.035, 0.03, { castShadow: false });
+}
+
+function addPoster(x, y, z, color) {
+  addBox(setGroup, 0xfff4d8, x, y, z, 0.9, 1.15, 0.05, { roughness: 0.8 });
+  addBox(setGroup, color, x, y + 0.1, z + 0.03, 0.7, 0.65, 0.03, {
+    emissive: color, emissiveIntensity: 0.08, roughness: 0.7,
+  });
+}
+
 function buildClassroom() {
   addRoom(0xb98a58, 0xd9c9a3);
+  addRug(0, 0.2, 3.6, 2.2, 0x7a3d43);
+  addPlant(-4.6, -2.6, 0.9);
+  addPoster(4.6, 2.7, -4.5, 0x7ccf78);
   addBox(setGroup, 0x1f5b3b, 0, 2.7, -4.52, 7.4, 3.3, 0.1, { roughness: 0.95 });
   addBox(setGroup, 0x7a4a2c, 0, 1.0, -4.5, 7.7, 0.14, 0.18, { roughness: 0.9 });
   addBox(setGroup, 0xfff4d0, -2.6, 3.35, -4.48, 1.5, 0.08, 0.04, { castShadow: false });
@@ -260,6 +334,8 @@ function buildClassroom() {
 
 function buildShop() {
   addRoom(0xb88755, 0xf6e3b4);
+  addClock(3.6, 3.3, -4.45);
+  addPlant(-4.7, -2.7, 1.0);
   for (const y of [1.0, 2.05, 3.1]) {
     addBox(setGroup, 0x8a5a34, 0, y, -4.35, 8.5, 0.16, 0.55, { roughness: 0.9 });
     for (let i = 0; i < 7; i += 1) {
@@ -279,6 +355,9 @@ function buildShop() {
 
 function buildHouse() {
   addRoom(0x9f7048, 0xf2d9c8);
+  addRug(0, 0.3, 3.0, 2.0, 0x7a3d43);
+  addPlant(-4.8, -2.8, 0.9);
+  addPoster(4.7, 2.8, -4.45, 0x5fb5e8);
   addBox(setGroup, 0xd94f4f, -2.1, 0.85, -2.5, 3.2, 0.8, 1.3, { roughness: 0.95 });
   addBox(setGroup, 0xd94f4f, -2.1, 1.65, -3.1, 3.2, 0.9, 0.35, { roughness: 0.95 });
   addBox(setGroup, 0xf2c94c, -2.1, 1.12, -2.35, 3.0, 0.22, 0.8, { roughness: 0.9 });
@@ -292,6 +371,8 @@ function buildHouse() {
 
 function buildKitchen() {
   addRoom(0xc9b18e, 0xf2e6d8);
+  addClock(-4.5, 3.2, -4.45);
+  addPlant(4.8, -2.5, 0.8);
   addBox(setGroup, 0xe8e2d8, 0, 0.85, -4.1, 8.0, 1.7, 0.7, { roughness: 0.8 });
   addBox(setGroup, 0x8a5a34, 0, 1.75, -4.1, 8.0, 0.14, 0.85, { roughness: 0.9 });
   addBox(setGroup, 0xb7c4cc, -1.5, 1.82, -4.0, 1.1, 0.08, 0.5, { metalness: 0.5, roughness: 0.35 });
@@ -305,6 +386,9 @@ function buildKitchen() {
 
 function buildBedroom() {
   addRoom(0xb88b62, 0xe8d9d0);
+  addRug(1.2, 0.4, 2.6, 1.8, 0x6fa8dc);
+  addPoster(-4.7, 2.8, -4.45, 0xf2c94c);
+  addPlant(-4.8, -2.6, 0.8);
   addBox(setGroup, 0x8a5a34, 1.6, 0.45, -2.5, 3.2, 0.55, 2.2, { roughness: 0.9 });
   addBox(setGroup, 0xe8eef2, 1.6, 0.82, -2.5, 3.0, 0.28, 2.0, { roughness: 0.95 });
   addBox(setGroup, 0x6fa8dc, 1.6, 0.9, -1.55, 3.0, 0.16, 0.9, { roughness: 0.95 });
@@ -328,6 +412,10 @@ function buildMarket() {
     addBox(setGroup, 0x7a4b2a, x + 0.9, 0.5, -2.4, 0.12, 1.0, 0.12);
     addBox(setGroup, 0xd94f4f, x, 2.05, -2.4, 2.8, 0.12, 1.6, { roughness: 0.9 });
     addBox(setGroup, 0xf2c94c, x, 1.3, -2.35, 1.9, 0.32, 0.9, { roughness: 0.9 });
+    for (let i = 0; i < 5; i += 1) {
+      addSphere(setGroup, [0xef6c5a, 0x7ccf78, 0xf2c94c, 0xd98ad9, 0x5fb5e8][i],
+        x - 0.72 + i * 0.36, 1.52, -2.3, 0.15, { width: 10, height: 8 });
+    }
   }
   addTree(-6.5, -1.5, 1.0);
   addTree(6.5, -1.5, 1.1);
@@ -430,8 +518,10 @@ function makeArm(side, shirt, skin) {
   pivot.position.set(side * 0.56, 1.72, 0);
   const arm = addCyl(pivot, shirt, 0, -0.34, 0, 0.13, 0.15, 0.72, { segments: 10 });
   arm.castShadow = true;
+  addOutline(arm, 1.07);
   const hand = addSphere(pivot, skin, 0, -0.75, 0, 0.16, { width: 12, height: 10 });
   hand.castShadow = true;
+  addOutline(hand, 1.1);
   pivot.rotation.z = side * 0.12;
   return pivot;
 }
@@ -439,9 +529,11 @@ function makeArm(side, shirt, skin) {
 function makeLeg(side, pants, shoe) {
   const pivot = new THREE.Group();
   pivot.position.set(side * 0.22, 1.02, 0);
-  addCyl(pivot, pants, 0, -0.42, 0, 0.15, 0.16, 0.78, { segments: 10 });
+  const leg = addCyl(pivot, pants, 0, -0.42, 0, 0.15, 0.16, 0.78, { segments: 10 });
+  addOutline(leg, 1.07);
   const foot = addBox(pivot, shoe, 0, -0.86, 0.12, 0.32, 0.18, 0.55, { roughness: 0.8 });
   foot.castShadow = true;
+  addOutline(foot, 1.06);
   return pivot;
 }
 
@@ -463,6 +555,8 @@ function makeHair(head, c) {
   } else if (style === 'bowl') {
     addBox(head, c.hair, 0, 0.38, 0.42, 1.08, 0.2, 0.38, { roughness: 0.9 });
     addBox(head, c.hair, 0, 0.3, 0.62, 0.95, 0.1, 0.14, { roughness: 0.9 });
+    addBox(head, c.hair, -0.62, 0.18, 0.02, 0.14, 0.34, 0.3, { roughness: 0.9 });
+    addBox(head, c.hair, 0.62, 0.18, 0.02, 0.14, 0.34, 0.3, { roughness: 0.9 });
   } else {
     addBox(head, c.hair, 0, -0.08, -0.36, 0.95, 0.75, 0.24, { roughness: 0.9 });
     addBox(head, c.hair, -0.62, 0.0, 0.04, 0.16, 0.52, 0.38, { roughness: 0.9 });
@@ -478,16 +572,22 @@ function makeCharacter(key, role) {
   const body = mesh(new THREE.CapsuleGeometry(0.5, 0.58, 6, 14), c.shirt, { roughness: 0.9 });
   body.position.y = 1.4;
   body.castShadow = true;
+  addOutline(body, 1.045);
   root.add(body);
 
   const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
   neck.castShadow = true;
+  addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
 
   const head = new THREE.Group();
   head.position.set(0, 2.4, 0);
   root.add(head);
   const skull = addSphere(head, c.skin, 0, 0, 0, 0.72, { width: 24, height: 18 });
   skull.castShadow = true;
+  addOutline(skull, 1.04);
+  for (const sx of [-0.7, 0.7]) {
+    addSphere(head, c.skin, sx, -0.02, 0, 0.13, { width: 10, height: 8 });
+  }
 
   const hairCap = mesh(
     new THREE.SphereGeometry(0.74, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.4),
@@ -495,6 +595,7 @@ function makeCharacter(key, role) {
   );
   hairCap.position.y = 0.03;
   hairCap.castShadow = true;
+  addOutline(hairCap, 1.045);
   head.add(hairCap);
   makeHair(head, c);
 
@@ -776,7 +877,7 @@ function updateCamera(s, local, p, t) {
   const shots = {
     wide: { z: 9.8, y: 3.45, ty: 2.35 },
     medium: { z: 7.4, y: 3.05, ty: 2.4 },
-    close: { z: 6.2, y: 2.9, ty: 2.4 },
+    close: { z: 6.8, y: 2.95, ty: 2.4 },
     two_shot: { z: 8.3, y: 3.1, ty: 2.15 },
     pov: { z: 4.4, y: 1.85, ty: 1.6 },
   };
@@ -795,6 +896,8 @@ function updateCamera(s, local, p, t) {
     y += Math.cos(t * 19) * 0.05;
   } else {
     z += Math.sin(t * 0.8) * 0.035;
+    x += Math.sin(t * 0.7) * 0.012;
+    y += Math.sin(t * 1.1 + 1) * 0.008;
   }
   camera.position.set(x, y, z);
   camera.lookAt(tx, ty, 0);
@@ -806,7 +909,7 @@ function updateCharacters(s, local, p, t) {
   const speaker = chars[0];
   const other = chars[1];
   const shot = s.shot;
-  speaker.position.set(shot === 'close' ? 0.5 : 0.65, 0, 0.1);
+  speaker.position.set(shot === 'close' ? 0.35 : 0.65, 0, 0.1);
   speaker.scale.setScalar(shot === 'close' ? 1.04 : 1.0);
   speaker.rotation.y = -0.08;
   if (other) {
@@ -820,6 +923,14 @@ function updateCharacters(s, local, p, t) {
     char.position.y = bob;
     setExpression(parts, s.expression);
     setPose(parts, s.pose, t);
+    const seed = char === other ? 1.7 : 0;
+    const blink = ((t + seed) % 4.3) < 0.11 ? 0.12 : 1;
+    for (const eye of parts.eyes) eye.scale.y *= blink;
+    if (s.dialogue && s.pose !== 'sleep') {
+      parts.mouth.scale.y *= 1 + 0.12 * Math.sin(t * 15 + seed);
+    }
+    parts.head.rotation.y = Math.sin(t * 1.2 + seed) * 0.035;
+    parts.body.scale.y = 1 + Math.sin(t * 2.4 + seed) * 0.012;
     if (s.pose === 'run') char.position.y += Math.abs(Math.sin(t * 9.5)) * 0.05;
   }
 }

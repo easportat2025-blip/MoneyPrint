@@ -46,6 +46,16 @@ jobs:
           pip install -r requirements.txt
           npm ci --no-audit --no-fund
 
+      - name: Verify 3D studio
+        run: |
+          python - <<'PY'
+          from pipeline import toon3d
+          ok = toon3d.available()
+          print(f"[studio] toon3d_available={ok}")
+          if not ok:
+              raise SystemExit("3D renderer unavailable")
+          PY
+
       - name: Pull state.json from logs branch
         run: |
           git fetch origin logs:refs/remotes/origin/logs || true
@@ -77,6 +87,7 @@ jobs:
           STORY_SERIES: ${{ vars.STORY_SERIES || 'Ở thị trấn Bún...' }}
           STORY_TARGET_SEC: ${{ vars.STORY_TARGET_SEC || '50' }}
           TOON_3D: "1"
+          TOON_3D_STRICT: "1"
           TOON_FPS: ${{ vars.TOON_FPS || '30' }}
           TOON_W: ${{ vars.TOON_W || '1080' }}
           TOON_H: ${{ vars.TOON_H || '1920' }}

@@ -67,7 +67,10 @@ ffmpeg.stderr.on('data', (chunk) => {
   ffmpegError += chunk.toString();
   if (ffmpegError.length > 4000) ffmpegError = ffmpegError.slice(-4000);
 });
-const ffmpegClosed = new Promise((resolve) => ffmpeg.on('close', resolve));
+const ffmpegClosed = new Promise((resolve, reject) => {
+  ffmpeg.on('close', resolve);
+  ffmpeg.on('error', reject);
+});
 
 let browser;
 try {
@@ -87,6 +90,7 @@ try {
     ],
   });
   const page = await browser.newPage();
+  page.setDefaultTimeout(120000);
   await page.setViewport({ width, height, deviceScaleFactor: 1 });
   page.on('pageerror', (err) => console.error('[pageerror]', err.message));
   page.on('console', (msg) => {

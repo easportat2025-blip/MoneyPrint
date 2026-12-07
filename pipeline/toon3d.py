@@ -78,14 +78,21 @@ def _chromium() -> str:
 
 
 def available() -> bool:
-    return bool(
+    if not (
         shutil.which("node")
+        and shutil.which("ffmpeg")
         and (ROOT / "node_modules" / "three" / "build" / "three.module.js").exists()
         and (ROOT / "node_modules" / "puppeteer-core").exists()
         and NODE_SCRIPT.exists()
         and (APP_DIR / "index.html").exists()
         and (APP_DIR / "app.js").exists()
-    )
+    ):
+        return False
+    try:
+        _chromium()
+    except RuntimeError:
+        return False
+    return True
 
 
 def render(

@@ -226,6 +226,8 @@ def run_one(kind: str = "short") -> dict:
                     )
                     render_name = "toon3d"
                 except Exception as exc:
+                    if os.environ.get("TOON_3D_STRICT") == "1":
+                        raise
                     print(f"[render] toon3d failed ({exc}); using 2.5D", flush=True)
             if render_name != "toon3d":
                 toon_mod.render(
