@@ -218,7 +218,12 @@ def insert_comment(video_id: str, text: str) -> str:
     if not _budget(COST["comment"]):
         return ""
     token = get_access_token()
-    body = {"snippet": {"videoId": video_id, "textOriginal": text[:500]}}
+    body = {
+        "snippet": {
+            "videoId": video_id,
+            "topLevelComment": {"snippet": {"textOriginal": text[:500]}},
+        }
+    }
     r = requests.post(
         COMMENT_URL,
         params={"part": "snippet"},

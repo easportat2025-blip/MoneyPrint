@@ -35,7 +35,8 @@ class GeminiClient:
     def _config(model: str, *, temperature: float | None = None,
                 thinking_level: str | None = None,
                 max_output_tokens: int | None = None,
-                response_schema=None):
+                response_schema=None,
+                http_timeout_ms: int | None = None):
         kwargs = {}
         if temperature is not None:
             # Gemini 4 ignores in-range sampling params; keeping them is harmless
@@ -50,6 +51,8 @@ class GeminiClient:
             kwargs["thinking_config"] = types.ThinkingConfig(
                 thinking_level=thinking_level
             )
+        if http_timeout_ms:
+            kwargs["http_options"] = types.HttpOptions(timeout=int(http_timeout_ms))
         return types.GenerateContentConfig(**kwargs)
 
     @staticmethod
@@ -124,6 +127,7 @@ class GeminiClient:
         schema,
         thinking_level: str = "high",
         max_output_tokens: int = 8192,
+        http_timeout_ms: int | None = None,
     ):
         """JSON output constrained by a Pydantic schema (Gemini 4 structured output)."""
         failures = []
@@ -144,6 +148,7 @@ class GeminiClient:
                             thinking_level=thinking_level,
                             max_output_tokens=max_output_tokens,
                             response_schema=schema,
+                            http_timeout_ms=http_timeout_ms,
                         ),
                     )
                     parsed = getattr(resp, "parsed", None)

@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import copy
 import re
+import time
 from typing import List
 
 from pydantic import BaseModel, Field
@@ -405,16 +406,23 @@ def _generate_world(episode: dict) -> dict:
         settings=settings,
         assets=ASSET_CATALOG,
     )
+    started = time.time()
     try:
-        client = GeminiClient()
+        client = GeminiClient(max_retries=1)
+        client.models = [config.GEMINI_MODEL]
         world = client.generate_structured(
-            prompt, WorldModel, thinking_level="high", max_output_tokens=4096
+            prompt,
+            WorldModel,
+            thinking_level="low",
+            max_output_tokens=2048,
+            http_timeout_ms=180000,
         )
         data = world.model_dump() if hasattr(world, "model_dump") else dict(world)
         data = _normalize_world(data)
         print(
             f"[world] Gemini built: {data['name']} "
-            f"({len(data['buildings'])} buildings, {len(data['props'])} props)",
+            f"({len(data['buildings'])} buildings, {len(data['props'])} props) "
+            f"in {time.time() - started:.1f}s",
             flush=True,
         )
         return data
@@ -477,6 +485,7 @@ def next_episode() -> dict:
         )
         data = ep.model_dump() if hasattr(ep, "model_dump") else dict(ep)
         data = _normalize(data)
+        print(f"[story] Gemini built: {data['title']}", flush=True)
     except Exception as e:
         print(f"[story] Gemini unavailable, using fallback episode: {e}", flush=True)
         data = _normalize(_fallback_episode())

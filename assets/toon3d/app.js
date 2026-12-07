@@ -282,6 +282,10 @@ function buildTownStreet() {
 }
 
 function addRoom(floor, wall) {
+  if (WORLD) {
+    floor = hexColor(WORLD.ground_color, floor);
+    wall = hexColor((WORLD.palette && WORLD.palette[2]) || WORLD.sky_color, wall);
+  }
   addBox(setGroup, floor, 0, -0.1, 0, 13, 0.2, 12, { roughness: 1 });
   addBox(setGroup, wall, 0, 2.9, -4.7, 13, 5.8, 0.22, { roughness: 1 });
   addBox(setGroup, wall, -6.0, 2.9, 0, 0.22, 5.8, 11, { roughness: 1 });
@@ -755,6 +759,13 @@ function applyWorldAtmosphere(outdoor = true) {
   fillLight.intensity = fillI;
 }
 
+function addIndoorWorldProps() {
+  const allowed = new Set(['crate', 'barrel', 'flower', 'table', 'chair', 'sign', 'lamp', 'bush', 'flag']);
+  for (const p of (WORLD.props || []).filter((x) => allowed.has(x.asset)).slice(0, 4)) {
+    addWorldProp(p);
+  }
+}
+
 function buildWorld() {
   const w = WORLD;
   addGround(hexColor(w.ground_color, 0x7ccf78), 0);
@@ -805,6 +816,9 @@ function buildSet(setting) {
   else if (setting === 'alley') buildAlley();
   else if (setting === 'sky') buildSky();
   else buildTownStreet();
+  if (WORLD && ['shop', 'house', 'kitchen', 'bedroom'].includes(setting)) {
+    addIndoorWorldProps();
+  }
 }
 
 function normName(name) {
@@ -1157,7 +1171,7 @@ function buildScene(index) {
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
   addProp(s.prop, s);
-  const customWorld = WORLD && ['town_street', 'market', 'park', 'alley'].includes(s.setting);
+  const customWorld = WORLD && ['town_street', 'market', 'park', 'alley', 'shop'].includes(s.setting);
   document.getElementById('location').textContent = customWorld ? (WORLD.name || s.label || '') : (s.label || '');
   document.getElementById('watermark').textContent = OVERLAY.watermark || '';
   document.getElementById('watermark').style.display = OVERLAY.watermark ? 'block' : 'none';
