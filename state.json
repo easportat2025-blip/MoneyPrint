@@ -1,5 +1,591 @@
 [
   {
+    "id": "d01472fc9f",
+    "kind": "story",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Khi Kẻ Ngọng Đi Nịnh Người",
+    "idea": {
+      "title": "Khi Kẻ Ngọng Đi Nịnh Người",
+      "hook": "Mở mồm khen là có ăn!",
+      "rule": "Ở thị trấn Bún, khen ngợi người khác sẽ được tặng đồ ăn miễn phí, nhưng nếu chê bai thì bị phạt tiền gấp đôi.",
+      "logline": "Mít ngọng líu lưỡi cố nịnh bà Tư tiệm tạp hóa để xin bánh mì nhưng tật nói ngọng lại tạo ra một cái kết không ai ngờ tới.",
+      "characters": [
+        "Mít",
+        "Tí",
+        "Hùng",
+        "Bà Tư"
+      ],
+      "scenes": [
+        {
+          "setting": "shop",
+          "shot": "medium",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "idle",
+          "action": "Mít há hốc mồm nhìn quầy bánh mì thơm phức tỏa khói nghi ngút trước tiệm tạp hóa.",
+          "dialogue": "Bà Tư trẻ quá!",
+          "caption": "Luật khen có ăn",
+          "sfx": "ding",
+          "prop": "banh_mi",
+          "narration": "Ở thị trấn Bún, chỉ cần mở mồm khen ai đó là được tặng đồ ăn miễn phí.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "two_shot",
+          "camera": "pan_right",
+          "speaker": "Hùng",
+          "expression": "smug",
+          "pose": "hold",
+          "action": "Hùng vênh váo giơ cao ổ bánh mì kẹp thịt đầy ụ vừa nhận được từ tay bà Tư.",
+          "dialogue": "Miễn phí nha Mít!",
+          "caption": "Khen là có bánh",
+          "sfx": "pop",
+          "prop": "banh_mi",
+          "narration": "Thằng Hùng vừa khen bà Tư đẹp như hoa hậu liền được ẵm ngay ổ bánh mì đầy ắp chả.",
+          "duration": 5.0
+        },
+        {
+          "setting": "shop",
+          "shot": "close",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "sad",
+          "pose": "facepalm",
+          "action": "Mít ôm mặt ủ rũ, tự véo nhẹ vào má mình vì ấm ức.",
+          "dialogue": "",
+          "caption": "Nỗi khổ nói ngọng",
+          "sfx": "none",
+          "prop": "none",
+          "narration": "Nhưng tôi lại bị tật nói ngọng, cứ mở miệng khen là người ta tưởng tôi đang cà khịa.",
+          "duration": 4.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "two_shot",
+          "camera": "zoom_in",
+          "speaker": "Tí",
+          "expression": "thinking",
+          "pose": "point",
+          "action": "Tí huých vai Mít, tay chỉ thẳng về phía quầy tạp hóa giục giã.",
+          "dialogue": "Khen đại đi Mít!",
+          "caption": "Mưu đồ lót dạ",
+          "sfx": "whoosh",
+          "prop": "none",
+          "narration": "Thằng Tí xúi tôi ra chợ nịnh bà Tư để xin hai cái bánh bao lót dạ.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "close",
+          "camera": "shake",
+          "speaker": "Mít",
+          "expression": "scared",
+          "pose": "hold",
+          "action": "Mít run rẩy xòe đồng xu lẻ ra, môi mấp máy nói năng lộn xộn.",
+          "dialogue": "Áo bà... tặc kè!",
+          "caption": "Tai hại vạ miệng",
+          "sfx": "gasp",
+          "prop": "money",
+          "narration": "Tôi định khen áo bà Tư sặc sỡ, mà ngọng líu ngọng lô thành ra bảo áo bà nhìn như con tắc kè.",
+          "duration": 5.0
+        },
+        {
+          "setting": "shop",
+          "shot": "medium",
+          "camera": "zoom_in",
+          "speaker": "Bà Tư",
+          "expression": "angry",
+          "pose": "point",
+          "action": "Bà Tư chống nạnh đập tấm biển phạt tiền lên quầy, trừng mắt nhìn Mít.",
+          "dialogue": "Phạt gấp đôi!",
+          "caption": "Biển phạt giơ lên",
+          "sfx": "boom",
+          "prop": "sign",
+          "narration": "Bà Tư quắc mắt giơ biển phạt, cả thị trấn nhìn tôi xì xào coi như kẻ tội đồ.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "close",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "confused",
+          "pose": "shrug",
+          "action": "Mít nhắm tịt mắt, buột miệng nói thẳng một hơi bằng vẻ mặt mếu máo.",
+          "dialogue": "Ngon thiệt mà bà...",
+          "caption": "Nói toạc sự thật",
+          "sfx": "ding",
+          "prop": "banh_mi",
+          "narration": "Quá quẫn trí, tôi lí nhí thật lòng: Bánh bà hơi cứng gãy dang, nhưng vị pate béo ngậy ngon nhất trần đời!",
+          "duration": 5.0
+        },
+        {
+          "setting": "shop",
+          "shot": "two_shot",
+          "camera": "zoom_out",
+          "speaker": "Bà Tư",
+          "expression": "laugh",
+          "pose": "hold",
+          "action": "Bà Tư phì cười khoái chí, rút ổ bánh mì khổng lồ nhét thẳng vào tay Mít.",
+          "dialogue": "Thằng này được!",
+          "caption": "Thưởng lớn bất ngờ",
+          "sfx": "laugh",
+          "prop": "banh_mi",
+          "narration": "Cả phố nín thở, rồi bà Tư bất ngờ bật cười, dúi vào tay tôi ổ bánh to gấp đôi của Hùng.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "medium",
+          "camera": "pan_left",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "eat",
+          "action": "Mít cùng Tí vừa đi vừa cắn ngập răng ổ bánh mì nóng giòn rụm.",
+          "dialogue": "",
+          "caption": "Thật lòng mới quý",
+          "sfx": "pop",
+          "prop": "banh_mi",
+          "narration": "Hóa ra nịnh giả tạo chỉ đổi được bánh nhỏ, còn lời khen vụng về mà thật lòng mới đổi được cả tấm lòng.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "smug",
+          "pose": "celebrate",
+          "action": "Mít nháy mắt lém lỉnh trước ống kính, giơ ngón cái tán thưởng.",
+          "dialogue": "Bánh ngon quá xá!",
+          "caption": "Đừng nịnh lươn lẹo",
+          "sfx": "ding",
+          "prop": "banh_mi",
+          "narration": "Thế nên ở thị trấn Bún, đừng dại khen lươn lẹo nếu không muốn nhai bánh mì nguội!",
+          "duration": 4.0
+        }
+      ],
+      "twist": "Bà Tư chán ngấy những lời nịnh hót sáo rỗng vô nghĩa, lời nhận xét vụng về nhưng thành thật của Mít mới là thứ đáng giá nhất.",
+      "moral": "Một lời khen vụng về nhưng thật lòng luôn giá trị hơn vạn câu nịnh hót giả tạo.",
+      "thumbnail_text": "NGỌNG ĐI NỊNH BÀ",
+      "description": "Ở thị trấn Bún có luật ai khen hay sẽ được ăn miễn phí, nhưng Mít ngọng thì phải làm sao? Cùng xem cậu nhóc lật ngược tình thế ngoạn mục thế nào nhé! #othitranbun #hoathinh3d #shorts #mitngong",
+      "tags": [
+        "thị trấn bún",
+        "mít ngọng",
+        "hoạt hình ngắn",
+        "phim hoạt hình 3d",
+        "bài học cuộc sống",
+        "hài hước shorts",
+        "shorts",
+        "hoathinh",
+        "truyenhinh",
+        "vietnam"
+      ],
+      "voiceover": "Ở thị trấn Bún, chỉ cần mở mồm khen ai đó là được tặng đồ ăn miễn phí. Thằng Hùng vừa khen bà Tư đẹp như hoa hậu liền được ẵm ngay ổ bánh mì đầy ắp chả. Nhưng tôi lại bị tật nói ngọng, cứ mở miệng khen là người ta tưởng tôi đang cà khịa. Thằng Tí xúi tôi ra chợ nịnh bà Tư để xin hai cái bánh bao lót dạ. Tôi định khen áo bà Tư sặc sỡ, mà ngọng líu ngọng lô thành ra bảo áo bà nhìn như con tắc kè. Bà Tư quắc mắt giơ biển phạt, cả thị trấn nhìn tôi xì xào coi như kẻ tội đồ. Quá quẫn trí, tôi lí nhí thật lòng: Bánh bà hơi cứng gãy dang, nhưng vị pate béo ngậy ngon nhất trần đời! Cả phố nín thở, rồi bà Tư bất ngờ bật cười, dúi vào tay tôi ổ bánh to gấp đôi của Hùng. Hóa ra nịnh giả tạo chỉ đổi được bánh nhỏ, còn lời khen vụng về mà thật lòng mới đổi được cả tấm lòng. Thế nên ở thị trấn Bún, đừng dại khen lươn lẹo nếu không muốn nhai bánh mì nguội!",
+      "question": "Nếu được khen một câu để nhận đồ ăn miễn phí, bạn sẽ khen ai và khen điều gì?",
+      "kind": "story",
+      "series": "Ở thị trấn Bún...",
+      "beats": [
+        "Luật khen có ăn",
+        "Khen là có bánh",
+        "Nỗi khổ nói ngọng",
+        "Mưu đồ lót dạ",
+        "Tai hại vạ miệng",
+        "Biển phạt giơ lên",
+        "Nói toạc sự thật",
+        "Thưởng lớn bất ngờ",
+        "Thật lòng mới quý",
+        "Đừng nịnh lươn lẹo"
+      ],
+      "world": {
+        "name": "Tiệm Tạp Hóa Bà Tư",
+        "description": "Góc phố rực nắng trước tiệm tạp hóa đầy ắp bánh mì thơm phức của bà Tư ở thị trấn Bún.",
+        "sky_color": "#87ceeb",
+        "ground_color": "#e2c99c",
+        "time_of_day": "day",
+        "weather": "clear",
+        "road": true,
+        "buildings": [
+          {
+            "x": -3.2,
+            "z": -6.5,
+            "width": 3.4,
+            "height": 4.8,
+            "depth": 2.4,
+            "color": "#fff3d6",
+            "roof": "#d95d39"
+          },
+          {
+            "x": 0.6,
+            "z": -7.8,
+            "width": 3.0,
+            "height": 5.5,
+            "depth": 2.2,
+            "color": "#f4e1c1",
+            "roof": "#4f7cac"
+          },
+          {
+            "x": 4.0,
+            "z": -6.2,
+            "width": 2.8,
+            "height": 4.2,
+            "depth": 2.0,
+            "color": "#ffe8d6",
+            "roof": "#6b9080"
+          }
+        ],
+        "props": [
+          {
+            "asset": "stall",
+            "x": -2.4,
+            "z": -2.5,
+            "scale": 1.2,
+            "color": "#e07a5f",
+            "rotation": 20.0
+          },
+          {
+            "asset": "umbrella",
+            "x": -2.5,
+            "z": -2.4,
+            "scale": 1.3,
+            "color": "#f2cc8f",
+            "rotation": 0.0
+          },
+          {
+            "asset": "crate",
+            "x": -3.0,
+            "z": -1.2,
+            "scale": 0.9,
+            "color": "#b5835a",
+            "rotation": 15.0
+          },
+          {
+            "asset": "barrel",
+            "x": -2.2,
+            "z": 0.8,
+            "scale": 0.8,
+            "color": "#8d5b4c",
+            "rotation": 0.0
+          },
+          {
+            "asset": "sign",
+            "x": -1.8,
+            "z": -1.9,
+            "scale": 1.0,
+            "color": "#3d405b",
+            "rotation": 25.0
+          },
+          {
+            "asset": "table",
+            "x": 2.3,
+            "z": -2.0,
+            "scale": 1.0,
+            "color": "#d4a373",
+            "rotation": -15.0
+          },
+          {
+            "asset": "chair",
+            "x": 1.9,
+            "z": -2.4,
+            "scale": 0.9,
+            "color": "#bc6c25",
+            "rotation": 35.0
+          },
+          {
+            "asset": "bench",
+            "x": 2.5,
+            "z": 0.6,
+            "scale": 1.1,
+            "color": "#a47148",
+            "rotation": -90.0
+          },
+          {
+            "asset": "bike",
+            "x": 2.8,
+            "z": 2.1,
+            "scale": 1.0,
+            "color": "#e63946",
+            "rotation": -45.0
+          },
+          {
+            "asset": "tree",
+            "x": -3.1,
+            "z": -4.6,
+            "scale": 1.4,
+            "color": "#588157",
+            "rotation": 10.0
+          },
+          {
+            "asset": "lamp",
+            "x": 2.9,
+            "z": -4.2,
+            "scale": 1.1,
+            "color": "#2b2d42",
+            "rotation": 0.0
+          },
+          {
+            "asset": "flower",
+            "x": -2.7,
+            "z": 2.2,
+            "scale": 0.8,
+            "color": "#ff758f",
+            "rotation": 40.0
+          }
+        ],
+        "palette": [
+          "#fff3d6",
+          "#d95d39",
+          "#f2cc8f",
+          "#588157",
+          "#3d405b"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "setting": "shop",
+        "shot": "medium",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "idle",
+        "action": "Mít há hốc mồm nhìn quầy bánh mì thơm phức tỏa khói nghi ngút trước tiệm tạp hóa.",
+        "dialogue": "Bà Tư trẻ quá!",
+        "caption": "Luật khen có ăn",
+        "sfx": "ding",
+        "prop": "banh_mi",
+        "narration": "Ở thị trấn Bún, chỉ cần mở mồm khen ai đó là được tặng đồ ăn miễn phí.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "two_shot",
+        "camera": "pan_right",
+        "speaker": "Hùng",
+        "expression": "smug",
+        "pose": "hold",
+        "action": "Hùng vênh váo giơ cao ổ bánh mì kẹp thịt đầy ụ vừa nhận được từ tay bà Tư.",
+        "dialogue": "Miễn phí nha Mít!",
+        "caption": "Khen là có bánh",
+        "sfx": "pop",
+        "prop": "banh_mi",
+        "narration": "Thằng Hùng vừa khen bà Tư đẹp như hoa hậu liền được ẵm ngay ổ bánh mì đầy ắp chả.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "close",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "sad",
+        "pose": "facepalm",
+        "action": "Mít ôm mặt ủ rũ, tự véo nhẹ vào má mình vì ấm ức.",
+        "dialogue": "",
+        "caption": "Nỗi khổ nói ngọng",
+        "sfx": "none",
+        "prop": "none",
+        "narration": "Nhưng tôi lại bị tật nói ngọng, cứ mở miệng khen là người ta tưởng tôi đang cà khịa.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "two_shot",
+        "camera": "zoom_in",
+        "speaker": "Tí",
+        "expression": "thinking",
+        "pose": "point",
+        "action": "Tí huých vai Mít, tay chỉ thẳng về phía quầy tạp hóa giục giã.",
+        "dialogue": "Khen đại đi Mít!",
+        "caption": "Mưu đồ lót dạ",
+        "sfx": "whoosh",
+        "prop": "none",
+        "narration": "Thằng Tí xúi tôi ra chợ nịnh bà Tư để xin hai cái bánh bao lót dạ.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "close",
+        "camera": "shake",
+        "speaker": "Mít",
+        "expression": "scared",
+        "pose": "hold",
+        "action": "Mít run rẩy xòe đồng xu lẻ ra, môi mấp máy nói năng lộn xộn.",
+        "dialogue": "Áo bà... tặc kè!",
+        "caption": "Tai hại vạ miệng",
+        "sfx": "gasp",
+        "prop": "money",
+        "narration": "Tôi định khen áo bà Tư sặc sỡ, mà ngọng líu ngọng lô thành ra bảo áo bà nhìn như con tắc kè.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "medium",
+        "camera": "zoom_in",
+        "speaker": "Bà Tư",
+        "expression": "angry",
+        "pose": "point",
+        "action": "Bà Tư chống nạnh đập tấm biển phạt tiền lên quầy, trừng mắt nhìn Mít.",
+        "dialogue": "Phạt gấp đôi!",
+        "caption": "Biển phạt giơ lên",
+        "sfx": "boom",
+        "prop": "sign",
+        "narration": "Bà Tư quắc mắt giơ biển phạt, cả thị trấn nhìn tôi xì xào coi như kẻ tội đồ.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "close",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "confused",
+        "pose": "shrug",
+        "action": "Mít nhắm tịt mắt, buột miệng nói thẳng một hơi bằng vẻ mặt mếu máo.",
+        "dialogue": "Ngon thiệt mà bà...",
+        "caption": "Nói toạc sự thật",
+        "sfx": "ding",
+        "prop": "banh_mi",
+        "narration": "Quá quẫn trí, tôi lí nhí thật lòng: Bánh bà hơi cứng gãy dang, nhưng vị pate béo ngậy ngon nhất trần đời!",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "two_shot",
+        "camera": "zoom_out",
+        "speaker": "Bà Tư",
+        "expression": "laugh",
+        "pose": "hold",
+        "action": "Bà Tư phì cười khoái chí, rút ổ bánh mì khổng lồ nhét thẳng vào tay Mít.",
+        "dialogue": "Thằng này được!",
+        "caption": "Thưởng lớn bất ngờ",
+        "sfx": "laugh",
+        "prop": "banh_mi",
+        "narration": "Cả phố nín thở, rồi bà Tư bất ngờ bật cười, dúi vào tay tôi ổ bánh to gấp đôi của Hùng.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "medium",
+        "camera": "pan_left",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "eat",
+        "action": "Mít cùng Tí vừa đi vừa cắn ngập răng ổ bánh mì nóng giòn rụm.",
+        "dialogue": "",
+        "caption": "Thật lòng mới quý",
+        "sfx": "pop",
+        "prop": "banh_mi",
+        "narration": "Hóa ra nịnh giả tạo chỉ đổi được bánh nhỏ, còn lời khen vụng về mà thật lòng mới đổi được cả tấm lòng.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "smug",
+        "pose": "celebrate",
+        "action": "Mít nháy mắt lém lỉnh trước ống kính, giơ ngón cái tán thưởng.",
+        "dialogue": "Bánh ngon quá xá!",
+        "caption": "Đừng nịnh lươn lẹo",
+        "sfx": "ding",
+        "prop": "banh_mi",
+        "narration": "Thế nên ở thị trấn Bún, đừng dại khen lươn lẹo nếu không muốn nhai bánh mì nguội!",
+        "duration": 4.0,
+        "search": ""
+      }
+    ],
+    "error": "",
+    "youtube_id": "IpSgZUrIMx8",
+    "youtube_url": "https://www.youtube.com/watch?v=IpSgZUrIMx8",
+    "created_at": "2026-12-07T05:21:50.317749+00:00",
+    "updated_at": "2026-12-07T05:33:03.692029+00:00",
+    "stages": {
+      "story": {
+        "ok": true,
+        "detail": "10 scenes · world=Tiệm Tạp Hóa Bà Tư",
+        "at": "2026-12-07T05:21:50.554026+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "668 chars (cat 185 de vua 50s)",
+        "at": "2026-12-07T05:21:50.832340+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "43.9s vi-VN-NamMinhNeural 8 cau",
+        "at": "2026-12-07T05:22:36.262411+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T05:22:37.444614+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "toon3d 10 scenes 7423762 bytes",
+        "at": "2026-12-07T05:32:13.422698+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: motion-first-frame, first-word-instant",
+        "at": "2026-12-07T05:32:13.474992+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 43.9s 12839487 bytes",
+        "at": "2026-12-07T05:32:56.806772+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=IpSgZUrIMx8",
+        "at": "2026-12-07T05:32:59.176745+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaab56dQPGRNrbuSLeYwlplCyASFGoVqGOaYWpbq98sPIrQ6CsjBQZ4CgVhcQg",
+        "at": "2026-12-07T05:33:00.613843+00:00"
+      },
+      "thumbnail": {
+        "ok": true,
+        "detail": "bo qua: kenh chua duoc cap quyen custom thumbnail",
+        "at": "2026-12-07T05:33:01.543786+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-07T05:33:01.777263+00:00"
+      },
+      "playlist": {
+        "ok": true,
+        "detail": "Ở thị trấn Bún...",
+        "at": "2026-12-07T05:33:03.166092+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "500/10000 used today",
+        "at": "2026-12-07T05:33:03.218962+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T05:33:03.692007+00:00"
+      }
+    }
+  },
+  {
     "id": "7c41e2a860",
     "kind": "story",
     "channel": "Channel3",
