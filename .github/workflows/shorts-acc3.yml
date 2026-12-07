@@ -2,6 +2,8 @@
 
 on:
   workflow_dispatch:
+  push:
+    branches: [preview]
     inputs:
       count:
         description: How many shorts
