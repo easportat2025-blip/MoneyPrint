@@ -1,5 +1,542 @@
 [
   {
+    "id": "d7b5dd68aa",
+    "kind": "story",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Luật Câm Điện Thoại Ở Thị Trấn Bún",
+    "idea": {
+      "title": "Luật Câm Điện Thoại Ở Thị Trấn Bún",
+      "hook": "Ai dùng điện thoại nhiều bỗng nhiên mất tiếng!",
+      "rule": "Luật ở thị trấn Bún là ai lướt điện thoại quá năm phút sẽ bị mất giọng nói hoàn toàn.",
+      "logline": "Mít bị mất tiếng vì lướt điện thoại quá đà và phải dùng tật nói ngọng để cứu tình bạn.",
+      "characters": [
+        "Mít",
+        "Tí",
+        "Hùng"
+      ],
+      "scenes": [
+        {
+          "setting": "town_street",
+          "shot": "wide",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "run",
+          "action": "Mít cầm điện thoại chạy hớt hơ hớt hải trên phố",
+          "dialogue": "Ôi không!",
+          "caption": "Mất tiếng vì điện thoại",
+          "sfx": "whoosh",
+          "prop": "phone",
+          "narration": "Ở thị trấn Bún, luật kỳ quặc nhất là ai dùng điện thoại quá nhiều sẽ bị câm ngay lập tức.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "medium",
+          "camera": "zoom_in",
+          "speaker": "Bà Tư",
+          "expression": "smug",
+          "pose": "point",
+          "action": "Bà Tư chỉ tay vào cái bảng gỗ cắm trước tiệm tạp hóa",
+          "dialogue": "Hết nói nhé con",
+          "caption": "Luật là luật",
+          "sfx": "ding",
+          "prop": "sign",
+          "narration": "Bà Tư bán tạp hóa bảo đó là cái giá của việc cắm mặt vào màn hình.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "two_shot",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "confused",
+          "pose": "shrug",
+          "action": "Mít cố gắng ú ớ nói chuyện với Tí nhưng không phát ra âm thanh",
+          "dialogue": "...",
+          "caption": "Ú ớ không thành lời",
+          "sfx": "none",
+          "prop": "none",
+          "narration": "Tôi thử mở miệng gọi Tí nhưng cổ họng cứng ngắc, chẳng thốt ra nổi một chữ nào.",
+          "duration": 4.0
+        },
+        {
+          "setting": "school",
+          "shot": "medium",
+          "camera": "pan_left",
+          "speaker": "Tí",
+          "expression": "happy",
+          "pose": "hold",
+          "action": "Tí đưa cho Mít một mẩu giấy nhỏ để viết chữ",
+          "dialogue": "Viết ra đây đi Mít",
+          "caption": "Dùng giấy thay lời",
+          "sfx": "pop",
+          "prop": "book",
+          "narration": "Tí nhanh nhảu đưa cho tôi cuốn vở để viết thay vì nói.",
+          "duration": 4.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "close",
+          "camera": "shake",
+          "speaker": "Hùng",
+          "expression": "laugh",
+          "pose": "point",
+          "action": "Hùng to con đứng cười hô hố chế giễu Mít mất giọng",
+          "dialogue": "Đồ câm kìa!",
+          "caption": "Hùng cười cợt",
+          "sfx": "laugh",
+          "prop": "none",
+          "narration": "Hùng lập tức đến chọc ghẹo, tưởng tôi không thể làm gì được nữa.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "medium",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "angry",
+          "pose": "point",
+          "action": "Mít tức giận định mắng Hùng nhưng quên mất mình đang bị câm",
+          "dialogue": "Đồ... á!",
+          "caption": "Cố gắng phản bác",
+          "sfx": "gasp",
+          "prop": "none",
+          "narration": "Tôi bực lắm, định cãi lại một trận cho ra ngô ra khoai.",
+          "duration": 4.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "close",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "idle",
+          "action": "Mít vô tình thốt ra một từ bị ngọng nặng do quá gấp gáp",
+          "dialogue": "Hùng lém đém!",
+          "caption": "Nói ngọng bất ngờ",
+          "sfx": "boom",
+          "prop": "none",
+          "narration": "Nhưng vì quá vội, cái tật nói ngọng kinh điển bỗng nhiên bật ra phá vỡ lời nguyền.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "wide",
+          "camera": "pan_right",
+          "speaker": "Cô giáo Hạnh",
+          "expression": "happy",
+          "pose": "celebrate",
+          "action": "Cả lớp cười phá lên và tiếng nói của Mít quay trở lại bình thường",
+          "dialogue": "Được nói rồi!",
+          "caption": "Giọng nói trở lại",
+          "sfx": "ding",
+          "prop": "none",
+          "narration": "Giọng tôi hồi phục tức khắc nhờ một câu nói ngọng đúng thời điểm.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "medium",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "idle",
+          "action": "Mít cất điện thoại vào cặp và cười tươi đi cùng Tí",
+          "dialogue": "Chìa khóa ở ngay tật xấu!",
+          "caption": "Tạm biệt điện thoại",
+          "sfx": "pop",
+          "prop": "phone",
+          "narration": "Hóa ra đôi khi điểm yếu lại chính là thứ cứu mạng bạn khỏi luật lệ kỳ quặc.",
+          "duration": 4.0
+        }
+      ],
+      "twist": "Điểm yếu nói ngọng của Mít lại vô tình phá vỡ lời nguyền câm lặng của thị trấn.",
+      "moral": "Chấp nhận khuyết điểm của bản thân đôi khi lại là lối thoát bất ngờ.",
+      "thumbnail_text": "Mất tiếng vì điện thoại",
+      "description": "Luật thị trấn Bún cực kỳ lạ đời: dùng điện thoại nhiều sẽ bị câm. Mít phải làm sao đây? #mitot #thitranbun #hoathinh",
+      "tags": [
+        "thitranbun",
+        "hoathinh",
+        "truyencuoi",
+        "haihux",
+        "mit",
+        "hoathinh3d",
+        "cotruyen",
+        "shorts",
+        "truyenhinh",
+        "vietnam"
+      ],
+      "voiceover": "Ở thị trấn Bún, luật kỳ quặc nhất là ai dùng điện thoại quá nhiều sẽ bị câm ngay lập tức. Bà Tư bán tạp hóa bảo đó là cái giá của việc cắm mặt vào màn hình. Tôi thử mở miệng gọi Tí nhưng cổ họng cứng ngắc, chẳng thốt ra nổi một chữ nào. Tí nhanh nhảu đưa cho tôi cuốn vở để viết thay vì nói. Hùng lập tức đến chọc ghẹo, tưởng tôi không thể làm gì được nữa. Tôi bực lắm, định cãi lại một trận cho ra ngô ra khoai. Nhưng vì quá vội, cái tật nói ngọng kinh điển bỗng nhiên bật ra phá vỡ lời nguyền. Giọng tôi hồi phục tức khắc nhờ một câu nói ngọng đúng thời điểm. Hóa ra đôi khi điểm yếu lại chính là thứ cứu mạng bạn khỏi luật lệ kỳ quặc.",
+      "question": "Bạn đã bao giờ bị mất tiếng vì lướt điện thoại chưa?",
+      "kind": "story",
+      "series": "Ở thị trấn Bún...",
+      "beats": [
+        "Mất tiếng vì điện thoại",
+        "Luật là luật",
+        "Ú ớ không thành lời",
+        "Dùng giấy thay lời",
+        "Hùng cười cợt",
+        "Cố gắng phản bác",
+        "Nói ngọng bất ngờ",
+        "Giọng nói trở lại",
+        "Tạm biệt điện thoại"
+      ],
+      "world": {
+        "name": "Phố Thị Trấn Bún",
+        "description": "Con phố chính rợp bóng cây với tiệm tạp hoá Bà Tư và cổng trường học.",
+        "sky_color": "#8ecae6",
+        "ground_color": "#e9edc9",
+        "time_of_day": "day",
+        "weather": "clear",
+        "road": true,
+        "buildings": [
+          {
+            "x": -3.5,
+            "z": -7.5,
+            "width": 3.5,
+            "height": 5.5,
+            "depth": 2.5,
+            "color": "#f4e1c1",
+            "roof": "#d95d39"
+          },
+          {
+            "x": 3.2,
+            "z": -7.0,
+            "width": 3.2,
+            "height": 4.5,
+            "depth": 2.5,
+            "color": "#e8d5b7",
+            "roof": "#4a7c59"
+          },
+          {
+            "x": 0.0,
+            "z": -8.8,
+            "width": 2.8,
+            "height": 6.0,
+            "depth": 2.0,
+            "color": "#dce2c8",
+            "roof": "#3b5249"
+          }
+        ],
+        "props": [
+          {
+            "asset": "tree",
+            "x": -3.0,
+            "z": -4.5,
+            "scale": 1.3,
+            "color": "#4f772d",
+            "rotation": 0.0
+          },
+          {
+            "asset": "tree",
+            "x": 3.1,
+            "z": -4.0,
+            "scale": 1.2,
+            "color": "#4f772d",
+            "rotation": 45.0
+          },
+          {
+            "asset": "sign",
+            "x": -2.2,
+            "z": -2.5,
+            "scale": 1.0,
+            "color": "#bc6c25",
+            "rotation": 15.0
+          },
+          {
+            "asset": "stall",
+            "x": 2.5,
+            "z": -2.5,
+            "scale": 1.1,
+            "color": "#e07a5f",
+            "rotation": -20.0
+          },
+          {
+            "asset": "bench",
+            "x": -2.4,
+            "z": 0.5,
+            "scale": 1.0,
+            "color": "#8d5524",
+            "rotation": 90.0
+          },
+          {
+            "asset": "lamp",
+            "x": -2.6,
+            "z": 2.2,
+            "scale": 1.1,
+            "color": "#333533",
+            "rotation": 0.0
+          },
+          {
+            "asset": "lamp",
+            "x": 2.6,
+            "z": 2.2,
+            "scale": 1.1,
+            "color": "#333533",
+            "rotation": 0.0
+          },
+          {
+            "asset": "bike",
+            "x": 2.3,
+            "z": 0.8,
+            "scale": 0.9,
+            "color": "#e63946",
+            "rotation": -45.0
+          },
+          {
+            "asset": "flower",
+            "x": -3.2,
+            "z": -1.0,
+            "scale": 0.8,
+            "color": "#ffb703",
+            "rotation": 0.0
+          },
+          {
+            "asset": "crate",
+            "x": 3.0,
+            "z": -1.2,
+            "scale": 0.8,
+            "color": "#dda15e",
+            "rotation": 10.0
+          }
+        ],
+        "palette": [
+          "#8ecae6",
+          "#e9edc9",
+          "#d95d39",
+          "#4f772d",
+          "#ffb703"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "setting": "town_street",
+        "shot": "wide",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "run",
+        "action": "Mít cầm điện thoại chạy hớt hơ hớt hải trên phố",
+        "dialogue": "Ôi không!",
+        "caption": "Mất tiếng vì điện thoại",
+        "sfx": "whoosh",
+        "prop": "phone",
+        "narration": "Ở thị trấn Bún, luật kỳ quặc nhất là ai dùng điện thoại quá nhiều sẽ bị câm ngay lập tức.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "medium",
+        "camera": "zoom_in",
+        "speaker": "Bà Tư",
+        "expression": "smug",
+        "pose": "point",
+        "action": "Bà Tư chỉ tay vào cái bảng gỗ cắm trước tiệm tạp hóa",
+        "dialogue": "Hết nói nhé con",
+        "caption": "Luật là luật",
+        "sfx": "ding",
+        "prop": "sign",
+        "narration": "Bà Tư bán tạp hóa bảo đó là cái giá của việc cắm mặt vào màn hình.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "two_shot",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "confused",
+        "pose": "shrug",
+        "action": "Mít cố gắng ú ớ nói chuyện với Tí nhưng không phát ra âm thanh",
+        "dialogue": "...",
+        "caption": "Ú ớ không thành lời",
+        "sfx": "none",
+        "prop": "none",
+        "narration": "Tôi thử mở miệng gọi Tí nhưng cổ họng cứng ngắc, chẳng thốt ra nổi một chữ nào.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "medium",
+        "camera": "pan_left",
+        "speaker": "Tí",
+        "expression": "happy",
+        "pose": "hold",
+        "action": "Tí đưa cho Mít một mẩu giấy nhỏ để viết chữ",
+        "dialogue": "Viết ra đây đi Mít",
+        "caption": "Dùng giấy thay lời",
+        "sfx": "pop",
+        "prop": "book",
+        "narration": "Tí nhanh nhảu đưa cho tôi cuốn vở để viết thay vì nói.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "close",
+        "camera": "shake",
+        "speaker": "Hùng",
+        "expression": "laugh",
+        "pose": "point",
+        "action": "Hùng to con đứng cười hô hố chế giễu Mít mất giọng",
+        "dialogue": "Đồ câm kìa!",
+        "caption": "Hùng cười cợt",
+        "sfx": "laugh",
+        "prop": "none",
+        "narration": "Hùng lập tức đến chọc ghẹo, tưởng tôi không thể làm gì được nữa.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "medium",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "angry",
+        "pose": "point",
+        "action": "Mít tức giận định mắng Hùng nhưng quên mất mình đang bị câm",
+        "dialogue": "Đồ... á!",
+        "caption": "Cố gắng phản bác",
+        "sfx": "gasp",
+        "prop": "none",
+        "narration": "Tôi bực lắm, định cãi lại một trận cho ra ngô ra khoai.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "close",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "idle",
+        "action": "Mít vô tình thốt ra một từ bị ngọng nặng do quá gấp gáp",
+        "dialogue": "Hùng lém đém!",
+        "caption": "Nói ngọng bất ngờ",
+        "sfx": "boom",
+        "prop": "none",
+        "narration": "Nhưng vì quá vội, cái tật nói ngọng kinh điển bỗng nhiên bật ra phá vỡ lời nguyền.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "wide",
+        "camera": "pan_right",
+        "speaker": "Cô giáo Hạnh",
+        "expression": "happy",
+        "pose": "celebrate",
+        "action": "Cả lớp cười phá lên và tiếng nói của Mít quay trở lại bình thường",
+        "dialogue": "Được nói rồi!",
+        "caption": "Giọng nói trở lại",
+        "sfx": "ding",
+        "prop": "none",
+        "narration": "Giọng tôi hồi phục tức khắc nhờ một câu nói ngọng đúng thời điểm.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "medium",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "idle",
+        "action": "Mít cất điện thoại vào cặp và cười tươi đi cùng Tí",
+        "dialogue": "Chìa khóa ở ngay tật xấu!",
+        "caption": "Tạm biệt điện thoại",
+        "sfx": "pop",
+        "prop": "phone",
+        "narration": "Hóa ra đôi khi điểm yếu lại chính là thứ cứu mạng bạn khỏi luật lệ kỳ quặc.",
+        "duration": 4.0,
+        "search": ""
+      }
+    ],
+    "error": "",
+    "youtube_id": "QLCR4ON4_vE",
+    "youtube_url": "https://www.youtube.com/watch?v=QLCR4ON4_vE",
+    "created_at": "2026-12-07T06:07:24.268917+00:00",
+    "updated_at": "2026-12-07T06:20:33.124382+00:00",
+    "stages": {
+      "story": {
+        "ok": true,
+        "detail": "9 scenes · world=Phố Thị Trấn Bún",
+        "at": "2026-12-07T06:07:24.426593+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "637 chars",
+        "at": "2026-12-07T06:07:24.615259+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "40.3s vi-VN-NamMinhNeural 9 cau",
+        "at": "2026-12-07T06:08:08.378832+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T06:08:09.698582+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "toon3d 9 scenes 5604879 bytes",
+        "at": "2026-12-07T06:19:38.953682+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: motion-first-frame, first-word-instant",
+        "at": "2026-12-07T06:19:39.015581+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 40.3s 10802993 bytes",
+        "at": "2026-12-07T06:20:25.362368+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=QLCR4ON4_vE",
+        "at": "2026-12-07T06:20:28.443044+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaYusHAhrRCySwMHHnUiu1CBgb2LoXXMJ20lgXrKyuY6IxL-w5UPjpZ4so_54Q",
+        "at": "2026-12-07T06:20:29.514400+00:00"
+      },
+      "thumbnail": {
+        "ok": true,
+        "detail": "bo qua: kenh chua duoc cap quyen custom thumbnail",
+        "at": "2026-12-07T06:20:30.691088+00:00"
+      },
+      "comment": {
+        "ok": true,
+        "detail": "UgwvUPRRG5Osuco4Wrp4AaABAg",
+        "at": "2026-12-07T06:20:31.535982+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 409 {\n  \"error\": {\n    \"code\": 409,\n    \"message\": \"The operation was aborted.\",\n    \"errors\": [\n      {\n        \"domain\": \"youtube.CoreErrorDomain\",\n        \"reason\": \"SERVICE_UN",
+        "at": "2026-12-07T06:20:32.880377+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "500/10000 used today",
+        "at": "2026-12-07T06:20:32.940940+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T06:20:33.124364+00:00"
+      }
+    }
+  },
+  {
     "id": "0d66c223fb",
     "kind": "story",
     "channel": "Channel3",
