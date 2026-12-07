@@ -1,5 +1,191 @@
 [
   {
+    "id": "7d87ceff24",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "done",
+    "title": "The King Who Lost His Entire Army to Hiccups",
+    "idea": {
+      "title": "The King Who Lost His Entire Army to Hiccups",
+      "hook": "In 1718, King Charles XII of Sweden faced a tragic end—not from enemy blades, but from a fatal medical mystery during a siege.",
+      "beats": [
+        "The brilliant warrior king was commanding the cold trenches of Fredriksten Fortress in Norway.",
+        "Struck by a sudden, violent bout of hiccups that baffled his royal physicians, he refused to rest.",
+        "While leaning over the parapet to inspect his troops, a mysterious bullet struck him down instantly.",
+        "His sudden death shattered the Swedish Empire forever, proving that even conquerors can fall to the frailties of the human body."
+      ],
+      "keywords": [
+        "king charles xii portrait",
+        "swedish history painting",
+        "eighteenth century engraving",
+        "military siege art",
+        "royal death painting"
+      ],
+      "tags": [
+        "history",
+        "documentary",
+        "swedish empire",
+        "historical figures",
+        "shorts"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "In 1718, King Charles XII faced a fatal medical mystery during a siege.",
+        "search": "king charles xii portrait oil painting",
+        "caption": "Did hiccups destroy an empire?"
+      },
+      {
+        "narration": "The brilliant warrior king commanded the freezing trenches of Fredriksten Fortress in Norway.",
+        "search": "military siege art eighteenth century engraving",
+        "caption": "Trapped in the frozen trenches of Norway"
+      },
+      {
+        "narration": "On December 11, 1718, he was struck by a sudden, violent bout of hiccups.",
+        "search": "swedish history painting royal figures",
+        "caption": "Struck down by violent hiccups"
+      },
+      {
+        "narration": "His royal physicians were completely baffled by the relentless spasms.",
+        "search": "eighteenth century medical manuscript illustration",
+        "caption": "Baffling the royal physicians"
+      },
+      {
+        "narration": "Despite the severe physical toll, the stubborn monarch refused to rest.",
+        "search": "battlefield commander oil painting historical",
+        "caption": "Refusing to step down"
+      },
+      {
+        "narration": "He leaned dangerously over the trench parapet to inspect his frontline troops.",
+        "search": "historic fortress wall fortification engraving",
+        "caption": "Inspecting the frontline troops"
+      },
+      {
+        "narration": "While exposed, a fatal bullet struck him down instantly in the darkness.",
+        "search": "royal death painting historical tragedy",
+        "caption": "A mysterious bullet strikes"
+      },
+      {
+        "narration": "His sudden demise left the Swedish military completely leaderless and vulnerable.",
+        "search": "eighteenth century army camp oil painting",
+        "caption": "An empire left without a leader"
+      },
+      {
+        "narration": "Following his death in 1718, panic swept the Swedish ranks at Fredriksten Fortress, forcing an immediate retreat.",
+        "search": "fredriksten fortress siege 18th century engraving",
+        "caption": "Panic forced the leaderless Swedish army to abandon the siege."
+      },
+      {
+        "narration": "The sudden disaster crippled Sweden's military campaign, ultimately ending the Great Northern War and its imperial dominance.",
+        "search": "great northern war battle 18th century oil painting",
+        "caption": "Sweden surrendered vast territories, ending its era as a superpower."
+      },
+      {
+        "narration": "A sudden bodily distraction cost King Charles XII his life, dissolving an entire empire in a single moment.",
+        "search": "king charles xii sweden portrait oil painting",
+        "caption": "A single physical lapse destroyed a monarch and his empire forever."
+      },
+      {
+        "narration": "In 1718, King Charles XII of Sweden faced a fatal medical mystery during a siege.",
+        "search": "king charles xii portrait oil painting",
+        "caption": "Did a strange ailment doom a warrior king?"
+      }
+    ],
+    "error": "",
+    "youtube_id": "-2cz98xAQVU",
+    "youtube_url": "https://www.youtube.com/watch?v=-2cz98xAQVU",
+    "created_at": "2026-12-07T01:34:42.359689+00:00",
+    "updated_at": "2026-12-07T01:41:29.452569+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-07T01:36:56.404062+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "420 chars (cat 226 de vua 55s)",
+        "at": "2026-12-07T01:38:42.815191+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "28.5s en-US-GuyNeural 6 cau",
+        "at": "2026-12-07T01:38:45.241021+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T01:38:46.200717+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-07T01:40:32.346105+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-07T01:40:32.405062+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 28.5s 15609486 bytes",
+        "at": "2026-12-07T01:41:24.033731+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=-2cz98xAQVU",
+        "at": "2026-12-07T01:41:26.097920+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaaZkI6WGVbbeLHo5nFfPTuqfRf3NvBsthC2qODXpXlNuWxQpbh5",
+        "at": "2026-12-07T01:41:27.167118+00:00"
+      },
+      "thumbnail": {
+        "ok": false,
+        "detail": "thumbnail failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"mess",
+        "at": "2026-12-07T01:41:28.239540+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-07T01:41:28.488482+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'resource.snippet.resource_id' (type.googleapis.com/youtube.api.v3.ResourceId), \\\"-2cz98xAQVU\\\"\",\n    \"errors\"",
+        "at": "2026-12-07T01:41:29.224638+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "450/10000 used today",
+        "at": "2026-12-07T01:41:29.281458+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T01:41:29.452554+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/6790399/pexels-photo-6790399.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17150850/pexels-photo-17150850.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33015294/pexels-photo-33015294.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31880175/pexels-photo-31880175.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9267449/pexels-photo-9267449.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/14313352/pexels-photo-14313352.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8192749/pexels-photo-8192749.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/18326129/pexels-photo-18326129.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/17986019/pexels-photo-17986019.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/9439252/pexels-photo-9439252.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8968526/pexels-photo-8968526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/8792984/pexels-photo-8792984.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "76f515fecd",
     "kind": "short",
     "channel": "Channel2",
