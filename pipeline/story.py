@@ -160,6 +160,10 @@ Yêu cầu bắt buộc:
   KHÔNG ghép từ rời, KHÔNG bắt đầu bằng "Luật", KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
 - Hình ảnh 3D toon: mỗi scene chọn setting/shot/camera/prop/expression/pose
   trong đúng danh sách; thêm "other" nếu two_shot.
+- Bắt buộc dùng ÍT NHẤT 4 bối cảnh khác nhau trong 14-18 scene (ví dụ:
+  town_street, shop, house, alley, market, kitchen, park, school, classroom,
+  bedroom). Không quá 3 scene liên tiếp cùng một bối cảnh; phải có ít nhất
+  một ngoại cảnh và một nội cảnh.
 - Không bạo lực máu me, không tục tĩu, không chính trị, an toàn 13+.
 - Tránh trùng ý tưởng với các tập gần đây:
 {recent}
@@ -421,6 +425,31 @@ def _generate_world(episode: dict) -> dict:
         return _normalize_world(_fallback_world())
 
 
+SETTING_POOL = [
+    "town_street", "shop", "house", "alley", "market",
+    "kitchen", "park", "school", "classroom", "bedroom",
+]
+
+
+def _diversify_settings(scenes: list[dict]) -> None:
+    counts = {}
+    for scene in scenes:
+        key = str(scene.get("setting") or "town_street")
+        counts[key] = counts.get(key, 0) + 1
+    if len(counts) >= 3 and max(counts.values()) <= max(4, len(scenes) // 3):
+        return
+    dominant = max(counts, key=counts.get)
+    plan = [
+        "town_street", dominant, dominant, "alley", "house", dominant,
+        "market", "house", "alley", "house", "town_street", dominant,
+        "house", "town_street",
+    ]
+    for index, scene in enumerate(scenes):
+        if index == 0:
+            continue
+        scene["setting"] = plan[index % len(plan)]
+
+
 def _normalize(data: dict) -> dict:
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if len(scenes) < 8:
@@ -442,6 +471,7 @@ def _normalize(data: dict) -> dict:
             s["duration"] = max(3.0, min(float(s.get("duration") or 4.8), 6.5))
         except (TypeError, ValueError):
             s["duration"] = 4.8
+    _diversify_settings(scenes)
     data["scenes"] = scenes
     if not (data.get("voiceover") or "").strip():
         data["voiceover"] = " ".join(s["narration"] for s in scenes)

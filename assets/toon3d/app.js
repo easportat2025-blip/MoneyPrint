@@ -345,25 +345,30 @@ function buildClassroom() {
   });
 }
 
-function buildShop() {
-  addRoom(0xb88755, 0xf6e3b4);
-  addClock(3.6, 3.3, -4.45);
-  addPlant(-4.7, -2.7, 1.0);
+function buildShop(variant = 0) {
+  const shift = ((variant % 3) - 1) * 0.35;
+  const tone = (variant + EP_SEED) % 3;
+  const walls = [0xf6e3b4, 0xf0dcc0, 0xe8d2b0];
+  addRoom(0xb88755, walls[tone]);
+  addPoster(-4.6, 2.65, -4.45, [0x7ccf78, 0x5fb5e8, 0xf2c94c][tone]);
+  addClock(3.6 + shift, 3.3, -4.45);
+  addPlant(-4.7 + shift, -2.7 + (variant % 2) * 0.35, 1.0);
   for (const y of [1.0, 2.05, 3.1]) {
-    addBox(setGroup, 0x8a5a34, 0, y, -4.35, 8.5, 0.16, 0.55, { roughness: 0.9 });
+    addBox(setGroup, 0x8a5a34, shift, y, -4.35, 8.5, 0.16, 0.55, { roughness: 0.9 });
     for (let i = 0; i < 7; i += 1) {
       const colors = [0xef6c5a, 0x5fb5e8, 0xf2c94c, 0x7ccf78, 0xd98ad9];
-      addBox(setGroup, colors[i % colors.length], -3.0 + i * 1.0, y + 0.3, -4.15, 0.45, 0.55, 0.3, {
+      addBox(setGroup, colors[(i + tone) % colors.length], shift - 3.0 + i * 1.0, y + 0.3, -4.15, 0.45, 0.55, 0.3, {
         roughness: 0.7,
       });
     }
   }
-  addBox(setGroup, 0x9a6338, 0, 0.95, -1.35, 5.6, 0.22, 1.1, { roughness: 0.9 });
-  addBox(setGroup, 0x7a4b2a, 0, 0.45, -1.35, 5.2, 0.9, 0.9, { roughness: 0.9 });
-  addBox(setGroup, 0x3a3f47, 1.9, 1.25, -1.35, 0.65, 0.4, 0.5, { metalness: 0.3, roughness: 0.5 });
-  addBox(setGroup, 0xffe9a8, 0, 3.65, -4.48, 2.4, 0.5, 0.06, {
+  addBox(setGroup, 0x9a6338, shift * 0.5, 0.95, -1.35, 5.6, 0.22, 1.1, { roughness: 0.9 });
+  addBox(setGroup, 0x7a4b2a, shift * 0.5, 0.45, -1.35, 5.2, 0.9, 0.9, { roughness: 0.9 });
+  addBox(setGroup, 0x3a3f47, 1.9 + shift, 1.25, -1.35, 0.65, 0.4, 0.5, { metalness: 0.3, roughness: 0.5 });
+  addBox(setGroup, 0xffe9a8, shift, 3.65, -4.48, 2.4, 0.5, 0.06, {
     emissive: 0xffd54f, emissiveIntensity: 0.35, castShadow: false,
   });
+  addBox(setGroup, 0xb9854e, -4.8 + shift, 0.4, 1.8, 0.8, 0.8, 0.8, { roughness: 0.9 });
 }
 
 function buildHouse() {
@@ -814,7 +819,7 @@ function buildSet(setting) {
     return;
   }
   if (setting === 'classroom') buildClassroom();
-  else if (setting === 'shop') buildShop();
+  else if (setting === 'shop') buildShop(use);
   else if (setting === 'house') buildHouse();
   else if (setting === 'kitchen') buildKitchen();
   else if (setting === 'bedroom') buildBedroom();
@@ -1175,6 +1180,14 @@ function addProp(key, s) {
   currentProp = group;
 }
 
+function episodeSeed() {
+  let seed = 0;
+  for (const ch of String(OVERLAY.title || '')) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+  return seed;
+}
+
+const EP_SEED = episodeSeed();
+
 function buildScene(index) {
   const s = SCENES[index];
   currentScene = index;
@@ -1225,6 +1238,10 @@ function updateCamera(s, local, p, t) {
   let z = b.z;
   let tx = 0;
   let ty = b.ty;
+  const jitter = ((currentScene * 7 + EP_SEED) % 5) - 2;
+  x += jitter * 0.08;
+  z += ((currentScene % 3) - 1) * 0.08;
+  tx += jitter * 0.025;
   if (s.camera === 'zoom_in') z -= 0.95 * p;
   else if (s.camera === 'zoom_out') z += 0.95 * p;
   else if (s.camera === 'pan_left') { x = 0.85 * p; tx = -0.25 * p; }
