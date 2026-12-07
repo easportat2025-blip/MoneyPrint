@@ -3,8 +3,6 @@ name: long
 on:
   # ACC A (ReZain) tam khoa: YouTube refresh token da bi thu hoi (invalid_grant).
   # Mo lai bang cach bo comment dong nay.
-  repository_dispatch:
-    types: [long-video]
   workflow_dispatch:
 
 permissions:

@@ -3,8 +3,6 @@
 # Acc 1 is now a LONG-FORM channel (see long.yml, daily 22:00 VN).
 # Space shorts are retired; this file stays for manual one-off experiments only.
 on:
-  repository_dispatch:
-    types: [short-acc1]
   workflow_dispatch:
     inputs:
       count:

@@ -1,14 +1,6 @@
 ﻿name: shorts-acc2
 
 on:
-  schedule:
-    - cron: "30 17 * * *"
-    - cron: "0 20 * * *"
-    - cron: "30 22 * * *"
-    - cron: "0 1 * * *"
-    - cron: "30 3 * * *"
-  repository_dispatch:
-    types: [short-acc2]
   workflow_dispatch:
     inputs:
       count:

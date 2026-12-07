@@ -1,8 +1,6 @@
 name: long-acc2
 
 on:
-  schedule:
-    - cron: "0 14 * * *"
   workflow_dispatch:
 
 permissions:
