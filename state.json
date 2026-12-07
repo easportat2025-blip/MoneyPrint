@@ -1,5 +1,585 @@
 [
   {
+    "id": "e31f32f762",
+    "kind": "story",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Luật ăn nhanh ở thị trấn Bún",
+    "idea": {
+      "title": "Luật ăn nhanh ở thị trấn Bún",
+      "hook": "Ăn nhanh để về sớm á?",
+      "rule": "Ở thị trấn Bún, ai ăn xong bát mì đầu tiên sẽ được tan học về nhà ngay lập tức.",
+      "logline": "Mít cố gắng nuốt thật nhanh tô mì nóng để về sớm nhưng lại gặp rắc rối.",
+      "characters": [
+        "Mít",
+        "Tí",
+        "Hùng",
+        "Cô giáo Hạnh"
+      ],
+      "scenes": [
+        {
+          "setting": "classroom",
+          "shot": "medium",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "point",
+          "action": "Mít chỉ tay vào bảng thông báo quy định mới của lớp học.",
+          "dialogue": "Ăn nhanh về sớm thật á?",
+          "caption": "Luật ăn nhanh",
+          "sfx": "ding",
+          "prop": "sign",
+          "narration": "Ở thị trấn Bún, ai ăn xong bát mì đầu tiên sẽ được tan học về nhà ngay lập tức.",
+          "duration": 5.0
+        },
+        {
+          "setting": "kitchen",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "confused",
+          "pose": "hold",
+          "action": "Mít nhìn tô mì nóng bốc khói với vẻ mặt lo lắng.",
+          "dialogue": "Nóng thế này sao nuốt?",
+          "caption": "Tô mì khổng lồ",
+          "sfx": "whoosh",
+          "prop": "bowl",
+          "narration": "Tôi nhìn tô mì bốc khói nghi ngút mà nuốt nước bọt.",
+          "duration": 4.0
+        },
+        {
+          "setting": "kitchen",
+          "shot": "wide",
+          "camera": "shake",
+          "speaker": "Hùng",
+          "expression": "smug",
+          "pose": "run",
+          "action": "Hùng vừa chạy vừa húp mì sùm sụp cạnh bàn của Mít.",
+          "dialogue": "Nhường tao về trước nhé!",
+          "caption": "Hùng ăn siêu tốc",
+          "sfx": "boom",
+          "prop": "bowl",
+          "narration": "Hùng to con lập tức húp xì xụp để tranh giành vị trí số một.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "medium",
+          "camera": "pan_left",
+          "speaker": "Tí",
+          "expression": "laugh",
+          "pose": "point",
+          "action": "Tí cười lớn và chỉ vào cái miệng bị bỏng của Mít.",
+          "dialogue": "Mít ngọng quá ăn chậm rồi!",
+          "caption": "Tí cổ vũ",
+          "sfx": "laugh",
+          "prop": "none",
+          "narration": "Tí đứng ngoài cười hô hố vì tôi cứ lúng túng mãi.",
+          "duration": 4.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "close",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "sad",
+          "pose": "shrug",
+          "action": "Mít nhăn mặt vì lưỡi bị bỏng do ăn quá vội.",
+          "dialogue": "Ái chà, phỏng lưỡi tôi rồi!",
+          "caption": "Phỏng lưỡi đau quá",
+          "sfx": "gasp",
+          "prop": "none",
+          "narration": "Vì vội vàng, tôi phỏng cả lưỡi và không thể nuốt nổi một miếng nào nữa.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "two_shot",
+          "camera": "zoom_out",
+          "speaker": "Cô giáo Hạnh",
+          "expression": "neutral",
+          "pose": "idle",
+          "action": "Cô giáo Hạnh đứng đếm giờ và nhìn đồng hồ trên tay.",
+          "dialogue": "Hết giờ ăn nhanh rồi các em.",
+          "caption": "Hết giờ thử thách",
+          "sfx": "ding",
+          "prop": "clock",
+          "narration": "Hết thời gian quy định, ai nấy đều ôm bụng nhăn nhó.",
+          "duration": 4.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "medium",
+          "camera": "static",
+          "speaker": "Hùng",
+          "expression": "tired",
+          "pose": "facepalm",
+          "action": "Hùng ôm bụng nhăn nhó vì ăn quá nhanh bị đau dạ dày.",
+          "dialogue": "Ôi đau bụng quá đi mất.",
+          "caption": "Ăn nhanh đau bụng",
+          "sfx": "pop",
+          "prop": "none",
+          "narration": "Hùng vì ăn nhanh quá nên giờ đang ôm bụng kêu trời.",
+          "duration": 4.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "point",
+          "action": "Mít từ tốn húp từng thìa nước dùng nhỏ một cách ngon lành.",
+          "dialogue": "Ăn chậm mới là chân ái.",
+          "caption": "Bí quyết ăn chậm",
+          "sfx": "ding",
+          "prop": "bowl",
+          "narration": "Còn tôi, nhờ ăn chậm rãi nên thưởng thức trọn vẹn hương vị tô mì.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "wide",
+          "camera": "static",
+          "speaker": "Cô giáo Hạnh",
+          "expression": "happy",
+          "pose": "point",
+          "action": "Cô giáo tuyên bố người chiến thắng không phải ai ăn nhanh nhất.",
+          "dialogue": "Mít ăn sạch bát được thưởng.",
+          "caption": "Mít chiến thắng",
+          "sfx": "boom",
+          "prop": "sign",
+          "narration": "Bất ngờ thay, luật phụ quy định ai ăn sạch và không bỏ thừa mới là người thắng.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "wide",
+          "camera": "pan_right",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "run",
+          "action": "Mít vui vẻ đi về nhà trong sự ngỡ ngàng của Tí và Hùng.",
+          "dialogue": "Về nhà thôi nào các bạn ơi!",
+          "caption": "Thong thả đi về",
+          "sfx": "whoosh",
+          "prop": "none",
+          "narration": "Cuối cùng, kẻ ăn chậm lại là người thảnh thơi ra về trước nhất.",
+          "duration": 4.0
+        }
+      ],
+      "twist": "Kẻ ăn nhanh nhất bị đau bụng, còn người ăn chậm nhất lại chiến thắng nhờ quy định ẩn về sự sạch sẽ.",
+      "moral": "Chậm mà chắc còn hơn nhanh mà hỏng việc.",
+      "thumbnail_text": "Luật ăn nhanh ở thị trấn Bún",
+      "description": "Ở thị trấn Bún, luật ăn nhanh tưởng giúp về sớm hóa ra lại là cái bẫy. Xem ngay Mít xử lý thế nào nhé! #thitranbun #mit #hoathinh",
+      "tags": [
+        "thitranbun",
+        "mit",
+        "hoathinh3d",
+        "truyengontinh",
+        "hoathinhvuinhon",
+        "storiestok",
+        "funny",
+        "shorts",
+        "hoathinh",
+        "truyenhinh",
+        "vietnam"
+      ],
+      "voiceover": "Ăn nhanh để về sớm á? Ở thị trấn Bún, ai ăn xong bát mì đầu tiên sẽ được tan học về nhà ngay lập tức. Tôi nhìn tô mì bốc khói nghi ngút mà nuốt nước bọt. Hùng to con lập tức húp xì xụp để tranh giành vị trí số một. Tí đứng ngoài cười hô hố vì tôi cứ lúng túng mãi. Vì vội vàng, tôi phỏng cả lưỡi và không thể nuốt nổi một miếng nào nữa. Hết thời gian quy định, ai nấy đều ôm bụng nhăn nhó. Hùng vì ăn nhanh quá nên giờ đang ôm bụng kêu trời. Còn tôi, nhờ ăn chậm rãi nên thưởng thức trọn vẹn hương vị tô mì. Bất ngờ thay, luật phụ quy định ai ăn sạch và không bỏ thừa mới là người thắng. Cuối cùng, kẻ ăn chậm lại là người thảnh thơi ra về trước nhất. Ăn nhanh để về sớm á?",
+      "question": "Bạn thích ăn nhanh hay ăn chậm?",
+      "kind": "story",
+      "series": "Ở thị trấn Bún...",
+      "beats": [
+        "Luật ăn nhanh",
+        "Tô mì khổng lồ",
+        "Hùng ăn siêu tốc",
+        "Tí cổ vũ",
+        "Phỏng lưỡi đau quá",
+        "Hết giờ thử thách",
+        "Ăn nhanh đau bụng",
+        "Bí quyết ăn chậm",
+        "Mít chiến thắng",
+        "Thong thả đi về"
+      ],
+      "world": {
+        "name": "Thị trấn Bún",
+        "description": "Thị trấn nhỏ với chợ, trường học và những luật kỳ quặc.",
+        "sky_color": "#8fd3ff",
+        "ground_color": "#7ccf78",
+        "time_of_day": "day",
+        "weather": "clear",
+        "road": true,
+        "buildings": [
+          {
+            "x": -5.4,
+            "z": -8.2,
+            "width": 3.0,
+            "height": 5.6,
+            "depth": 2.2,
+            "color": "#f0b35a",
+            "roof": "#7a4b2a"
+          },
+          {
+            "x": -1.7,
+            "z": -8.8,
+            "width": 2.5,
+            "height": 7.0,
+            "depth": 2.0,
+            "color": "#8ec9e8",
+            "roof": "#3d6d8c"
+          },
+          {
+            "x": 2.1,
+            "z": -8.4,
+            "width": 2.7,
+            "height": 5.1,
+            "depth": 2.1,
+            "color": "#e38f93",
+            "roof": "#7a3d43"
+          },
+          {
+            "x": 5.5,
+            "z": -8.0,
+            "width": 2.6,
+            "height": 4.2,
+            "depth": 2.0,
+            "color": "#9bd39c",
+            "roof": "#3f7042"
+          }
+        ],
+        "props": [
+          {
+            "asset": "tree",
+            "x": -3.4,
+            "z": -2.2,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "tree",
+            "x": 3.4,
+            "z": -2.2,
+            "scale": 1.1,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "lamp",
+            "x": -3.4,
+            "z": 1.2,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "lamp",
+            "x": 3.4,
+            "z": 1.2,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "stall",
+            "x": -3.2,
+            "z": -2.4,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "stall",
+            "x": 3.2,
+            "z": -2.4,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "bench",
+            "x": -3.4,
+            "z": 0.8,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "flower",
+            "x": 3.4,
+            "z": 0.6,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "sign",
+            "x": 1.2,
+            "z": -2.8,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          },
+          {
+            "asset": "bush",
+            "x": -3.4,
+            "z": 1.4,
+            "scale": 1.0,
+            "color": "",
+            "rotation": 0.0
+          }
+        ],
+        "palette": [
+          "#8fd3ff",
+          "#7ccf78",
+          "#f0b35a",
+          "#e38f93",
+          "#7a4b2a"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "setting": "classroom",
+        "shot": "medium",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "point",
+        "action": "Mít chỉ tay vào bảng thông báo quy định mới của lớp học.",
+        "dialogue": "Ăn nhanh về sớm thật á?",
+        "caption": "Luật ăn nhanh",
+        "sfx": "ding",
+        "prop": "sign",
+        "narration": "Ở thị trấn Bún, ai ăn xong bát mì đầu tiên sẽ được tan học về nhà ngay lập tức.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "kitchen",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "confused",
+        "pose": "hold",
+        "action": "Mít nhìn tô mì nóng bốc khói với vẻ mặt lo lắng.",
+        "dialogue": "Nóng thế này sao nuốt?",
+        "caption": "Tô mì khổng lồ",
+        "sfx": "whoosh",
+        "prop": "bowl",
+        "narration": "Tôi nhìn tô mì bốc khói nghi ngút mà nuốt nước bọt.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "kitchen",
+        "shot": "wide",
+        "camera": "shake",
+        "speaker": "Hùng",
+        "expression": "smug",
+        "pose": "run",
+        "action": "Hùng vừa chạy vừa húp mì sùm sụp cạnh bàn của Mít.",
+        "dialogue": "Nhường tao về trước nhé!",
+        "caption": "Hùng ăn siêu tốc",
+        "sfx": "boom",
+        "prop": "bowl",
+        "narration": "Hùng to con lập tức húp xì xụp để tranh giành vị trí số một.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "medium",
+        "camera": "pan_left",
+        "speaker": "Tí",
+        "expression": "laugh",
+        "pose": "point",
+        "action": "Tí cười lớn và chỉ vào cái miệng bị bỏng của Mít.",
+        "dialogue": "Mít ngọng quá ăn chậm rồi!",
+        "caption": "Tí cổ vũ",
+        "sfx": "laugh",
+        "prop": "none",
+        "narration": "Tí đứng ngoài cười hô hố vì tôi cứ lúng túng mãi.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "close",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "sad",
+        "pose": "shrug",
+        "action": "Mít nhăn mặt vì lưỡi bị bỏng do ăn quá vội.",
+        "dialogue": "Ái chà, phỏng lưỡi tôi rồi!",
+        "caption": "Phỏng lưỡi đau quá",
+        "sfx": "gasp",
+        "prop": "none",
+        "narration": "Vì vội vàng, tôi phỏng cả lưỡi và không thể nuốt nổi một miếng nào nữa.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "two_shot",
+        "camera": "zoom_out",
+        "speaker": "Cô giáo Hạnh",
+        "expression": "neutral",
+        "pose": "idle",
+        "action": "Cô giáo Hạnh đứng đếm giờ và nhìn đồng hồ trên tay.",
+        "dialogue": "Hết giờ ăn nhanh rồi các em.",
+        "caption": "Hết giờ thử thách",
+        "sfx": "ding",
+        "prop": "clock",
+        "narration": "Hết thời gian quy định, ai nấy đều ôm bụng nhăn nhó.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "medium",
+        "camera": "static",
+        "speaker": "Hùng",
+        "expression": "tired",
+        "pose": "facepalm",
+        "action": "Hùng ôm bụng nhăn nhó vì ăn quá nhanh bị đau dạ dày.",
+        "dialogue": "Ôi đau bụng quá đi mất.",
+        "caption": "Ăn nhanh đau bụng",
+        "sfx": "pop",
+        "prop": "none",
+        "narration": "Hùng vì ăn nhanh quá nên giờ đang ôm bụng kêu trời.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "point",
+        "action": "Mít từ tốn húp từng thìa nước dùng nhỏ một cách ngon lành.",
+        "dialogue": "Ăn chậm mới là chân ái.",
+        "caption": "Bí quyết ăn chậm",
+        "sfx": "ding",
+        "prop": "bowl",
+        "narration": "Còn tôi, nhờ ăn chậm rãi nên thưởng thức trọn vẹn hương vị tô mì.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "wide",
+        "camera": "static",
+        "speaker": "Cô giáo Hạnh",
+        "expression": "happy",
+        "pose": "point",
+        "action": "Cô giáo tuyên bố người chiến thắng không phải ai ăn nhanh nhất.",
+        "dialogue": "Mít ăn sạch bát được thưởng.",
+        "caption": "Mít chiến thắng",
+        "sfx": "boom",
+        "prop": "sign",
+        "narration": "Bất ngờ thay, luật phụ quy định ai ăn sạch và không bỏ thừa mới là người thắng.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "wide",
+        "camera": "pan_right",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "run",
+        "action": "Mít vui vẻ đi về nhà trong sự ngỡ ngàng của Tí và Hùng.",
+        "dialogue": "Về nhà thôi nào các bạn ơi!",
+        "caption": "Thong thả đi về",
+        "sfx": "whoosh",
+        "prop": "none",
+        "narration": "Cuối cùng, kẻ ăn chậm lại là người thảnh thơi ra về trước nhất.",
+        "duration": 4.0,
+        "search": ""
+      }
+    ],
+    "error": "",
+    "youtube_id": "KbGUQjVdDww",
+    "youtube_url": "https://www.youtube.com/watch?v=KbGUQjVdDww",
+    "created_at": "2026-12-07T08:49:58.589418+00:00",
+    "updated_at": "2026-12-07T09:03:58.211389+00:00",
+    "stages": {
+      "story": {
+        "ok": true,
+        "detail": "10 scenes · world=Thị trấn Bún",
+        "at": "2026-12-07T08:49:58.745002+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "673 chars",
+        "at": "2026-12-07T08:49:58.935532+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "46.9s vi-VN-NamMinhNeural 12 cau",
+        "at": "2026-12-07T08:50:47.240608+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T08:50:48.712891+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "toon3d 10 scenes 5851697 bytes",
+        "at": "2026-12-07T09:02:56.093392+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-07T09:02:56.159201+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 46.9s 11687012 bytes",
+        "at": "2026-12-07T09:03:49.970306+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=KbGUQjVdDww",
+        "at": "2026-12-07T09:03:52.636498+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDab9az21A69IXEnqGyaey7WC-uLonibRW_lM2HxhGhWAqeWXueuTzzBT26IXYg",
+        "at": "2026-12-07T09:03:54.068261+00:00"
+      },
+      "thumbnail": {
+        "ok": true,
+        "detail": "bo qua: kenh chua duoc cap quyen custom thumbnail",
+        "at": "2026-12-07T09:03:55.380015+00:00"
+      },
+      "comment": {
+        "ok": true,
+        "detail": "UgxFDPeq4Uk3BmysUqd4AaABAg",
+        "at": "2026-12-07T09:03:56.158100+00:00"
+      },
+      "playlist": {
+        "ok": true,
+        "detail": "Ở thị trấn Bún...",
+        "at": "2026-12-07T09:03:57.955080+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "550/10000 used today",
+        "at": "2026-12-07T09:03:58.018752+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T09:03:58.211368+00:00"
+      }
+    }
+  },
+  {
     "id": "d7b5dd68aa",
     "kind": "story",
     "channel": "Channel3",
