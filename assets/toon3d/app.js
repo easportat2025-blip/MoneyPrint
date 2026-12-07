@@ -800,7 +800,7 @@ function buildSet(setting) {
     scene.background = new THREE.Color(bg);
     scene.fog = outdoor ? new THREE.Fog(bg, 18, 42) : null;
   }
-  if (WORLD && ['town_street', 'market', 'park', 'alley'].includes(setting)) {
+  if (WORLD && ['town_street', 'market', 'school', 'park', 'alley'].includes(setting)) {
     buildWorld();
     return;
   }
@@ -1171,7 +1171,7 @@ function buildScene(index) {
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
   addProp(s.prop, s);
-  const customWorld = WORLD && ['town_street', 'market', 'park', 'alley', 'shop'].includes(s.setting);
+  const customWorld = WORLD && ['town_street', 'market', 'school', 'park', 'alley', 'shop'].includes(s.setting);
   document.getElementById('location').textContent = customWorld ? (WORLD.name || s.label || '') : (s.label || '');
   document.getElementById('watermark').textContent = OVERLAY.watermark || '';
   document.getElementById('watermark').style.display = OVERLAY.watermark ? 'block' : 'none';
