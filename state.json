@@ -1,5 +1,417 @@
 [
   {
+    "id": "7c41e2a860",
+    "kind": "story",
+    "channel": "Channel3",
+    "slot": "3",
+    "status": "done",
+    "title": "Nói ngọng làm mũi dài hai mét",
+    "idea": {
+      "title": "Nói ngọng làm mũi dài hai mét",
+      "hook": "Mũi tôi vừa chọc vỡ kính chỉ vì đọc sai một chữ.",
+      "rule": "Ở thị trấn Bún, hễ ai nói dối là mũi lập tức dài ra đúng một gang tay.",
+      "logline": "Mít bị mũi dài oan vì tật nói ngọng, nhưng chính cái mũi dài ấy lại giúp cậu cứu quả bóng cho cả lớp.",
+      "characters": [
+        "Mít",
+        "Tí",
+        "Hùng",
+        "Bà Tư"
+      ],
+      "scenes": [
+        {
+          "setting": "classroom",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "shock",
+          "pose": "facepalm",
+          "action": "Mít ôm mặt hoảng hốt nhìn cái mũi dài của mình vừa chọc nứt ô cửa kính lớp học.",
+          "dialogue": "Ối, vỡ mất tiêu rồi!",
+          "caption": "VỠ KÍNH VÌ ĐỌC SAI",
+          "sfx": "boom",
+          "prop": "book",
+          "narration": "Mũi tôi vừa chọc vỡ kính chỉ vì đọc sai một chữ.",
+          "duration": 4.0
+        },
+        {
+          "setting": "shop",
+          "shot": "two_shot",
+          "camera": "pan_right",
+          "speaker": "Tí",
+          "expression": "scared",
+          "pose": "point",
+          "action": "Tí vừa lắc đầu chối ăn vụng thì mũi dài vọt ra chọc thẳng vào ổ bánh mì trên quầy.",
+          "dialogue": "Con hông có ăn vụng mà!",
+          "caption": "NÓI DỐI LÀ MŨI DÀI",
+          "sfx": "pop",
+          "prop": "banh_mi",
+          "narration": "Ở thị trấn Bún, nói dối là mũi dài ra một gang. Tí vừa chối ăn vụng, mũi dài thẳng vào ổ bánh mì.",
+          "duration": 5.0
+        },
+        {
+          "setting": "classroom",
+          "shot": "wide",
+          "camera": "shake",
+          "speaker": "Hùng",
+          "expression": "laugh",
+          "pose": "point",
+          "action": "Mít đọc bài bị ngọng khiến mũi dài ra, Hùng đứng bên cạnh chỉ tay cười khoái chí.",
+          "dialogue": "Haha, Mít xạo sự kìa!",
+          "caption": "NÓI NGỌNG BỊ HIỂU LẦM",
+          "sfx": "laugh",
+          "prop": "book",
+          "narration": "Khổ nỗi tôi nói ngọng, đọc nồi thành lồi là mũi tưởng xạo, mọc vọt ra làm Hùng cười ngặt nghẽo.",
+          "duration": 6.0
+        },
+        {
+          "setting": "school",
+          "shot": "medium",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "sad",
+          "pose": "hold",
+          "action": "Mít lấy hai tay bịt chặt mũi, đứng im thít trong khi Hùng lén đá quả bóng rơi rồi chỉ về phía Mít.",
+          "dialogue": "",
+          "caption": "IM LẶNG VẪN BỊ OAN",
+          "sfx": "gasp",
+          "prop": "ball",
+          "narration": "Tôi bèn nín thinh, bịt chặt mũi. Ai ngờ Hùng làm rơi bóng rồi đổ thừa cho tôi.",
+          "duration": 5.0
+        },
+        {
+          "setting": "market",
+          "shot": "wide",
+          "camera": "zoom_out",
+          "speaker": "Bà Tư",
+          "expression": "shock",
+          "pose": "facepalm",
+          "action": "Mít cuống lên thanh minh nhưng càng ngọng, mũi dài tới hai mét quét đổ khay bánh của Bà Tư.",
+          "dialogue": "Cháu hông có nằm rơi mà!",
+          "caption": "CÀNG CUỐNG CÀNG NGỌNG",
+          "sfx": "whoosh",
+          "prop": "cake",
+          "narration": "Cuống quá tôi cãi ngọng líu lô, mũi dài hai mét hất đổ bánh bà Tư. Bà bảo đừng trốn nhược điểm.",
+          "duration": 6.0
+        },
+        {
+          "setting": "park",
+          "shot": "wide",
+          "camera": "pan_left",
+          "speaker": "Hùng",
+          "expression": "tired",
+          "pose": "run",
+          "action": "Quả bóng kẹt trên cành cây cao, Hùng nhảy lên nhảy xuống hụt hơi mà tay vẫn không chạm tới.",
+          "dialogue": "Sao cao dữ vậy trời!",
+          "caption": "BÓNG KẸT NGỌN CÂY",
+          "sfx": "whoosh",
+          "prop": "ball",
+          "narration": "Lúc ấy, quả bóng của lớp kẹt tít trên ngọn cây. Hùng cao nhất lớp, nhảy hoài vẫn hụt.",
+          "duration": 5.0
+        },
+        {
+          "setting": "park",
+          "shot": "close",
+          "camera": "zoom_in",
+          "speaker": "Mít",
+          "expression": "smug",
+          "pose": "idle",
+          "action": "Mít hít sâu, ngước lên cành cây đọc to câu có âm lờ nờ, mũi mọc dài vút lên gạt quả bóng rơi xuống.",
+          "dialogue": "Lúa nếp là lúa lếp nàng!",
+          "caption": "CẦN CÂU MŨI DÀI",
+          "sfx": "ding",
+          "prop": "ball",
+          "narration": "Tôi hít sâu, cố tình đọc câu toàn âm lờ nờ. Mũi dài như cần câu, gạt quả bóng rơi cái bộp.",
+          "duration": 6.0
+        },
+        {
+          "setting": "park",
+          "shot": "two_shot",
+          "camera": "zoom_out",
+          "speaker": "Tí",
+          "expression": "happy",
+          "pose": "celebrate",
+          "action": "Tí giơ quả bóng reo hò, Hùng gãi đầu ngại ngùng, còn Mít cười thật thà khiến mũi thu ngắn lại.",
+          "dialogue": "Hay quá Mít ơi!",
+          "caption": "MŨI THU LẠI RỒI",
+          "sfx": "pop",
+          "prop": "ball",
+          "narration": "Cả lớp vỗ tay rào rào, Hùng ngượng chín mặt. Tôi cười nhận lỗi, mũi thu lại cái rụt.",
+          "duration": 5.0
+        },
+        {
+          "setting": "town_street",
+          "shot": "medium",
+          "camera": "static",
+          "speaker": "Mít",
+          "expression": "happy",
+          "pose": "shrug",
+          "action": "Mít nhún vai cười tươi bước đi trên phố thị trấn Bún, tay cầm túi tiền lẻ đi đền cửa kính.",
+          "dialogue": "Giờ đi đền kính thôi!",
+          "caption": "THẬT LÒNG LÀ NHẤT",
+          "sfx": "ding",
+          "prop": "none",
+          "narration": "Thà nói ngọng mà thật lòng còn hơn nói hay toàn lời gian dối. Giờ tôi đi đền kính đây.",
+          "duration": 5.0
+        }
+      ],
+      "twist": "Mít dùng chính tật nói ngọng của mình đọc câu toàn âm L và N để mũi mọc dài vọt lên ngọn cây, gạt quả bóng xuống giúp cả lớp.",
+      "moral": "Thà nói ngọng mà thật lòng còn hơn nói hay toàn lời gian dối.",
+      "thumbnail_text": "MŨI DÀI HAI MÉT!",
+      "description": "Ở thị trấn Bún, hễ nói dối là mũi dài ra, nhưng Mít chỉ vì nói ngọng mà mũi cũng dài thượt. Cùng xem Mít biến rắc rối thành cú cứu nguy ngoạn mục cho cả lớp nhé! #OThiTranBun #HoatHinhShorts #KeChuyenHaiHuoc",
+      "tags": [
+        "Ở thị trấn Bún",
+        "hoạt hình ngắn",
+        "kể chuyện hài",
+        "nói dối mũi dài",
+        "bài học cuộc sống",
+        "Mít và Tí",
+        "Shorts tiếng Việt",
+        "shorts",
+        "hoathinh",
+        "truyenhinh",
+        "vietnam"
+      ],
+      "voiceover": "Mũi tôi vừa chọc vỡ kính chỉ vì đọc sai một chữ. Ở thị trấn Bún, nói dối là mũi dài ra một gang. Tí vừa chối ăn vụng, mũi dài thẳng vào ổ bánh mì. Khổ nỗi tôi nói ngọng, đọc nồi thành lồi là mũi tưởng xạo, mọc vọt ra làm Hùng cười ngặt nghẽo. Tôi bèn nín thinh, bịt chặt mũi. Ai ngờ Hùng làm rơi bóng rồi đổ thừa cho tôi. Cuống quá tôi cãi ngọng líu lô, mũi dài hai mét hất đổ bánh bà Tư. Bà bảo đừng trốn nhược điểm. Lúc ấy, quả bóng của lớp kẹt tít trên ngọn cây. Hùng cao nhất lớp, nhảy hoài vẫn hụt. Tôi hít sâu, cố tình đọc câu toàn âm lờ nờ. Mũi dài như cần câu, gạt quả bóng rơi cái bộp. Cả lớp vỗ tay rào rào, Hùng ngượng chín mặt. Tôi cười nhận lỗi, mũi thu lại cái rụt. Thà nói ngọng mà thật lòng còn hơn nói hay toàn lời gian dối. Giờ tôi đi đền kính đây.",
+      "question": "Nếu ở thị trấn Bún, bạn có tự tin chiếc mũi của mình sẽ không bao giờ dài ra không?",
+      "kind": "story",
+      "series": "Ở thị trấn Bún...",
+      "beats": [
+        "VỠ KÍNH VÌ ĐỌC SAI",
+        "NÓI DỐI LÀ MŨI DÀI",
+        "NÓI NGỌNG BỊ HIỂU LẦM",
+        "IM LẶNG VẪN BỊ OAN",
+        "CÀNG CUỐNG CÀNG NGỌNG",
+        "BÓNG KẸT NGỌN CÂY",
+        "CẦN CÂU MŨI DÀI",
+        "MŨI THU LẠI RỒI",
+        "THẬT LÒNG LÀ NHẤT"
+      ]
+    },
+    "scenes": [
+      {
+        "setting": "classroom",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "shock",
+        "pose": "facepalm",
+        "action": "Mít ôm mặt hoảng hốt nhìn cái mũi dài của mình vừa chọc nứt ô cửa kính lớp học.",
+        "dialogue": "Ối, vỡ mất tiêu rồi!",
+        "caption": "VỠ KÍNH VÌ ĐỌC SAI",
+        "sfx": "boom",
+        "prop": "book",
+        "narration": "Mũi tôi vừa chọc vỡ kính chỉ vì đọc sai một chữ.",
+        "duration": 4.0,
+        "search": ""
+      },
+      {
+        "setting": "shop",
+        "shot": "two_shot",
+        "camera": "pan_right",
+        "speaker": "Tí",
+        "expression": "scared",
+        "pose": "point",
+        "action": "Tí vừa lắc đầu chối ăn vụng thì mũi dài vọt ra chọc thẳng vào ổ bánh mì trên quầy.",
+        "dialogue": "Con hông có ăn vụng mà!",
+        "caption": "NÓI DỐI LÀ MŨI DÀI",
+        "sfx": "pop",
+        "prop": "banh_mi",
+        "narration": "Ở thị trấn Bún, nói dối là mũi dài ra một gang. Tí vừa chối ăn vụng, mũi dài thẳng vào ổ bánh mì.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "classroom",
+        "shot": "wide",
+        "camera": "shake",
+        "speaker": "Hùng",
+        "expression": "laugh",
+        "pose": "point",
+        "action": "Mít đọc bài bị ngọng khiến mũi dài ra, Hùng đứng bên cạnh chỉ tay cười khoái chí.",
+        "dialogue": "Haha, Mít xạo sự kìa!",
+        "caption": "NÓI NGỌNG BỊ HIỂU LẦM",
+        "sfx": "laugh",
+        "prop": "book",
+        "narration": "Khổ nỗi tôi nói ngọng, đọc nồi thành lồi là mũi tưởng xạo, mọc vọt ra làm Hùng cười ngặt nghẽo.",
+        "duration": 6.0,
+        "search": ""
+      },
+      {
+        "setting": "school",
+        "shot": "medium",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "sad",
+        "pose": "hold",
+        "action": "Mít lấy hai tay bịt chặt mũi, đứng im thít trong khi Hùng lén đá quả bóng rơi rồi chỉ về phía Mít.",
+        "dialogue": "",
+        "caption": "IM LẶNG VẪN BỊ OAN",
+        "sfx": "gasp",
+        "prop": "ball",
+        "narration": "Tôi bèn nín thinh, bịt chặt mũi. Ai ngờ Hùng làm rơi bóng rồi đổ thừa cho tôi.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "market",
+        "shot": "wide",
+        "camera": "zoom_out",
+        "speaker": "Bà Tư",
+        "expression": "shock",
+        "pose": "facepalm",
+        "action": "Mít cuống lên thanh minh nhưng càng ngọng, mũi dài tới hai mét quét đổ khay bánh của Bà Tư.",
+        "dialogue": "Cháu hông có nằm rơi mà!",
+        "caption": "CÀNG CUỐNG CÀNG NGỌNG",
+        "sfx": "whoosh",
+        "prop": "cake",
+        "narration": "Cuống quá tôi cãi ngọng líu lô, mũi dài hai mét hất đổ bánh bà Tư. Bà bảo đừng trốn nhược điểm.",
+        "duration": 6.0,
+        "search": ""
+      },
+      {
+        "setting": "park",
+        "shot": "wide",
+        "camera": "pan_left",
+        "speaker": "Hùng",
+        "expression": "tired",
+        "pose": "run",
+        "action": "Quả bóng kẹt trên cành cây cao, Hùng nhảy lên nhảy xuống hụt hơi mà tay vẫn không chạm tới.",
+        "dialogue": "Sao cao dữ vậy trời!",
+        "caption": "BÓNG KẸT NGỌN CÂY",
+        "sfx": "whoosh",
+        "prop": "ball",
+        "narration": "Lúc ấy, quả bóng của lớp kẹt tít trên ngọn cây. Hùng cao nhất lớp, nhảy hoài vẫn hụt.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "park",
+        "shot": "close",
+        "camera": "zoom_in",
+        "speaker": "Mít",
+        "expression": "smug",
+        "pose": "idle",
+        "action": "Mít hít sâu, ngước lên cành cây đọc to câu có âm lờ nờ, mũi mọc dài vút lên gạt quả bóng rơi xuống.",
+        "dialogue": "Lúa nếp là lúa lếp nàng!",
+        "caption": "CẦN CÂU MŨI DÀI",
+        "sfx": "ding",
+        "prop": "ball",
+        "narration": "Tôi hít sâu, cố tình đọc câu toàn âm lờ nờ. Mũi dài như cần câu, gạt quả bóng rơi cái bộp.",
+        "duration": 6.0,
+        "search": ""
+      },
+      {
+        "setting": "park",
+        "shot": "two_shot",
+        "camera": "zoom_out",
+        "speaker": "Tí",
+        "expression": "happy",
+        "pose": "celebrate",
+        "action": "Tí giơ quả bóng reo hò, Hùng gãi đầu ngại ngùng, còn Mít cười thật thà khiến mũi thu ngắn lại.",
+        "dialogue": "Hay quá Mít ơi!",
+        "caption": "MŨI THU LẠI RỒI",
+        "sfx": "pop",
+        "prop": "ball",
+        "narration": "Cả lớp vỗ tay rào rào, Hùng ngượng chín mặt. Tôi cười nhận lỗi, mũi thu lại cái rụt.",
+        "duration": 5.0,
+        "search": ""
+      },
+      {
+        "setting": "town_street",
+        "shot": "medium",
+        "camera": "static",
+        "speaker": "Mít",
+        "expression": "happy",
+        "pose": "shrug",
+        "action": "Mít nhún vai cười tươi bước đi trên phố thị trấn Bún, tay cầm túi tiền lẻ đi đền cửa kính.",
+        "dialogue": "Giờ đi đền kính thôi!",
+        "caption": "THẬT LÒNG LÀ NHẤT",
+        "sfx": "ding",
+        "prop": "none",
+        "narration": "Thà nói ngọng mà thật lòng còn hơn nói hay toàn lời gian dối. Giờ tôi đi đền kính đây.",
+        "duration": 5.0,
+        "search": ""
+      }
+    ],
+    "error": "",
+    "youtube_id": "E7ZPzmgqd8k",
+    "youtube_url": "https://www.youtube.com/watch?v=E7ZPzmgqd8k",
+    "created_at": "2026-12-07T04:17:58.706790+00:00",
+    "updated_at": "2026-12-07T04:28:18.151271+00:00",
+    "stages": {
+      "story": {
+        "ok": true,
+        "detail": "9 scenes",
+        "at": "2026-12-07T04:17:58.805139+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "741 chars (cat 25 de vua 50s)",
+        "at": "2026-12-07T04:17:58.928165+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "56.2s vi-VN-HoaiMyNeural 15 cau",
+        "at": "2026-12-07T04:19:40.546240+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T04:19:41.641266+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "toon3d 9 scenes 7828117 bytes",
+        "at": "2026-12-07T04:27:35.399938+00:00"
+      },
+      "hook3s": {
+        "ok": true,
+        "detail": "3/3: motion-first-frame, first-word-instant, hook-short",
+        "at": "2026-12-07T04:27:35.437965+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 55.0s 15337424 bytes",
+        "at": "2026-12-07T04:28:11.699205+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=E7ZPzmgqd8k",
+        "at": "2026-12-07T04:28:14.771183+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaYAwRnJhdGSgXdQ6TubiQheDegO3hna1nQrXL0L7Vys-b3sxczwtG3_suGf-g",
+        "at": "2026-12-07T04:28:15.602509+00:00"
+      },
+      "thumbnail": {
+        "ok": false,
+        "detail": "thumbnail failed: 403 {\n  \"error\": {\n    \"code\": 403,\n    \"message\": \"The authenticated user doesn't have permissions to upload and set custom video thumbnails.\",\n    \"errors\": [\n      {\n        \"mess",
+        "at": "2026-12-07T04:28:16.619445+00:00"
+      },
+      "comment": {
+        "ok": false,
+        "detail": "comment failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Comments cannot be empty.\",\n    \"errors\": [\n      {\n        \"message\": \"Comments cannot be empty.\",\n        \"domain\": \"youtube.comme",
+        "at": "2026-12-07T04:28:16.983566+00:00"
+      },
+      "playlist": {
+        "ok": false,
+        "detail": "playlistItem failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"Invalid value at 'resource.snippet.resource_id' (type.googleapis.com/youtube.api.v3.ResourceId), \\\"E7ZPzmgqd8k\\\"\",\n    \"errors\"",
+        "at": "2026-12-07T04:28:17.965004+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "450/10000 used today",
+        "at": "2026-12-07T04:28:18.010265+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T04:28:18.151248+00:00"
+      }
+    }
+  },
+  {
     "id": "c2632dbbee",
     "kind": "short",
     "channel": "Channel2",
