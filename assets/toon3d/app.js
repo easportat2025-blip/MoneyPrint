@@ -816,7 +816,7 @@ function buildSet(setting) {
   else if (setting === 'alley') buildAlley();
   else if (setting === 'sky') buildSky();
   else buildTownStreet();
-  if (WORLD && ['shop', 'house', 'kitchen', 'bedroom'].includes(setting)) {
+  if (WORLD && ['shop', 'house', 'kitchen', 'bedroom', 'classroom'].includes(setting)) {
     addIndoorWorldProps();
   }
 }

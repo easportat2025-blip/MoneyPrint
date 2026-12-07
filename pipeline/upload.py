@@ -285,22 +285,29 @@ def add_to_playlist(playlist_id: str, video_id: str) -> bool:
     if not playlist_id or not _budget(COST["item"]):
         return False
     token = get_access_token()
-    r = requests.post(
-        PLAYLIST_ITEM_URL,
-        params={"part": "snippet"},
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-        },
-        json={"snippet": {"playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
-        timeout=60,
-    )
-    if r.status_code not in (200, 201):
+    last = None
+    for attempt in range(3):
+        r = requests.post(
+            PLAYLIST_ITEM_URL,
+            params={"part": "snippet"},
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+            },
+            json={"snippet": {"playlistId": playlist_id, "resourceId": {"kind": "youtube#video", "videoId": video_id}}},
+            timeout=60,
+        )
+        if r.status_code in (200, 201):
+            _spend("item")
+            return True
         if r.status_code == 403 and _scope_err(r.text):
             raise MissingScopeError("playlistItem: thieu scope force-ssl")
+        if r.status_code in (409, 429, 500, 502, 503, 504) and attempt < 2:
+            last = r
+            time.sleep(2 ** attempt)
+            continue
         raise RuntimeError(f"playlistItem failed: {r.status_code} {r.text[:200]}")
-    _spend("item")
-    return True
+    raise RuntimeError(f"playlistItem failed: {last.status_code} {last.text[:200]}")
 
 
 def delete_video(video_id: str) -> bool:
