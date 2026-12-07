@@ -156,8 +156,8 @@ Yêu cầu bắt buộc:
 - Phải có ít nhất một con số, ngày tháng, giá tiền hoặc thời hạn cụ thể.
 - Ưu tiên twist thuộc một trong các loại:
   hidden_sacrifice, identity, system, protection, loop, memory, rescue, transfer.
-- Tiêu đề 3-5 từ, là danh từ/cụm danh từ cụ thể; KHÔNG bắt đầu bằng "Luật",
-  KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
+- Tiêu đề 3-5 từ, là danh từ/cụm danh từ cụ thể, đọc tự nhiên như tên truyện ngắn;
+  KHÔNG ghép từ rời, KHÔNG bắt đầu bằng "Luật", KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
 - Hình ảnh 3D toon: mỗi scene chọn setting/shot/camera/prop/expression/pose
   trong đúng danh sách; thêm "other" nếu two_shot.
 - Không bạo lực máu me, không tục tĩu, không chính trị, an toàn 13+.
