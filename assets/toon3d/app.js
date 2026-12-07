@@ -30,6 +30,8 @@ let setGroup;
 let charGroup;
 let propGroup;
 let currentScene = -1;
+let currentSetIsWorld = false;
+const settingUses = new Map();
 let currentProp = null;
 let currentPropBaseY = 0;
 let hemiLight;
@@ -791,6 +793,9 @@ function buildSet(setting) {
   clearGroup(propGroup);
   currentProp = null;
   rainGroup = null;
+  currentSetIsWorld = false;
+  const use = (settingUses.get(setting) || 0) + 1;
+  settingUses.set(setting, use);
   const outdoor = ['town_street', 'market', 'school', 'park', 'alley', 'sky'].includes(setting);
   if (WORLD) {
     applyWorldAtmosphere(outdoor);
@@ -800,11 +805,14 @@ function buildSet(setting) {
     scene.background = new THREE.Color(bg);
     scene.fog = outdoor ? new THREE.Fog(bg, 18, 42) : null;
   }
-  if (WORLD && ['town_street', 'market', 'school', 'park', 'alley'].includes(setting)) {
+  // One generated district for the opening street; later outdoor beats use
+  // distinct built-in locations so every scene does not reuse the same map.
+  if (WORLD && setting === 'town_street' && use === 1) {
     buildWorld();
+    currentSetIsWorld = true;
+    setGroup.rotation.y = 0;
     return;
   }
-
   if (setting === 'classroom') buildClassroom();
   else if (setting === 'shop') buildShop();
   else if (setting === 'house') buildHouse();
@@ -816,6 +824,9 @@ function buildSet(setting) {
   else if (setting === 'alley') buildAlley();
   else if (setting === 'sky') buildSky();
   else buildTownStreet();
+  if (outdoor) {
+    setGroup.rotation.y = use % 2 === 0 ? 0.14 : -0.1;
+  }
   if (WORLD && ['shop', 'house', 'kitchen', 'bedroom', 'classroom'].includes(setting)) {
     addIndoorWorldProps();
   }
@@ -1172,8 +1183,9 @@ function buildScene(index) {
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
   addProp(s.prop, s);
-  const customWorld = WORLD && ['town_street', 'market', 'school', 'park', 'alley', 'shop'].includes(s.setting);
-  document.getElementById('location').textContent = customWorld ? (WORLD.name || s.label || '') : (s.label || '');
+  document.getElementById('location').textContent = currentSetIsWorld
+    ? (WORLD.name || s.label || '')
+    : (s.label || '');
   document.getElementById('watermark').textContent = OVERLAY.watermark || '';
   document.getElementById('watermark').style.display = OVERLAY.watermark ? 'block' : 'none';
   document.getElementById('hook').textContent = OVERLAY.hook || '';
