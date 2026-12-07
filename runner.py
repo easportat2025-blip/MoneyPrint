@@ -120,7 +120,13 @@ def run_one(kind: str = "short") -> dict:
         if story_mode:
             state.update(rec_id, status="story")
             scenes = story_mod.to_scenes(idea)
-            state.stage(rec_id, "story", True, f"{len(scenes)} scenes")
+            world = idea.get("world") or {}
+            state.stage(
+                rec_id,
+                "story",
+                True,
+                f"{len(scenes)} scenes · world={world.get('name', 'default')}",
+            )
             state.update(rec_id, scenes=scenes)
         else:
             state.update(rec_id, status="researching")
@@ -225,6 +231,7 @@ def run_one(kind: str = "short") -> dict:
                         hook="",
                         draw_captions=False,
                         draw_hook=False,
+                        world=idea.get("world"),
                     )
                     render_name = "toon3d"
                 except Exception as exc:

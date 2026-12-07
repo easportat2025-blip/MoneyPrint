@@ -63,6 +63,19 @@ def _scene(scene: dict) -> dict:
     }
 
 
+def _world(world) -> dict:
+    if not isinstance(world, dict):
+        return {"enabled": False}
+    try:
+        from pipeline import story
+
+        data = story._normalize_world(world)
+    except Exception:
+        return {"enabled": False}
+    data["enabled"] = True
+    return data
+
+
 def _chromium() -> str:
     candidates = [
         os.environ.get("CHROMIUM_PATH", ""),
@@ -107,6 +120,7 @@ def render(
     hook: str = "",
     draw_captions: bool = True,
     draw_hook: bool = True,
+    world: dict | None = None,
 ) -> Path:
     if not available():
         raise RuntimeError("toon3d dependencies unavailable")
@@ -126,6 +140,7 @@ def render(
         "durations": [round(d, 3) for d in durations],
         "scenes": [_scene(scene) for scene in scenes],
         "cast": _cast(),
+        "world": _world(world),
         "overlay": {
             "watermark": watermark,
             "title": title,

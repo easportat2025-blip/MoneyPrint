@@ -8,6 +8,7 @@ const DUR = job.durations;
 const SCENES = job.scenes;
 const CAST = job.cast;
 const OVERLAY = job.overlay || {};
+const WORLD = job.world && job.world.enabled ? job.world : null;
 
 const SFX = {
   pop: 'BỐP!', whoosh: 'VÙ!', boom: 'RẦM!', ding: 'TING!',
@@ -31,6 +32,12 @@ let propGroup;
 let currentScene = -1;
 let currentProp = null;
 let currentPropBaseY = 0;
+let hemiLight;
+let ambientLight;
+let sunLight;
+let rimLight;
+let fillLight;
+let rainGroup = null;
 
 function init() {
   renderer = new THREE.WebGLRenderer({
@@ -51,35 +58,35 @@ function init() {
   scene = new THREE.Scene();
   scene.background = new THREE.Color(BG.town_street);
 
-  camera = new THREE.PerspectiveCamera(38, W / H, 0.1, 100);
+  camera = new THREE.PerspectiveCamera(WORLD ? 50 : 38, W / H, 0.1, 100);
   camera.position.set(0, 2.9, 7.2);
   camera.lookAt(0, 2.0, 0);
 
-  const hemi = new THREE.HemisphereLight(0xffffff, 0x55704f, 1.75);
-  scene.add(hemi);
-  const ambient = new THREE.AmbientLight(0xffffff, 0.42);
-  scene.add(ambient);
-  const sun = new THREE.DirectionalLight(0xfff2d0, 2.55);
-  sun.position.set(5, 11, 7);
-  sun.castShadow = true;
-  sun.shadow.mapSize.set(2048, 2048);
-  sun.shadow.camera.left = -9;
-  sun.shadow.camera.right = 9;
-  sun.shadow.camera.top = 12;
-  sun.shadow.camera.bottom = -2;
-  sun.shadow.camera.near = 0.5;
-  sun.shadow.camera.far = 35;
-  sun.shadow.bias = -0.0005;
-  sun.shadow.radius = 2.5;
-  scene.add(sun);
-  scene.add(sun.target);
+  hemiLight = new THREE.HemisphereLight(0xffffff, 0x55704f, 1.75);
+  scene.add(hemiLight);
+  ambientLight = new THREE.AmbientLight(0xffffff, 0.42);
+  scene.add(ambientLight);
+  sunLight = new THREE.DirectionalLight(0xfff2d0, 2.55);
+  sunLight.position.set(5, 11, 7);
+  sunLight.castShadow = true;
+  sunLight.shadow.mapSize.set(2048, 2048);
+  sunLight.shadow.camera.left = -9;
+  sunLight.shadow.camera.right = 9;
+  sunLight.shadow.camera.top = 12;
+  sunLight.shadow.camera.bottom = -2;
+  sunLight.shadow.camera.near = 0.5;
+  sunLight.shadow.camera.far = 35;
+  sunLight.shadow.bias = -0.0005;
+  sunLight.shadow.radius = 2.5;
+  scene.add(sunLight);
+  scene.add(sunLight.target);
 
-  const rim = new THREE.DirectionalLight(0x9fd8ff, 0.85);
-  rim.position.set(-7, 6, -9);
-  scene.add(rim);
-  const fill = new THREE.PointLight(0xfff2d0, 0.3, 28, 2);
-  fill.position.set(0, 3.2, 7);
-  scene.add(fill);
+  rimLight = new THREE.DirectionalLight(0x9fd8ff, 0.85);
+  rimLight.position.set(-7, 6, -9);
+  scene.add(rimLight);
+  fillLight = new THREE.PointLight(0xfff2d0, 0.3, 28, 2);
+  fillLight.position.set(0, 3.2, 7);
+  scene.add(fillLight);
 
   stage = new THREE.Group();
   setGroup = new THREE.Group();
@@ -479,16 +486,313 @@ function buildSky() {
   }
 }
 
+function hexColor(value, fallback) {
+  const s = String(value || '').trim();
+  return /^#[0-9a-f]{6}$/i.test(s) ? parseInt(s.slice(1), 16) : fallback;
+}
+
+function addWorldTree(g, s, color) {
+  addCyl(g, 0x8a5a36, 0, 1.25 * s, 0, 0.18 * s, 0.26 * s, 2.5 * s);
+  addSphere(g, color || 0x3fa34d, 0, 3.0 * s, 0, 1.05 * s);
+  addSphere(g, 0x4fbb5a, -0.55 * s, 2.65 * s, 0.15 * s, 0.7 * s);
+  addSphere(g, 0x2f8f42, 0.6 * s, 2.8 * s, -0.15 * s, 0.75 * s);
+}
+
+function addWorldLamp(g, s, color) {
+  addCyl(g, color || 0x2e3440, 0, 1.9 * s, 0, 0.09 * s, 0.12 * s, 3.8 * s, { metalness: 0.4, roughness: 0.5 });
+  addBox(g, color || 0x2e3440, 0, 3.75 * s, 0.25 * s, 0.12 * s, 0.12 * s, 0.6 * s, { metalness: 0.4, roughness: 0.5 });
+  addSphere(g, 0xfff2b0, 0, 3.62 * s, 0.52 * s, 0.22 * s, {
+    emissive: 0xffd54f, emissiveIntensity: 1.2, castShadow: false,
+  });
+}
+
+function addWorldBench(g, s, color) {
+  const c = color || 0x8a5a34;
+  addBox(g, c, 0, 0.55 * s, 0, 1.8 * s, 0.16 * s, 0.6 * s);
+  addBox(g, c, 0, 1.05 * s, -0.26 * s, 1.8 * s, 0.55 * s, 0.12 * s);
+  for (const x of [-0.65, 0.65]) {
+    addBox(g, 0x5a3d28, x * s, 0.28 * s, 0, 0.14 * s, 0.55 * s, 0.5 * s);
+  }
+}
+
+function addWorldStall(g, s, color) {
+  const c = color || 0xd94f4f;
+  addBox(g, 0x9a6338, 0, 1.0 * s, 0, 2.4 * s, 0.14 * s, 1.3 * s);
+  for (const x of [-0.9, 0.9]) {
+    addBox(g, 0x7a4b2a, x * s, 0.5 * s, 0, 0.12 * s, 1.0 * s, 0.12 * s);
+  }
+  addBox(g, c, 0, 2.05 * s, 0, 2.8 * s, 0.12 * s, 1.6 * s);
+  addBox(g, 0xf2c94c, 0, 1.3 * s, 0.05 * s, 1.9 * s, 0.32 * s, 0.9 * s);
+  for (let i = 0; i < 5; i += 1) {
+    addSphere(g, [0xef6c5a, 0x7ccf78, 0xf2c94c, 0xd98ad9, 0x5fb5e8][i],
+      (-0.72 + i * 0.36) * s, 1.52 * s, 0.1 * s, 0.15 * s, { width: 10, height: 8 });
+  }
+}
+
+function addWorldCrate(g, s, color) {
+  const c = color || 0xb9854e;
+  addBox(g, c, 0, 0.42 * s, 0, 0.8 * s, 0.8 * s, 0.8 * s);
+  addBox(g, 0x7a4b2a, 0, 0.84 * s, 0, 0.86 * s, 0.06 * s, 0.86 * s);
+  addBox(g, 0x7a4b2a, 0, 0.42 * s, 0.41 * s, 0.86 * s, 0.06 * s, 0.06 * s);
+}
+
+function addWorldBarrel(g, s, color) {
+  const c = color || 0x8a5a34;
+  addCyl(g, c, 0, 0.55 * s, 0, 0.42 * s, 0.46 * s, 1.1 * s, { segments: 14 });
+  for (const y of [0.25, 0.85]) {
+    addCyl(g, 0x4a3a2a, 0, y * s, 0, 0.45 * s, 0.45 * s, 0.08 * s, { segments: 14 });
+  }
+}
+
+function addWorldSign(g, s, color) {
+  addCyl(g, 0x6b4a32, 0, 0.9 * s, 0, 0.07 * s, 0.08 * s, 1.8 * s, { segments: 10 });
+  addBox(g, color || 0x8a5a34, 0, 1.85 * s, 0, 1.0 * s, 0.5 * s, 0.08 * s);
+  addBox(g, 0xffe9a8, 0, 1.85 * s, 0.06 * s, 0.8 * s, 0.32 * s, 0.02 * s, { castShadow: false });
+}
+
+function addWorldFence(g, s, color) {
+  const c = color || 0xf4f1e8;
+  for (const x of [-1.2, -0.4, 0.4, 1.2]) {
+    addBox(g, c, x * s, 0.55 * s, 0, 0.1 * s, 1.1 * s, 0.1 * s);
+  }
+  addBox(g, c, 0, 0.85 * s, 0, 2.7 * s, 0.1 * s, 0.08 * s);
+  addBox(g, c, 0, 0.4 * s, 0, 2.7 * s, 0.1 * s, 0.08 * s);
+}
+
+function addWorldFlower(g, s, color) {
+  addCyl(g, 0xb46a3c, 0, 0.28 * s, 0, 0.2 * s, 0.26 * s, 0.55 * s, { segments: 10 });
+  addSphere(g, 0x3fa34d, 0, 0.8 * s, 0, 0.38 * s);
+  addSphere(g, color || 0xef6c8a, 0, 1.05 * s, 0, 0.24 * s);
+}
+
+function addWorldWell(g, s, color) {
+  addCyl(g, color || 0x8d8f94, 0, 0.35 * s, 0, 0.75 * s, 0.85 * s, 0.7 * s, { segments: 16 });
+  addCyl(g, 0x2e3440, 0, 0.72 * s, 0, 0.66 * s, 0.66 * s, 0.04 * s, { segments: 16 });
+  addCyl(g, 0x8a5a34, -0.55 * s, 1.1 * s, 0, 0.07 * s, 0.07 * s, 1.6 * s);
+  addCyl(g, 0x8a5a34, 0.55 * s, 1.1 * s, 0, 0.07 * s, 0.07 * s, 1.6 * s);
+  addBox(g, 0x7a4b2a, 0, 1.9 * s, 0, 1.6 * s, 0.12 * s, 0.8 * s);
+}
+
+function addWorldBike(g, s, color) {
+  for (const x of [-0.45, 0.45]) {
+    const wheel = mesh(new THREE.TorusGeometry(0.3 * s, 0.05 * s, 8, 16), 0x2e3440);
+    wheel.position.set(x * s, 0.3 * s, 0);
+    wheel.rotation.y = Math.PI / 2;
+    g.add(wheel);
+  }
+  addBox(g, color || 0x5fb5e8, 0, 0.55 * s, 0, 0.9 * s, 0.06 * s, 0.06 * s);
+  addBox(g, color || 0x5fb5e8, 0.25 * s, 0.42 * s, 0, 0.06 * s, 0.35 * s, 0.06 * s);
+}
+
+function addWorldCart(g, s, color) {
+  addBox(g, color || 0xc98f52, 0, 0.6 * s, 0, 1.4 * s, 0.55 * s, 0.9 * s);
+  for (const x of [-0.45, 0.45]) {
+    const wheel = mesh(new THREE.TorusGeometry(0.26 * s, 0.06 * s, 8, 14), 0x3a2b22);
+    wheel.position.set(x * s, 0.26 * s, 0.48 * s);
+    wheel.rotation.y = Math.PI / 2;
+    g.add(wheel);
+  }
+  addBox(g, 0x7a4b2a, 0, 1.15 * s, 0, 0.08 * s, 0.7 * s, 0.08 * s);
+}
+
+function addWorldBoat(g, s, color) {
+  addBox(g, color || 0x8a5a34, 0, 0.35 * s, 0, 2.2 * s, 0.35 * s, 0.9 * s);
+  addCone(g, color || 0x8a5a34, 0, 0.35 * s, 1.1 * s, 0.45 * s, 0.9 * s, { rx: Math.PI / 2 });
+  addBox(g, 0xf4f1e8, 0, 0.6 * s, 0, 1.5 * s, 0.1 * s, 0.55 * s);
+}
+
+function addWorldRock(g, s, color) {
+  const rock = addSphere(g, color || 0x8d8f94, 0, 0.35 * s, 0, 0.55 * s, { width: 8, height: 6 });
+  rock.scale.set(1.3, 0.8, 1.1);
+}
+
+function addWorldBush(g, s, color) {
+  addSphere(g, color || 0x3fa34d, 0, 0.4 * s, 0, 0.55 * s, { width: 10, height: 8 });
+  addSphere(g, 0x4fbb5a, -0.35 * s, 0.32 * s, 0.1 * s, 0.35 * s);
+  addSphere(g, 0x2f8f42, 0.35 * s, 0.3 * s, -0.1 * s, 0.32 * s);
+}
+
+function addWorldUmbrella(g, s, color) {
+  addCyl(g, 0x6b4a32, 0, 0.8 * s, 0, 0.05 * s, 0.05 * s, 1.6 * s);
+  addCone(g, color || 0xef6c5a, 0, 1.75 * s, 0, 1.0 * s, 0.5 * s, { segments: 14 });
+}
+
+function addWorldTable(g, s, color) {
+  const c = color || 0xc98f52;
+  addBox(g, c, 0, 0.85 * s, 0, 1.4 * s, 0.12 * s, 0.8 * s);
+  for (const x of [-0.5, 0.5]) {
+    addBox(g, 0x7a4b2a, x * s, 0.4 * s, 0, 0.1 * s, 0.8 * s, 0.1 * s);
+  }
+}
+
+function addWorldChair(g, s, color) {
+  const c = color || 0xc98f52;
+  addBox(g, c, 0, 0.5 * s, 0, 0.55 * s, 0.1 * s, 0.55 * s);
+  addBox(g, c, 0, 0.85 * s, -0.24 * s, 0.55 * s, 0.55 * s, 0.08 * s);
+  for (const x of [-0.2, 0.2]) {
+    addBox(g, 0x7a4b2a, x * s, 0.25 * s, 0, 0.08 * s, 0.5 * s, 0.08 * s);
+  }
+}
+
+function addWorldFlag(g, s, color) {
+  addCyl(g, 0x6b4a32, 0, 1.1 * s, 0, 0.04 * s, 0.05 * s, 2.2 * s);
+  addBox(g, color || 0xd94f4f, 0.35 * s, 1.8 * s, 0, 0.7 * s, 0.45 * s, 0.04 * s);
+}
+
+function addWorldProp(p) {
+  const g = new THREE.Group();
+  g.position.set(Number(p.x) || 0, 0, Number(p.z) || 0);
+  g.rotation.y = THREE.MathUtils.degToRad(Number(p.rotation) || 0);
+  setGroup.add(g);
+  const s = Math.max(0.6, Math.min(1.6, Number(p.scale) || 1));
+  const c = hexColor(p.color, null);
+  const asset = String(p.asset || '');
+  if (asset === 'tree') addWorldTree(g, s, c);
+  else if (asset === 'lamp') addWorldLamp(g, s, c);
+  else if (asset === 'bench') addWorldBench(g, s, c);
+  else if (asset === 'stall') addWorldStall(g, s, c);
+  else if (asset === 'crate') addWorldCrate(g, s, c);
+  else if (asset === 'barrel') addWorldBarrel(g, s, c);
+  else if (asset === 'sign') addWorldSign(g, s, c);
+  else if (asset === 'fence') addWorldFence(g, s, c);
+  else if (asset === 'flower') addWorldFlower(g, s, c);
+  else if (asset === 'well') addWorldWell(g, s, c);
+  else if (asset === 'bike') addWorldBike(g, s, c);
+  else if (asset === 'cart') addWorldCart(g, s, c);
+  else if (asset === 'boat') addWorldBoat(g, s, c);
+  else if (asset === 'rock') addWorldRock(g, s, c);
+  else if (asset === 'bush') addWorldBush(g, s, c);
+  else if (asset === 'umbrella') addWorldUmbrella(g, s, c);
+  else if (asset === 'table') addWorldTable(g, s, c);
+  else if (asset === 'chair') addWorldChair(g, s, c);
+  else if (asset === 'flag') addWorldFlag(g, s, c);
+}
+
+function addMoon() {
+  addSphere(setGroup, 0xf4f1e8, -7.0, 8.4, -14, 1.1, {
+    emissive: 0xdfe9ff, emissiveIntensity: 0.9, castShadow: false, roughness: 1,
+  });
+}
+
+function addStars() {
+  for (let i = 0; i < 26; i += 1) {
+    const x = -10 + (i * 7.3) % 20;
+    const y = 5.5 + (i * 3.7) % 5;
+    addSphere(setGroup, 0xffffff, x, y, -15, 0.045, {
+      emissive: 0xffffff, emissiveIntensity: 1.2, castShadow: false,
+    });
+  }
+}
+
+function addRain() {
+  const pos = [];
+  for (let i = 0; i < 90; i += 1) {
+    const x = -8 + Math.random() * 16;
+    const y = Math.random() * 10;
+    const z = -7 + Math.random() * 10;
+    pos.push(x, y, z, x - 0.04, y - 0.65, z);
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
+  rainGroup = new THREE.LineSegments(
+    geo,
+    new THREE.LineBasicMaterial({ color: 0x9fd8ff, transparent: true, opacity: 0.55 }),
+  );
+  setGroup.add(rainGroup);
+}
+
+function addWorldSky() {
+  if (WORLD.time_of_day === 'night') {
+    addMoon();
+    addStars();
+  } else {
+    addSun();
+  }
+  const clouds = WORLD.weather === 'cloudy' || WORLD.weather === 'rain' ? 9 : 4;
+  addClouds(clouds);
+  if (WORLD.weather === 'rain') addRain();
+}
+
+function applyWorldAtmosphere(outdoor = true) {
+  if (!WORLD) return;
+  const sky = hexColor(WORLD.sky_color, 0x8fd3ff);
+  scene.background = new THREE.Color(sky);
+  scene.fog = outdoor
+    ? new THREE.Fog(sky, WORLD.weather === 'fog' ? 10 : 18, WORLD.weather === 'fog' ? 30 : 42)
+    : null;
+
+  let sunColor = 0xfff2d0;
+  let sunI = 2.55;
+  let hemiI = 1.75;
+  let ambI = 0.42;
+  let rimColor = 0x9fd8ff;
+  let rimI = 0.85;
+  let fillI = 0.3;
+  const tod = WORLD.time_of_day;
+  if (tod === 'sunset') {
+    sunColor = 0xffa45c; sunI = 1.9; hemiI = 1.2; ambI = 0.34;
+    rimColor = 0xff9ecb; rimI = 0.8; fillI = 0.24;
+  } else if (tod === 'night') {
+    sunColor = 0x8fb7ff; sunI = 0.55; hemiI = 0.65; ambI = 0.24;
+    rimColor = 0x6b8cff; rimI = 0.6; fillI = 0.18;
+  } else if (tod === 'dawn') {
+    sunColor = 0xffd0b0; sunI = 1.55; hemiI = 1.25; ambI = 0.32;
+    rimColor = 0x9fd8ff; rimI = 0.7; fillI = 0.22;
+  }
+  if (WORLD.weather === 'cloudy' || WORLD.weather === 'rain') {
+    sunI *= 0.5;
+    hemiI *= 1.08;
+    ambI += 0.06;
+  }
+  sunLight.color.setHex(sunColor);
+  sunLight.intensity = sunI;
+  hemiLight.intensity = hemiI;
+  hemiLight.color.setHex(0xffffff);
+  hemiLight.groundColor.setHex(tod === 'night' ? 0x2a3550 : 0x55704f);
+  ambientLight.intensity = ambI;
+  rimLight.color.setHex(rimColor);
+  rimLight.intensity = rimI;
+  fillLight.intensity = fillI;
+}
+
+function buildWorld() {
+  const w = WORLD;
+  addGround(hexColor(w.ground_color, 0x7ccf78), 0);
+  if (w.road) {
+    addRoad();
+  } else {
+    addBox(setGroup, 0xc9b18e, 0, -0.02, 2.0, 40, 0.08, 5.0, { roughness: 1 });
+  }
+  for (const b of w.buildings || []) {
+    addBuilding(
+      Number(b.x) || 0, Number(b.z) || -8,
+      Number(b.width) || 2.5, Number(b.height) || 5, Number(b.depth) || 2,
+      hexColor(b.color, 0xf0b35a), hexColor(b.roof, 0x7a4b2a),
+    );
+  }
+  for (const p of w.props || []) addWorldProp(p);
+  addWorldSky();
+}
+
 function buildSet(setting) {
   clearGroup(setGroup);
   clearGroup(charGroup);
   clearGroup(propGroup);
   currentProp = null;
-  const bg = BG[setting] ?? BG.town_street;
-  scene.background = new THREE.Color(bg);
-  scene.fog = ['town_street', 'market', 'school', 'park', 'alley', 'sky'].includes(setting)
-    ? new THREE.Fog(bg, 18, 42)
-    : null;
+  rainGroup = null;
+  const outdoor = ['town_street', 'market', 'school', 'park', 'alley', 'sky'].includes(setting);
+  if (WORLD) {
+    applyWorldAtmosphere(outdoor);
+    if (!outdoor) scene.background = new THREE.Color(BG[setting] ?? 0xd9c9a3);
+  } else {
+    const bg = BG[setting] ?? BG.town_street;
+    scene.background = new THREE.Color(bg);
+    scene.fog = outdoor ? new THREE.Fog(bg, 18, 42) : null;
+  }
+  if (WORLD && ['town_street', 'market', 'park', 'alley'].includes(setting)) {
+    buildWorld();
+    return;
+  }
 
   if (setting === 'classroom') buildClassroom();
   else if (setting === 'shop') buildShop();
@@ -853,7 +1157,8 @@ function buildScene(index) {
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
   addProp(s.prop, s);
-  document.getElementById('location').textContent = s.label || '';
+  const customWorld = WORLD && ['town_street', 'market', 'park', 'alley'].includes(s.setting);
+  document.getElementById('location').textContent = customWorld ? (WORLD.name || s.label || '') : (s.label || '');
   document.getElementById('watermark').textContent = OVERLAY.watermark || '';
   document.getElementById('watermark').style.display = OVERLAY.watermark ? 'block' : 'none';
   document.getElementById('hook').textContent = OVERLAY.hook || '';
@@ -874,7 +1179,13 @@ function locate(t) {
 }
 
 function updateCamera(s, local, p, t) {
-  const shots = {
+  const shots = WORLD ? {
+    wide: { z: 12.2, y: 3.6, ty: 2.45 },
+    medium: { z: 9.4, y: 3.2, ty: 2.4 },
+    close: { z: 6.4, y: 2.9, ty: 2.4 },
+    two_shot: { z: 10.2, y: 3.3, ty: 2.2 },
+    pov: { z: 4.8, y: 1.9, ty: 1.6 },
+  } : {
     wide: { z: 9.8, y: 3.45, ty: 2.35 },
     medium: { z: 7.4, y: 3.05, ty: 2.4 },
     close: { z: 6.8, y: 2.95, ty: 2.4 },
@@ -966,6 +1277,7 @@ function renderAt(t) {
   updateProp(loc.local, p, t);
   updateCamera(s, loc.local, p, t);
   updateOverlay(s, loc.local, p, t);
+  if (rainGroup) rainGroup.position.y = -((t * 7) % 2);
   renderer.render(scene, camera);
 }
 

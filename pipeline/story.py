@@ -5,6 +5,8 @@ có nhược điểm, twist, bài học. Nhân vật/series ở đây là IP g�
 """
 from __future__ import annotations
 
+import copy
+import re
 from typing import List
 
 from pydantic import BaseModel, Field
@@ -28,6 +30,41 @@ class SceneModel(BaseModel):
     prop: str = Field(description="banh_mi|phone|money|bowl|bed|sign|book|ball|cake|coffee|mirror|clock|none")
     narration: str = Field(description="1-2 câu dẫn chuyện cho voiceover")
     duration: float = Field(description="Thời lượng scene, 3-6 giây")
+
+
+class WorldBuilding(BaseModel):
+    x: float = Field(default=0.0, description="-5..5, lệch trái/phải")
+    z: float = Field(default=-8.0, description="-9..-5, càng âm càng xa")
+    width: float = Field(default=2.5, description="1.8..4.5")
+    height: float = Field(default=5.0, description="3..8")
+    depth: float = Field(default=2.0, description="1.5..3")
+    color: str = Field(default="#f0b35a", description="Màu tường hex #rrggbb")
+    roof: str = Field(default="#7a4b2a", description="Màu mái hex #rrggbb")
+
+
+class WorldProp(BaseModel):
+    asset: str = Field(
+        default="tree",
+        description="tree|lamp|bench|stall|crate|barrel|sign|fence|flower|well|bike|cart|boat|rock|bush|umbrella|table|chair|flag",
+    )
+    x: float = Field(default=0.0, description="-3.4..3.4")
+    z: float = Field(default=-2.0, description="-7..3")
+    scale: float = Field(default=1.0, description="0.6..1.6")
+    color: str = Field(default="", description="Màu hex #rrggbb hoặc rỗng")
+    rotation: float = Field(default=0.0, description="Xoay quanh trục Y, -180..180 độ")
+
+
+class WorldModel(BaseModel):
+    name: str = Field(default="Thị trấn Bún", description="Tên địa điểm 2-5 từ, tiếng Việt")
+    description: str = Field(default="", description="Mô tả ngắn 1 câu")
+    sky_color: str = Field(default="#8fd3ff", description="Màu trời hex #rrggbb")
+    ground_color: str = Field(default="#7ccf78", description="Màu đất/sân hex #rrggbb")
+    time_of_day: str = Field(default="day", description="day|sunset|night|dawn")
+    weather: str = Field(default="clear", description="clear|cloudy|rain|fog")
+    road: bool = Field(default=True, description="Có đường nhựa chạy ngang không")
+    buildings: List[WorldBuilding] = Field(default_factory=list, description="2-5 toà nhà")
+    props: List[WorldProp] = Field(default_factory=list, description="6-14 món đồ")
+    palette: List[str] = Field(default_factory=list, description="3-5 màu hex chủ đạo")
 
 
 class EpisodeModel(BaseModel):
@@ -59,6 +96,37 @@ SERIES_BIBLE = """SERIES GỐC: "Ở thị trấn Bún..."
 """
 
 
+WORLD_ASSETS = {
+    "tree", "lamp", "bench", "stall", "crate", "barrel", "sign", "fence",
+    "flower", "well", "bike", "cart", "boat", "rock", "bush", "umbrella",
+    "table", "chair", "flag",
+}
+
+ASSET_CATALOG = ", ".join(sorted(WORLD_ASSETS))
+
+WORLD_PROMPT = """{bible}
+
+TẬP MỚI: {title}
+LUẬT: {rule}
+TÓM TẮT: {logline}
+CÁC BỐI CẢNH: {settings}
+
+Bạn là art director của series hoạt hình 3D. Hãy thiết kế MỘT thế giới 3D riêng
+cho tập này, dựng hoàn toàn từ các asset có sẵn dưới đây.
+
+ASSET_CATALOG: {assets}
+
+Quy tắc:
+- Chỉ dùng asset trong ASSET_CATALOG. Không bịa vật thể mới.
+- 2-5 toà nhà ở phía xa (x -5..5, z -9..-5), 6-14 prop rải hai bên.
+- Prop trong khoảng x -3.4..3.4, z -7..3 để camera dọc còn thấy.
+- Giữ vùng trung tâm x -1.5..1.5, z -1.5..1.5 trống cho nhân vật đứng.
+- Màu hex #rrggbb, hài hoà, đúng không khí câu chuyện.
+- time_of_day: day|sunset|night|dawn; weather: clear|cloudy|rain|fog.
+- Tên địa điểm ngắn, tiếng Việt, không dùng tên kênh tham khảo.
+- Trả JSON đúng schema. Không thêm chữ ngoài JSON.
+"""
+
 EPISODE_PROMPT = """{bible}
 
 Hãy viết MỘT tập Shorts mới cho series trên.
@@ -71,8 +139,8 @@ Yêu cầu:
 - Luật kỳ quặc phải được giới thiệu bằng một ví dụ cụ thể trong 3-5 giây.
 - Mít gặp bất lợi vì luật, thử cách sai, rồi twist bằng chính nhược điểm.
 - Kết bằng 1 câu bài học ngắn, không giảng đạo; câu cuối có thể loop lại hook.
-- Hình ảnh phải dựng được bằng hoạt hình 2.5D đơn giản (nhân vật đầu to,
-  bối cảnh vector): nhân vật, bối cảnh, prop, biểu cảm, camera. Mỗi scene chọn
+- Hình ảnh dựng bằng hoạt hình 3D toon (nhân vật đầu to, bối cảnh khối 3D):
+  nhân vật, bối cảnh, prop, biểu cảm, camera. Mỗi scene chọn
   setting/shot/camera/prop/expression/pose trong đúng danh sách.
 - Không bạo lực máu me, không tục tĩu, không chính trị, an toàn 13+.
 - Không dùng lại các tiêu đề đã có: {used}
@@ -101,6 +169,37 @@ THEMES = [
     "luật ai nói thật bị mất quà",
     "luật ai xin lỗi trước là người thắng",
 ]
+
+
+def _fallback_world() -> dict:
+    return {
+        "name": "Thị trấn Bún",
+        "description": "Thị trấn nhỏ với chợ, trường học và những luật kỳ quặc.",
+        "sky_color": "#8fd3ff",
+        "ground_color": "#7ccf78",
+        "time_of_day": "day",
+        "weather": "clear",
+        "road": True,
+        "buildings": [
+            {"x": -5.4, "z": -8.2, "width": 3.0, "height": 5.6, "depth": 2.2, "color": "#f0b35a", "roof": "#7a4b2a"},
+            {"x": -1.7, "z": -8.8, "width": 2.5, "height": 7.0, "depth": 2.0, "color": "#8ec9e8", "roof": "#3d6d8c"},
+            {"x": 2.1, "z": -8.4, "width": 2.7, "height": 5.1, "depth": 2.1, "color": "#e38f93", "roof": "#7a3d43"},
+            {"x": 5.7, "z": -8.0, "width": 2.6, "height": 4.2, "depth": 2.0, "color": "#9bd39c", "roof": "#3f7042"},
+        ],
+        "props": [
+            {"asset": "tree", "x": -7.6, "z": -2.2, "scale": 1.0},
+            {"asset": "tree", "x": 7.6, "z": -2.2, "scale": 1.1},
+            {"asset": "lamp", "x": -3.9, "z": 1.2, "scale": 1.0},
+            {"asset": "lamp", "x": 3.9, "z": 1.2, "scale": 1.0},
+            {"asset": "stall", "x": -3.2, "z": -2.4, "scale": 1.0},
+            {"asset": "stall", "x": 3.2, "z": -2.4, "scale": 1.0},
+            {"asset": "bench", "x": -4.8, "z": 0.8, "scale": 1.0},
+            {"asset": "flower", "x": 5.0, "z": 0.6, "scale": 1.0},
+            {"asset": "sign", "x": 1.2, "z": -2.8, "scale": 1.0},
+            {"asset": "bush", "x": -6.0, "z": 1.4, "scale": 1.0},
+        ],
+        "palette": ["#8fd3ff", "#7ccf78", "#f0b35a", "#e38f93", "#7a4b2a"],
+    }
 
 
 def _fallback_episode() -> dict:
@@ -199,7 +298,129 @@ def _fallback_episode() -> dict:
         "tags": ["hoathinh", "truyenhinh", "vietnam", "shorts", "baihoc", "treem"],
         "voiceover": " ".join(s["narration"] for s in scenes),
         "question": "Nếu nói dối mà mũi dài ra, bạn có dám nói thật không?",
+        "world": _fallback_world(),
     }
+
+
+_HEX_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
+
+
+def _hex_or(value, fallback: str) -> str:
+    s = str(value or "").strip()
+    return s.lower() if _HEX_RE.match(s) else fallback
+
+
+def _clamp(value, lo: float, hi: float, fallback: float) -> float:
+    try:
+        return max(lo, min(hi, float(value)))
+    except (TypeError, ValueError):
+        return fallback
+
+
+def _normalize_world(raw) -> dict:
+    """Clamp Gemini's world spec to the asset catalog and safe stage bounds."""
+    if isinstance(raw, BaseModel):
+        raw = raw.model_dump()
+    base = _fallback_world()
+    if not isinstance(raw, dict):
+        return base
+
+    out = copy.deepcopy(base)
+    out["name"] = " ".join(str(raw.get("name") or base["name"]).split())[:40] or base["name"]
+    out["description"] = " ".join(str(raw.get("description") or "").split())[:180]
+    out["sky_color"] = _hex_or(raw.get("sky_color"), base["sky_color"])
+    out["ground_color"] = _hex_or(raw.get("ground_color"), base["ground_color"])
+    tod = str(raw.get("time_of_day") or "day").strip().lower()
+    out["time_of_day"] = tod if tod in {"day", "sunset", "night", "dawn"} else "day"
+    weather = str(raw.get("weather") or "clear").strip().lower()
+    out["weather"] = weather if weather in {"clear", "cloudy", "rain", "fog"} else "clear"
+    road = raw.get("road", True)
+    out["road"] = road.lower() in {"1", "true", "yes"} if isinstance(road, str) else bool(road)
+
+    buildings = []
+    for b in (raw.get("buildings") or [])[:5]:
+        if isinstance(b, BaseModel):
+            b = b.model_dump()
+        if not isinstance(b, dict):
+            continue
+        buildings.append({
+            "x": _clamp(b.get("x"), -5.5, 5.5, 0.0),
+            "z": _clamp(b.get("z"), -9.0, -5.0, -8.0),
+            "width": _clamp(b.get("width"), 1.8, 4.5, 2.5),
+            "height": _clamp(b.get("height"), 3.0, 8.0, 5.0),
+            "depth": _clamp(b.get("depth"), 1.5, 3.0, 2.0),
+            "color": _hex_or(b.get("color"), "#f0b35a"),
+            "roof": _hex_or(b.get("roof"), "#7a4b2a"),
+        })
+    if len(buildings) < 2:
+        buildings.extend(copy.deepcopy(base["buildings"][: 2 - len(buildings)]))
+    out["buildings"] = buildings[:5]
+
+    props = []
+    for p in (raw.get("props") or [])[:16]:
+        if isinstance(p, BaseModel):
+            p = p.model_dump()
+        if not isinstance(p, dict):
+            continue
+        asset = str(p.get("asset") or "").strip().lower()
+        if asset not in WORLD_ASSETS:
+            continue
+        x = _clamp(p.get("x"), -3.4, 3.4, 0.0)
+        z = _clamp(p.get("z"), -7.0, 3.0, -2.0)
+        if abs(x) < 1.5 and -1.5 < z < 1.5:
+            continue
+        props.append({
+            "asset": asset,
+            "x": round(x, 2),
+            "z": round(z, 2),
+            "scale": round(_clamp(p.get("scale"), 0.6, 1.6, 1.0), 2),
+            "color": _hex_or(p.get("color"), ""),
+            "rotation": round(_clamp(p.get("rotation"), -180.0, 180.0, 0.0), 1),
+        })
+    if len(props) < 6:
+        for extra in base["props"]:
+            if len(props) >= 6:
+                break
+            if all(extra["asset"] != p["asset"] or abs(extra["x"] - p["x"]) > 0.5 for p in props):
+                props.append(copy.deepcopy(extra))
+    out["props"] = props[:14]
+
+    palette = []
+    for color in (raw.get("palette") or [])[:5]:
+        c = _hex_or(color, "")
+        if c and c not in palette:
+            palette.append(c)
+    out["palette"] = palette if len(palette) >= 3 else base["palette"]
+    return out
+
+
+def _generate_world(episode: dict) -> dict:
+    scenes = episode.get("scenes") or []
+    settings = ", ".join(sorted({str(s.get("setting") or "town_street") for s in scenes})) or "town_street"
+    prompt = WORLD_PROMPT.format(
+        bible=SERIES_BIBLE,
+        title=episode.get("title") or "Tập mới",
+        rule=episode.get("rule") or "",
+        logline=episode.get("logline") or "",
+        settings=settings,
+        assets=ASSET_CATALOG,
+    )
+    try:
+        client = GeminiClient()
+        world = client.generate_structured(
+            prompt, WorldModel, thinking_level="high", max_output_tokens=4096
+        )
+        data = world.model_dump() if hasattr(world, "model_dump") else dict(world)
+        data = _normalize_world(data)
+        print(
+            f"[world] Gemini built: {data['name']} "
+            f"({len(data['buildings'])} buildings, {len(data['props'])} props)",
+            flush=True,
+        )
+        return data
+    except Exception as e:
+        print(f"[world] Gemini unavailable, using fallback world: {e}", flush=True)
+        return _normalize_world(_fallback_world())
 
 
 def _normalize(data: dict) -> dict:
@@ -237,6 +458,7 @@ def _normalize(data: dict) -> dict:
     data["kind"] = "story"
     data["series"] = config.STORY_SERIES
     data["beats"] = [s["caption"] for s in scenes if s["caption"]]
+    data["world"] = _normalize_world(data.get("world"))
     return data
 
 
@@ -254,10 +476,12 @@ def next_episode() -> dict:
             prompt, EpisodeModel, thinking_level="high", max_output_tokens=8192
         )
         data = ep.model_dump() if hasattr(ep, "model_dump") else dict(ep)
-        return _normalize(data)
+        data = _normalize(data)
     except Exception as e:
         print(f"[story] Gemini unavailable, using fallback episode: {e}", flush=True)
-        return _normalize(_fallback_episode())
+        data = _normalize(_fallback_episode())
+    data["world"] = _generate_world(data)
+    return data
 
 
 def to_scenes(episode: dict) -> list:
