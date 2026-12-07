@@ -1,5 +1,192 @@
 [
   {
+    "id": "c9e8e13b19",
+    "kind": "short",
+    "channel": "Channel2",
+    "slot": "2",
+    "status": "done",
+    "title": "Julius Caesar Doubled His Ransom—Then Returned for Blood",
+    "idea": {
+      "title": "Julius Caesar Doubled His Ransom—Then Returned for Blood",
+      "hook": "In 75 BC, a young Julius Caesar was captured by pirates and insulted them by doubling his own ransom—an act of shocking irony that ended with every single captor crucified.",
+      "beats": [
+        "In 75 BC, Cilician pirates captured a 25-year-old Julius Caesar in the Aegean Sea and demanded 20 talents of silver.",
+        "Caesar laughed at the low price and told them he was worth at least 50 talents, treating his captors like servants while he wrote poetry.",
+        "He repeatedly promised the pirates he would hunt them down and crucify them once freed, which they dismissed as an empty joke.",
+        "The moment his ransom arrived, Caesar raised a private fleet, tracked the pirates back to their island hideout, and captured them all.",
+        "True to his word, he recovered his silver and executed every pirate by crucifixion—proving early on that Rome's future dictator never forgot a debt."
+      ],
+      "keywords": [
+        "Julius Caesar bust",
+        "ancient Roman warship engraving",
+        "Aegean Sea antique map",
+        "Roman galley painting",
+        "ancient Mediterranean pirates illustration"
+      ],
+      "tags": [
+        "Julius Caesar",
+        "Roman History",
+        "Ancient Rome",
+        "History Shorts",
+        "Channel2"
+      ],
+      "kind": "short"
+    },
+    "scenes": [
+      {
+        "narration": "Julius Caesar doubled his ransom, then hunted his captors.",
+        "search": "Julius Caesar marble bust statue",
+        "caption": "Julius Caesar doubled his ransom (marble bust)"
+      },
+      {
+        "narration": "Years before ruling Rome as dictator, the young aristocrat faced an unthinkable humiliation at sea.",
+        "search": "ancient Roman Senate oil painting",
+        "caption": "Years before ruling Rome, a sea raid tested him (painting)"
+      },
+      {
+        "narration": "In 75 BC, Cilician pirates raiding the Aegean Sea captured the 25-year-old Roman nobleman.",
+        "search": "Aegean Sea antique map engraving",
+        "caption": "75 BC: Cilician pirates strike the Aegean Sea (map)"
+      },
+      {
+        "narration": "When the raiders demanded twenty talents of silver, Julius Caesar laughed and insisted he was worth fifty.",
+        "search": "Julius Caesar bronze bust portrait",
+        "caption": "Caesar raised his ransom to fifty talents (bronze bust)"
+      },
+      {
+        "narration": "Held for thirty-eight days on Pharmacusa island, the captive treated the pirates like servants while writing poetry.",
+        "search": "ancient Mediterranean pirates illustration",
+        "caption": "He treated captors like servants on Pharmacusa (illustration)"
+      },
+      {
+        "narration": "He repeatedly warned the Cilicians he would return to crucify them, which they dismissed as a joke.",
+        "search": "ancient Roman sailors engraving",
+        "caption": "The Cilicians dismissed his threat as a joke (engraving)"
+      },
+      {
+        "narration": "Once allies from Miletus delivered the silver, the freed Roman immediately chartered private warships.",
+        "search": "ancient Roman warship engraving",
+        "caption": "Once freed at Miletus, he chartered warships (engraving)"
+      },
+      {
+        "narration": "Sailing back toward the island stronghold under cover of darkness, his fleet closed in on the raiders.",
+        "search": "Roman galley oil painting",
+        "caption": "His fleet closed in on the pirate cove (painting)"
+      },
+      {
+        "narration": "Catching the Cilician raiders off guard, the Roman expedition seized the pirate fleet and reclaimed all fifty talents of silver.",
+        "search": "ancient Roman naval battle engraving",
+        "caption": "His private fleet captured the pirates and recovered the ransom."
+      },
+      {
+        "narration": "When the Roman governor hesitated to punish the captives, the young commander marched back to Pergamum and crucified every pirate.",
+        "search": "ancient Roman prisoners illustration",
+        "caption": "The captured raiders faced the exact punishment they had dismissed."
+      },
+      {
+        "narration": "By turning a doubled ransom into total retaliation in 75 BC, Julius Caesar proved early on that Rome's future dictator never forgot a debt.",
+        "search": "Julius Caesar marble bust statue proved",
+        "caption": "In 75 BC, Julius Caesar proved he never forgot a debt."
+      },
+      {
+        "narration": "Why did Julius Caesar double his own pirate ransom?",
+        "search": "Julius Caesar marble bust statue",
+        "caption": "Julius Caesar doubled his ransom in 75 BC"
+      }
+    ],
+    "error": "",
+    "youtube_id": "2WjZ8KR48bg",
+    "youtube_url": "https://www.youtube.com/watch?v=2WjZ8KR48bg",
+    "created_at": "2026-12-07T09:39:20.793505+00:00",
+    "updated_at": "2026-12-07T09:42:01.523676+00:00",
+    "stages": {
+      "research": {
+        "ok": true,
+        "detail": "11 scenes",
+        "at": "2026-12-07T09:39:43.744552+00:00"
+      },
+      "script": {
+        "ok": true,
+        "detail": "366 chars (cat 244 de vua 33s)",
+        "at": "2026-12-07T09:39:57.166092+00:00"
+      },
+      "tts": {
+        "ok": true,
+        "detail": "24.3s en-US-GuyNeural 5 cau",
+        "at": "2026-12-07T09:40:01.893917+00:00"
+      },
+      "music": {
+        "ok": true,
+        "detail": "Nothing Broken by Kevin MacLeod (incompetech.com), licensed CC-BY 4.0",
+        "at": "2026-12-07T09:40:02.800091+00:00"
+      },
+      "media": {
+        "ok": true,
+        "detail": "0 video clips + 12 images",
+        "at": "2026-12-07T09:41:05.411433+00:00"
+      },
+      "hook3s": {
+        "ok": false,
+        "detail": "2/3: first-word-instant, hook-short",
+        "at": "2026-12-07T09:41:05.476862+00:00"
+      },
+      "render": {
+        "ok": true,
+        "detail": "1080x1920 24.3s 15230980 bytes",
+        "at": "2026-12-07T09:41:53.353535+00:00"
+      },
+      "upload": {
+        "ok": true,
+        "detail": "https://www.youtube.com/watch?v=2WjZ8KR48bg",
+        "at": "2026-12-07T09:41:56.205666+00:00"
+      },
+      "captions": {
+        "ok": true,
+        "detail": "AUieDaYLK_srjRW2tjTV8fBWwoaNVQBcpPm0JK7N9jeU4sSQCgAZ-TxY",
+        "at": "2026-12-07T09:41:57.203793+00:00"
+      },
+      "thumbnail": {
+        "ok": true,
+        "detail": "bo qua: kenh chua duoc cap quyen custom thumbnail",
+        "at": "2026-12-07T09:41:58.429321+00:00"
+      },
+      "comment": {
+        "ok": true,
+        "detail": "UgzfGTUlc02Ppx_x8LN4AaABAg",
+        "at": "2026-12-07T09:41:58.993880+00:00"
+      },
+      "playlist": {
+        "ok": true,
+        "detail": "Channel2 Shorts",
+        "at": "2026-12-07T09:42:01.264624+00:00"
+      },
+      "units": {
+        "ok": true,
+        "detail": "550/10000 used today",
+        "at": "2026-12-07T09:42:01.328172+00:00"
+      },
+      "cleanup": {
+        "ok": true,
+        "detail": "",
+        "at": "2026-12-07T09:42:01.523658+00:00"
+      }
+    },
+    "media_urls": [
+      "https://images.pexels.com/photos/615344/julius-caesar-rome-roman-empire-615344.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/32129024/pexels-photo-32129024.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/5138168/pexels-photo-5138168.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33553931/pexels-photo-33553931.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/36453673/pexels-photo-36453673.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/28770936/pexels-photo-28770936.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/11731096/pexels-photo-11731096.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/16397798/pexels-photo-16397798.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/39592172/pexels-photo-39592172.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/33824918/pexels-photo-33824918.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/19892816/pexels-photo-19892816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "https://images.pexels.com/photos/31453376/pexels-photo-31453376.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ]
+  },
+  {
     "id": "e31f32f762",
     "kind": "story",
     "channel": "Channel3",
