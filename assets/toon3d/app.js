@@ -32,6 +32,9 @@ let propGroup;
 let currentScene = -1;
 let currentProp = null;
 let currentPropBaseY = 0;
+let speakerX = 0;
+let camFollowX = 0;
+let camFollowInit = false;
 let hemiLight;
 let ambientLight;
 let sunLight;
@@ -52,22 +55,26 @@ function init() {
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = 1.5;
+  // ACES desaturates and clips once exposure climbs; a lower exposure keeps
+  // the flat Toy-brick colours rich instead of washing them to pastel.
+  renderer.toneMappingExposure = 1.28;
   document.getElementById('canvas').appendChild(renderer.domElement);
 
   scene = new THREE.Scene();
   scene.background = new THREE.Color(BG.town_street);
 
-  camera = new THREE.PerspectiveCamera(WORLD ? 50 : 38, W / H, 0.1, 100);
+  camera = new THREE.PerspectiveCamera(WORLD ? 45 : 38, W / H, 0.1, 100);
   camera.position.set(0, 2.9, 7.2);
   camera.lookAt(0, 2.0, 0);
 
-  hemiLight = new THREE.HemisphereLight(0xffffff, 0x55704f, 1.75);
+  // Toy-machinima lighting: warm key from camera-left, cool rim behind the
+  // characters, low ambient so the boxy shapes keep strong readable edges.
+  hemiLight = new THREE.HemisphereLight(0xfff1dd, 0x4d6b4a, 1.15);
   scene.add(hemiLight);
-  ambientLight = new THREE.AmbientLight(0xffffff, 0.42);
+  ambientLight = new THREE.AmbientLight(0xdce9ff, 0.26);
   scene.add(ambientLight);
-  sunLight = new THREE.DirectionalLight(0xfff2d0, 2.55);
-  sunLight.position.set(5, 11, 7);
+  sunLight = new THREE.DirectionalLight(0xffdfa8, 3.0);
+  sunLight.position.set(4.5, 10, 6.5);
   sunLight.castShadow = true;
   sunLight.shadow.mapSize.set(2048, 2048);
   sunLight.shadow.camera.left = -9;
@@ -77,14 +84,14 @@ function init() {
   sunLight.shadow.camera.near = 0.5;
   sunLight.shadow.camera.far = 35;
   sunLight.shadow.bias = -0.0005;
-  sunLight.shadow.radius = 2.5;
+  sunLight.shadow.radius = 4.5;
   scene.add(sunLight);
   scene.add(sunLight.target);
 
-  rimLight = new THREE.DirectionalLight(0x9fd8ff, 0.85);
-  rimLight.position.set(-7, 6, -9);
+  rimLight = new THREE.DirectionalLight(0x9ecbff, 1.45);
+  rimLight.position.set(-6, 3.2, -7.5);
   scene.add(rimLight);
-  fillLight = new THREE.PointLight(0xfff2d0, 0.3, 28, 2);
+  fillLight = new THREE.PointLight(0xffe8c8, 0.22, 28, 2);
   fillLight.position.set(0, 3.2, 7);
   scene.add(fillLight);
 
@@ -99,7 +106,7 @@ function init() {
 function material(color, opts = {}) {
   return new THREE.MeshStandardMaterial({
     color,
-    roughness: opts.roughness ?? 0.82,
+    roughness: opts.roughness ?? 0.9,
     metalness: opts.metalness ?? 0.02,
     flatShading: opts.flatShading ?? true,
     emissive: opts.emissive ?? 0x000000,
@@ -690,10 +697,17 @@ function addStars() {
 
 function addRain() {
   const pos = [];
+  // Deterministic Lehmer generator: the same job must render the same rain on
+  // every scene rebuild, and twice in a row, or the drops flicker between cuts.
+  let seed = 20260208 % 2147483647;
+  const rand = () => {
+    seed = (seed * 16807) % 2147483647;
+    return seed / 2147483647;
+  };
   for (let i = 0; i < 90; i += 1) {
-    const x = -8 + Math.random() * 16;
-    const y = Math.random() * 10;
-    const z = -7 + Math.random() * 10;
+    const x = -8 + rand() * 16;
+    const y = rand() * 10;
+    const z = -7 + rand() * 10;
     pos.push(x, y, z, x - 0.04, y - 0.65, z);
   }
   const geo = new THREE.BufferGeometry();
@@ -717,7 +731,7 @@ function addWorldSky() {
   if (WORLD.weather === 'rain') addRain();
 }
 
-function applyWorldAtmosphere(outdoor = true) {
+function applyWorldAtmosphere(outdoor = true, sceneIndex = 0) {
   if (!WORLD) return;
   const sky = hexColor(WORLD.sky_color, 0x8fd3ff);
   scene.background = new THREE.Color(sky);
@@ -725,38 +739,46 @@ function applyWorldAtmosphere(outdoor = true) {
     ? new THREE.Fog(sky, WORLD.weather === 'fog' ? 10 : 18, WORLD.weather === 'fog' ? 30 : 42)
     : null;
 
-  let sunColor = 0xfff2d0;
-  let sunI = 2.55;
-  let hemiI = 1.75;
-  let ambI = 0.42;
-  let rimColor = 0x9fd8ff;
-  let rimI = 0.85;
-  let fillI = 0.3;
+  let sunColor = 0xffdfa8;
+  let sunI = 3.0;
+  let hemiI = 1.15;
+  let ambI = 0.26;
+  let rimColor = 0x9ecbff;
+  let rimI = 1.45;
+  let fillI = 0.22;
   const tod = WORLD.time_of_day;
   if (tod === 'sunset') {
-    sunColor = 0xffa45c; sunI = 1.9; hemiI = 1.2; ambI = 0.34;
-    rimColor = 0xff9ecb; rimI = 0.8; fillI = 0.24;
+    sunColor = 0xffa45c; sunI = 2.4; hemiI = 0.95; ambI = 0.24;
+    rimColor = 0xff9ecb; rimI = 1.3; fillI = 0.18;
   } else if (tod === 'night') {
-    sunColor = 0x8fb7ff; sunI = 0.55; hemiI = 0.65; ambI = 0.24;
-    rimColor = 0x6b8cff; rimI = 0.6; fillI = 0.18;
+    sunColor = 0x8fb7ff; sunI = 0.7; hemiI = 0.6; ambI = 0.2;
+    rimColor = 0x6b8cff; rimI = 1.0; fillI = 0.16;
   } else if (tod === 'dawn') {
-    sunColor = 0xffd0b0; sunI = 1.55; hemiI = 1.25; ambI = 0.32;
-    rimColor = 0x9fd8ff; rimI = 0.7; fillI = 0.22;
+    sunColor = 0xffd0b0; sunI = 2.1; hemiI = 1.0; ambI = 0.24;
+    rimColor = 0x9ecbff; rimI = 1.35; fillI = 0.2;
   }
   if (WORLD.weather === 'cloudy' || WORLD.weather === 'rain') {
-    sunI *= 0.5;
-    hemiI *= 1.08;
-    ambI += 0.06;
+    sunI *= 0.55;
+    hemiI *= 1.1;
+    ambI += 0.05;
   }
   sunLight.color.setHex(sunColor);
   sunLight.intensity = sunI;
   hemiLight.intensity = hemiI;
-  hemiLight.color.setHex(0xffffff);
-  hemiLight.groundColor.setHex(tod === 'night' ? 0x2a3550 : 0x55704f);
+  hemiLight.color.setHex(0xfff1dd);
+  hemiLight.groundColor.setHex(tod === 'night' ? 0x2a3550 : 0x4d6b4a);
   ambientLight.intensity = ambI;
   rimLight.color.setHex(rimColor);
   rimLight.intensity = rimI;
   fillLight.intensity = fillI;
+
+  // Same backdrop, different light: when an episode returns to a setting it
+  // already used, the sun drifts a few degrees and the exposure breathes, so
+  // two scenes never render as the identical stage. Deterministic in the
+  // scene index - no Math.random anywhere in the render path.
+  const drift = ((sceneIndex * 37) % 11) / 11;
+  sunLight.position.set(4.5 + drift * 3.0, 10 - drift * 1.6, 6.5 - drift * 2.2);
+  renderer.toneMappingExposure = 1.28 + (drift - 0.5) * 0.08;
 }
 
 function addIndoorWorldProps() {
@@ -785,7 +807,7 @@ function buildWorld() {
   addWorldSky();
 }
 
-function buildSet(setting) {
+function buildSet(setting, sceneIndex = 0) {
   clearGroup(setGroup);
   clearGroup(charGroup);
   clearGroup(propGroup);
@@ -793,7 +815,7 @@ function buildSet(setting) {
   rainGroup = null;
   const outdoor = ['town_street', 'market', 'school', 'park', 'alley', 'sky'].includes(setting);
   if (WORLD) {
-    applyWorldAtmosphere(outdoor);
+    applyWorldAtmosphere(outdoor, sceneIndex);
     if (!outdoor) scene.background = new THREE.Color(BG[setting] ?? 0xd9c9a3);
   } else {
     const bg = BG[setting] ?? BG.town_street;
@@ -834,23 +856,37 @@ function normName(name) {
 
 function makeArm(side, shirt, skin) {
   const pivot = new THREE.Group();
-  pivot.position.set(side * 0.56, 1.72, 0);
-  const arm = addCyl(pivot, shirt, 0, -0.34, 0, 0.13, 0.15, 0.72, { segments: 10 });
+  pivot.position.set(side * 0.63, 1.72, 0);
+  const arm = addBox(pivot, shirt, 0, -0.3, 0, 0.32, 0.6, 0.32, { roughness: 0.9 });
   arm.castShadow = true;
   addOutline(arm, 1.07);
-  const hand = addSphere(pivot, skin, 0, -0.75, 0, 0.16, { width: 12, height: 10 });
+  const hand = addBox(pivot, skin, 0, -0.64, 0, 0.28, 0.26, 0.28, { roughness: 0.9 });
   hand.castShadow = true;
-  addOutline(hand, 1.1);
+  addOutline(hand, 1.08);
   pivot.rotation.z = side * 0.12;
   return pivot;
 }
 
+// Worn, not staged: the watch hangs off the speaking character's arm pivot so
+// it follows every pose instead of sitting on the floor like a floor prop.
+function makeWatch(pivot) {
+  addBox(pivot, 0x2f2a26, 0, -0.47, 0, 0.36, 0.14, 0.36, { roughness: 0.9 });
+  const face = addBox(pivot, 0xe8eef2, 0, -0.47, 0.2, 0.26, 0.24, 0.06, {
+    roughness: 0.4, metalness: 0.1,
+  });
+  addOutline(face, 1.06);
+  addBox(pivot, 0x2f6b8f, 0, -0.47, 0.235, 0.15, 0.14, 0.02, {
+    emissive: 0x2f6b8f, emissiveIntensity: 0.6, castShadow: false,
+  });
+  return face;
+}
+
 function makeLeg(side, pants, shoe) {
   const pivot = new THREE.Group();
-  pivot.position.set(side * 0.22, 1.02, 0);
-  const leg = addCyl(pivot, pants, 0, -0.42, 0, 0.15, 0.16, 0.78, { segments: 10 });
+  pivot.position.set(side * 0.26, 0.94, 0);
+  const leg = addBox(pivot, pants, 0, -0.36, 0, 0.34, 0.68, 0.34, { roughness: 0.9 });
   addOutline(leg, 1.07);
-  const foot = addBox(pivot, shoe, 0, -0.86, 0.12, 0.32, 0.18, 0.55, { roughness: 0.8 });
+  const foot = addBox(pivot, shoe, 0, -0.74, 0.1, 0.36, 0.2, 0.5, { roughness: 0.8 });
   foot.castShadow = true;
   addOutline(foot, 1.06);
   return pivot;
@@ -859,8 +895,8 @@ function makeLeg(side, pants, shoe) {
 function makeHair(head, c) {
   const style = c.style || 'short';
   if (style === 'bun') {
-    addSphere(head, c.hair, 0, 0.78, 0.02, 0.26, { width: 14, height: 10 });
-    addCyl(head, c.hair, 0, 0.64, 0.02, 0.12, 0.12, 0.22, { segments: 10 });
+    addBox(head, c.hair, 0, 0.74, -0.04, 0.52, 0.5, 0.52, { roughness: 0.95 });
+    addBox(head, c.hair, 0, 0.62, 0.0, 0.26, 0.24, 0.26, { roughness: 0.95 });
   } else if (style === 'spiky') {
     for (let i = 0; i < 5; i += 1) {
       addCone(head, c.hair, -0.45 + i * 0.22, 0.58 + (i % 2) * 0.08, 0.02, 0.13, 0.34, {
@@ -883,39 +919,35 @@ function makeHair(head, c) {
   }
 }
 
-function makeCharacter(key, role) {
+function makeCharacter(key, role, prop) {
   const c = CAST[key] || CAST.mit;
   const root = new THREE.Group();
   root.userData = { key, role };
 
-  const body = mesh(new THREE.CapsuleGeometry(0.5, 0.58, 6, 14), c.shirt, { roughness: 0.9 });
-  body.position.y = 1.4;
+  const body = addBox(root, c.shirt, 0, 1.42, 0, 1.12, 0.9, 0.68, { roughness: 0.9 });
   body.castShadow = true;
   addOutline(body, 1.045);
-  root.add(body);
 
   const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
   neck.castShadow = true;
   addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
 
   const head = new THREE.Group();
-  head.position.set(0, 2.4, 0);
+  head.position.set(0, 2.56, 0);
   root.add(head);
-  const skull = addSphere(head, c.skin, 0, 0, 0, 0.72, { width: 24, height: 18 });
+  const skull = addBox(head, c.skin, 0, 0, 0, 1.34, 1.38, 1.26, { roughness: 0.9 });
   skull.castShadow = true;
   addOutline(skull, 1.04);
+  // Oversized head: widened and heightened, depth left alone so the eye,
+  // brow and mouth planes still sit proud of the face.
+  head.scale.set(1.1, 1.1, 1);
   for (const sx of [-0.7, 0.7]) {
-    addSphere(head, c.skin, sx, -0.02, 0, 0.13, { width: 10, height: 8 });
+    addBox(head, c.skin, sx, -0.02, 0, 0.16, 0.3, 0.22, { roughness: 0.9 });
   }
 
-  const hairCap = mesh(
-    new THREE.SphereGeometry(0.74, 24, 16, 0, Math.PI * 2, 0, Math.PI * 0.4),
-    c.hair, { roughness: 0.95 },
-  );
-  hairCap.position.y = 0.03;
+  const hairCap = addBox(head, c.hair, 0, 0.7, 0, 1.42, 0.2, 1.34, { roughness: 0.95 });
   hairCap.castShadow = true;
-  addOutline(hairCap, 1.045);
-  head.add(hairCap);
+  addOutline(hairCap, 1.03);
   makeHair(head, c);
 
   const eyes = [];
@@ -984,6 +1016,7 @@ function makeCharacter(key, role) {
   const legL = makeLeg(-1, c.pants, c.shoe);
   const legR = makeLeg(1, c.pants, c.shoe);
   root.add(armL, armR, legL, legR);
+  if (prop === 'watch' && role === 'speaker') makeWatch(armR);
 
   root.userData.parts = {
     head, eyes, pupils, brows, mouth, tears, sweat, armL, armR, legL, legR, body,
@@ -992,11 +1025,11 @@ function makeCharacter(key, role) {
 }
 
 function addCharacters(s, speakerKey, otherKey) {
-  const speaker = makeCharacter(speakerKey, 'speaker');
+  const speaker = makeCharacter(speakerKey, 'speaker', s.prop);
   speaker.position.set(0.6, 0, 0.1);
   charGroup.add(speaker);
   if (otherKey && s.shot === 'two_shot') {
-    const other = makeCharacter(otherKey, 'other');
+    const other = makeCharacter(otherKey, 'other', s.prop);
     other.position.set(-1.25, 0, 0.05);
     other.rotation.y = 0.55;
     charGroup.add(other);
@@ -1079,6 +1112,7 @@ function setPose(parts, pose, t) {
 }
 
 function addProp(key, s) {
+  if (key === 'watch') return; // worn by the speaking character, not a floor prop
   const group = new THREE.Group();
   currentPropBaseY = 0;
   let x = 1.75;
@@ -1167,7 +1201,9 @@ function addProp(key, s) {
 function buildScene(index) {
   const s = SCENES[index];
   currentScene = index;
-  buildSet(s.setting);
+  camFollowInit = false;
+  speakerX = 0;
+  buildSet(s.setting, index);
   const speaker = normName(s.speaker);
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
@@ -1194,18 +1230,20 @@ function locate(t) {
 }
 
 function updateCamera(s, local, p, t) {
+  // Closer framing with the lens barely below the eyeline: characters fill a
+  // 9:16 frame and read as toys on a table rather than distant figures.
   const shots = WORLD ? {
-    wide: { z: 12.2, y: 3.6, ty: 2.45 },
-    medium: { z: 9.4, y: 3.2, ty: 2.4 },
-    close: { z: 6.4, y: 2.9, ty: 2.4 },
-    two_shot: { z: 10.2, y: 3.3, ty: 2.2 },
-    pov: { z: 4.8, y: 1.9, ty: 1.6 },
+    wide: { z: 10.6, y: 2.6, ty: 2.55 },
+    medium: { z: 8.0, y: 2.4, ty: 2.62 },
+    close: { z: 6.1, y: 2.3, ty: 2.7 },
+    two_shot: { z: 8.0, y: 2.5, ty: 2.35 },
+    pov: { z: 4.6, y: 1.9, ty: 1.75 },
   } : {
-    wide: { z: 9.8, y: 3.45, ty: 2.35 },
-    medium: { z: 7.4, y: 3.05, ty: 2.4 },
-    close: { z: 6.8, y: 2.95, ty: 2.4 },
-    two_shot: { z: 8.3, y: 3.1, ty: 2.15 },
-    pov: { z: 4.4, y: 1.85, ty: 1.6 },
+    wide: { z: 9.0, y: 2.6, ty: 2.5 },
+    medium: { z: 6.8, y: 2.45, ty: 2.6 },
+    close: { z: 6.4, y: 2.3, ty: 2.65 },
+    two_shot: { z: 8.4, y: 2.5, ty: 2.3 },
+    pov: { z: 4.2, y: 1.8, ty: 1.7 },
   };
   const b = shots[s.shot] || shots.medium;
   let x = 0;
@@ -1225,8 +1263,40 @@ function updateCamera(s, local, p, t) {
     x += Math.sin(t * 0.7) * 0.012;
     y += Math.sin(t * 1.1 + 1) * 0.008;
   }
+  // Follow the speaking character: the aim point takes the whole offset, the
+  // camera body only part of it, so the actor stays centred without the frame
+  // swinging like a handheld. Smoothed per frame, deterministic.
+  const follow = s.shot === 'two_shot' ? 0.35 : 0.55;
+  const targetX = speakerX * follow;
+  if (!camFollowInit) {
+    camFollowX = targetX;
+    camFollowInit = true;
+  } else {
+    camFollowX += (targetX - camFollowX) * 0.22;
+  }
+  x += camFollowX * 0.6;
+  tx += camFollowX;
+
   camera.position.set(x, y, z);
   camera.lookAt(tx, ty, 0);
+}
+
+// Stage marks per shot: the speaker enters from one side and settles on the
+// speaking mark, the partner drifts to a listening mark further out. Travel
+// shrinks as the shot tightens so nobody walks out of frame, and the two marks
+// stay far enough apart that the bodies never overlap.
+function stageMarks(s) {
+  const shot = s.shot;
+  const speakX = shot === 'close' ? 0.34 : 0.62;
+  const travel = shot === 'wide' ? 1.5 : shot === 'two_shot' ? 1.0 : shot === 'close' ? 0.75 : 1.1;
+  const otherX = shot === 'wide' ? -1.62 : -1.08;
+  const otherTravel = shot === 'wide' ? 0.7 : 0.55;
+  return { speakX, speakerFrom: speakX + travel, otherX, otherFrom: otherX - otherTravel };
+}
+
+function easeInOut(k) {
+  const c = Math.min(1, Math.max(0, k));
+  return c * c * (3 - 2 * c);
 }
 
 function updateCharacters(s, local, p, t) {
@@ -1235,21 +1305,47 @@ function updateCharacters(s, local, p, t) {
   const speaker = chars[0];
   const other = chars[1];
   const shot = s.shot;
-  speaker.position.set(shot === 'close' ? 0.35 : 0.65, 0, 0.1);
+  const marks = stageMarks(s);
+  const limit = shot === 'close' ? 1.35 : shot === 'wide' ? 2.3 : 1.8;
+  const clampX = (v) => Math.min(limit, Math.max(-limit, v));
+
+  // 55% of the scene is the walk onto the mark, the rest is the beat there.
+  const arrive = easeInOut(p / 0.55);
+  const moving = 1 - arrive;
+  const xOf = (from, to) => clampX(from + (to - from) * arrive);
+  const speakerPosX = xOf(marks.speakerFrom, marks.speakX);
+
+  speaker.position.set(speakerPosX, 0, 0.1);
   speaker.scale.setScalar(shot === 'close' ? 1.04 : 1.0);
-  speaker.rotation.y = -0.08;
+  const speakerDir = Math.sign(marks.speakX - marks.speakerFrom) || -1;
+  speaker.rotation.y = -0.08 + speakerDir * 0.95 * moving;
+  speakerX = speakerPosX;
+
   if (other) {
-    other.position.set(shot === 'wide' ? -1.7 : -1.25, 0, 0.05);
+    other.position.set(xOf(marks.otherFrom, marks.otherX), 0, 0.06);
     other.scale.setScalar(shot === 'close' ? 1.0 : 0.98);
-    other.rotation.y = 0.55;
+    const otherDir = Math.sign(marks.otherX - marks.otherFrom) || 1;
+    other.rotation.y = 0.55 + otherDir * 0.95 * moving;
   }
+
   for (const char of chars) {
     const parts = char.userData.parts;
-    const bob = Math.sin(t * 3.2 + (char === other ? 1.7 : 0)) * 0.018;
+    const seed = char === other ? 1.7 : 0;
+    const bob = Math.sin(t * 3.2 + seed) * 0.018;
     char.position.y = bob;
+    // Idle is never frozen: a slow weight shift keeps the toy alive.
+    char.rotation.z = Math.sin(t * 1.1 + seed) * 0.012;
     setExpression(parts, s.expression);
     setPose(parts, s.pose, t);
-    const seed = char === other ? 1.7 : 0;
+    if (moving > 0.02 && s.pose !== 'run' && s.pose !== 'sleep') {
+      // Walk cycle on the existing pivots; fades out as the character lands.
+      const stride = Math.sin(t * 9.5 + seed) * moving;
+      parts.armL.rotation.x += stride * 0.5;
+      parts.armR.rotation.x -= stride * 0.5;
+      parts.legL.rotation.x -= stride * 0.45;
+      parts.legR.rotation.x += stride * 0.45;
+      char.position.y += Math.abs(Math.sin(t * 9.5 + seed)) * 0.045 * moving;
+    }
     const blink = ((t + seed) % 4.3) < 0.11 ? 0.12 : 1;
     for (const eye of parts.eyes) eye.scale.y *= blink;
     if (s.dialogue && s.pose !== 'sleep') {

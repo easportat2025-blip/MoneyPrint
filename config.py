@@ -92,6 +92,8 @@ SHORT_MAX_SEC_BY_SLOT = {
     "3": 55,
 }
 SHORT_MAX_SEC = int(env("SHORT_MAX_SEC", "0")) or SHORT_MAX_SEC_BY_SLOT.get(CHANNEL, 42)
+# Story mode dài hơn short (2:10-3:00), short giu nguyen ngan sach theo slot.
+STORY_MAX_SEC = int(env("STORY_MAX_SEC", "180"))
 
 DEFAULT_NICHE = {
     "1": "explained - how everyday technology and science actually works - sleep, memory, money, internet, phones, human body, physics of daily life, psychology of habits",
@@ -174,8 +176,8 @@ STORY_MODE = env("STORY_MODE", "0") == "1"
 STORY_SERIES = env("STORY_SERIES", "Ở thị trấn Bún...")
 STORY_TARGET_SEC = int(env("STORY_TARGET_SEC", "75"))
 SKIP_UPLOAD = env_bool("SKIP_UPLOAD", False)
-TOON_FPS = int(env("TOON_FPS", "30"))
-TOON_W = int(env("TOON_W", "1080"))
+TOON_FPS = int(env("TOON_FPS", "24"))
+TOON_W = int(env("TOON_W", "900"))
 TOON_H = int(env("TOON_H", "1920"))
 TOON_SCENE_SEC = float(env("TOON_SCENE_SEC", "4.0"))
 TOON_3D = env("TOON_3D", "1") == "1"

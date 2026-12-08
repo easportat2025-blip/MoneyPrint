@@ -95,7 +95,7 @@ def run_one(kind: str = "short") -> dict:
         if not str(config.VOICE).startswith("vi-"):
             config.VOICE = "vi-VN-NamMinhNeural"
         config.SUB_FONT_ASS = "DejaVu Sans"
-        duration = config.STORY_TARGET_SEC
+        duration = config.STORY_MAX_SEC
         scene_sec = config.TOON_SCENE_SEC
     elif kind == "short":
         duration = config.SHORT_MAX_SEC - 5
@@ -356,6 +356,7 @@ def run_one(kind: str = "short") -> dict:
             assemble_kind,
             idea.get("beats"),
             allow_variant=not story_mode,
+            cap_override=config.STORY_MAX_SEC if story_mode else None,
         )
         info = assemble_mod.probe(final)
         state.stage(

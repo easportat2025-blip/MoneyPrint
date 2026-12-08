@@ -22,7 +22,7 @@ concurrency:
 jobs:
   short:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
 
@@ -86,8 +86,8 @@ jobs:
           SKIP_UPLOAD: ${{ github.event.inputs.skip_upload || 'true' }}
           TOON_3D: "1"
           TOON_3D_STRICT: "1"
-          TOON_FPS: ${{ vars.TOON_FPS || '30' }}
-          TOON_W: ${{ vars.TOON_W || '1080' }}
+          TOON_FPS: ${{ vars.TOON_FPS || '24' }}
+          TOON_W: ${{ vars.TOON_W || '900' }}
           TOON_H: ${{ vars.TOON_H || '1920' }}
           MEDIA_MODE: mixed
           MAX_DAILY_UPLOADS: "30"

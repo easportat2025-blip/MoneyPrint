@@ -6,9 +6,11 @@ twist, kết bằng hình ảnh. Nhân vật/series ở đây là IP gốc, khô
 from __future__ import annotations
 
 import copy
+import hashlib
 import random
 import re
 import time
+from collections import Counter
 from typing import List
 
 from pydantic import BaseModel, Field
@@ -16,6 +18,7 @@ from pydantic import BaseModel, Field
 import config
 import state
 from gemini_client import GeminiClient
+from pipeline import consistency
 
 
 class SceneModel(BaseModel):
@@ -30,9 +33,9 @@ class SceneModel(BaseModel):
     dialogue: str = Field(description="Lời thoại ngắn, có thể rỗng")
     caption: str = Field(description="Text overlay 2-6 từ")
     sfx: str = Field(description="pop|whoosh|boom|ding|gasp|laugh|none")
-    prop: str = Field(description="banh_mi|phone|money|bowl|bed|sign|book|ball|cake|coffee|mirror|clock|none")
+    prop: str = Field(description="banh_mi|phone|money|bowl|bed|sign|book|ball|cake|coffee|mirror|clock|watch|none")
     narration: str = Field(description="1-2 câu dẫn chuyện cho voiceover")
-    duration: float = Field(description="Thời lượng scene, 3-6 giây")
+    duration: float = Field(description="Thời lượng scene, 4-6 giây")
 
 
 class WorldBuilding(BaseModel):
@@ -83,9 +86,9 @@ class EpisodeModel(BaseModel):
     emotional_target: str = Field(description="Người mà câu chuyện muốn bảo vệ")
     twist_type: str = Field(description="hidden_sacrifice|identity|system|protection|loop|memory|rescue|transfer")
     logline: str = Field(description="Tóm tắt 1 câu")
-    scenes: List[SceneModel] = Field(description="14-18 scene")
-    twist: str = Field(description="Cú twist")
-    ending_line: str = Field(description="Câu kết hình ảnh/cảm xúc, KHÔNG bài học")
+    scenes: List[SceneModel] = Field(description="28-40 scene")
+    twist: str = Field(description="Cú twist hoặc bài học chốt")
+    ending_line: str = Field(description="Câu kết hình ảnh/cảm xúc, có thể là twist hoặc bài học ngắn")
     moral: str = Field(default="", description="Ghi chú nội bộ, không đưa vào lời kể")
     thumbnail_text: str = Field(description="Text thumbnail 3-5 từ")
     description: str = Field(description="Mô tả YouTube 2-3 câu + hashtag")
@@ -105,11 +108,7 @@ SERIES_BIBLE = """SERIES GỐC: "Ở thị trấn Bún..." (anthology)
 """
 
 
-WORLD_ASSETS = {
-    "tree", "lamp", "bench", "stall", "crate", "barrel", "sign", "fence",
-    "flower", "well", "bike", "cart", "boat", "rock", "bush", "umbrella",
-    "table", "chair", "flag",
-}
+WORLD_ASSETS = consistency.WORLD_ASSETS
 
 ASSET_CATALOG = ", ".join(sorted(WORLD_ASSETS))
 
@@ -138,19 +137,21 @@ Quy tắc:
 
 EPISODE_PROMPT = """{bible}
 
-Hãy viết MỘT Shorts mới (khoảng {target} giây) cho series trên.
+Hãy viết MỘT Shorts mới (dài 2:10-3:00, khoảng {target} giây) cho series trên.
 
 Yêu cầu bắt buộc:
 - Tiếng Việt tự nhiên, ngôi thứ nhất, câu ngắn, dễ nghe.
-- 14-18 scene, mỗi scene 3.5-6.5 giây; voiceover khoảng {target} giây.
-- Voiceover khoảng 1.000-1.100 ký tự (270-300 từ), đọc tự nhiên ~70 giây.
-- 0-2 giây: hook nêu luật + cái giá, không chào hỏi, không giải thích dài.
-- 2-12 giây: neo cảm xúc — nhân vật chính, quan hệ, thứ họ sắp mất.
-- 12-35 giây: thị trấn coi luật là bình thường; một tổ chức/người kiếm lời từ luật.
-- 35-60 giây: nhân vật thử phá luật hoặc dùng kẽ hở; cái giá lộ dần.
-- 60-75 giây: twist đổi nghĩa toàn bộ luật.
-- 75-{target} giây: kết bằng hình ảnh hoặc một câu nói cảm xúc.
-- TUYỆT ĐỐI KHÔNG kết bằng "bài học là...", "hãy...", hay câu giảng đạo.
+- 28-40 scene, mỗi scene 4-6 giây; voiceover khoảng {target} giây.
+- Voiceover khoảng 1.900-2.600 ký tự (~450-620 từ), đọc tự nhiên 2:10-3:00.
+- Câu đầu tiên của voiceover PHẢI bắt đầu đúng bằng "Ở thị trấn này", rồi mới
+  nêu luật kỳ quặc + cái giá; không chào hỏi, không giải thích dài.
+- 0-3 giây: hook "Ở thị trấn này..." + luật + cái giá.
+- 3-20 giây: neo cảm xúc — nhân vật chính, quan hệ, thứ họ sắp mất.
+- 20-70 giây: thị trấn coi luật là bình thường; một tổ chức/người kiếm lời từ luật.
+- 70-120 giây: nhân vật thử phá luật hoặc dùng kẽ hở; cái giá lộ dần.
+- 120-155 giây: twist đổi nghĩa toàn bộ luật.
+- 155-{target} giây: kết bằng twist HOẶC một bài học ngắn rút ra từ câu chuyện;
+  tránh câu giảng đạo dài dòng.
 - Không dùng lại dàn nhân vật Mít/Tí/Hùng/Bà Tư. Tạo 2-4 nhân vật mới.
 - Phải có 1 vật thể/chi tiết cụ thể làm linh hồn câu chuyện.
 - Phải có ít nhất một con số, ngày tháng, giá tiền hoặc thời hạn cụ thể.
@@ -195,8 +196,8 @@ THEME_FAMILIES = [
 ]
 
 
-def _fallback_world() -> dict:
-    return {
+def _fallback_world(seed_text: str = "") -> dict:
+    world = {
         "name": "Thị trấn Bún",
         "description": "Thị trấn nhỏ với chợ, trường học và những luật kỳ quặc.",
         "sky_color": "#8fd3ff",
@@ -224,6 +225,22 @@ def _fallback_world() -> dict:
         ],
         "palette": ["#8fd3ff", "#7ccf78", "#f0b35a", "#e38f93", "#7a4b2a"],
     }
+    if seed_text:
+        # Even without Gemini the stage still belongs to this episode: the time
+        # of day and the weather come from the story idea, not a constant.
+        seed = int(hashlib.md5(str(seed_text).encode("utf-8")).hexdigest()[:8], 16)
+        world["time_of_day"] = ("day", "sunset", "dawn", "day", "night")[seed % 5]
+        world["weather"] = ("clear", "clear", "cloudy", "clear", "fog")[(seed // 5) % 5]
+        if world["time_of_day"] == "night":
+            world["sky_color"] = "#243a63"
+            world["palette"][0] = "#243a63"
+        elif world["time_of_day"] == "sunset":
+            world["sky_color"] = "#f5a06a"
+            world["palette"][0] = "#f5a06a"
+        elif world["time_of_day"] == "dawn":
+            world["sky_color"] = "#d9e6f5"
+            world["palette"][0] = "#d9e6f5"
+    return world
 
 
 def _fallback_episode() -> dict:
@@ -418,14 +435,62 @@ def _generate_world(episode: dict) -> dict:
         return data
     except Exception as e:
         print(f"[world] Gemini unavailable, using fallback world: {e}", flush=True)
-        return _normalize_world(_fallback_world())
+        return _normalize_world(_fallback_world(str(episode.get("title") or "")))
+
+
+# Backdrops the renderer can build. An episode should visit several of these
+# instead of parking the camera in one repeated stage.
+SETTING_ROTATION = (
+    "town_street", "house", "shop", "market", "school",
+    "alley", "kitchen", "park", "classroom", "bedroom",
+)
+
+
+def _vary_settings(scenes: list, title: str = "") -> list:
+    """Spread one episode over several backdrops (deterministic, seed = title).
+
+    Only scenes whose narration does not name a place are reassigned, and a
+    setting is never reused back-to-back, so the voice-over stays true while the
+    map keeps moving with the story.
+    """
+    if len(scenes) < 4:
+        return scenes
+    counts = Counter(str(s.get("setting") or "town_street") for s in scenes)
+    cap = max(2, len(scenes) // 4)
+    if len(counts) >= 3 and max(counts.values()) <= cap:
+        return scenes
+    seed = int(hashlib.md5(str(title).encode("utf-8")).hexdigest()[:8], 16) if title else 0
+    shift = seed % len(SETTING_ROTATION)
+    order = list(SETTING_ROTATION[shift:]) + list(SETTING_ROTATION[:shift])
+    used = set(counts)
+    for index, scene in enumerate(scenes):
+        if consistency.mentions_setting(scene.get("narration") or ""):
+            continue
+        if str(scene.get("prop") or "") == "bed":
+            continue  # a bed only belongs in a room; do not move the scene
+        setting = str(scene.get("setting") or "town_street")
+        neighbour = str(scenes[index - 1].get("setting") or "") if index else ""
+        if counts[setting] <= cap and setting != neighbour:
+            continue
+        for candidate in order:
+            if candidate == setting or candidate == neighbour:
+                continue
+            # Prefer a backdrop the episode has not used yet.
+            if counts[candidate] >= cap or (candidate in used and len(used) < 3):
+                continue
+            counts[setting] -= 1
+            counts[candidate] += 1
+            used.add(candidate)
+            scene["setting"] = candidate
+            break
+    return scenes
 
 
 def _normalize(data: dict) -> dict:
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if len(scenes) < 8:
         return _fallback_episode()
-    scenes = scenes[:20]
+    scenes = scenes[:40]
     for s in scenes:
         s["narration"] = (s.get("narration") or s.get("dialogue") or s.get("caption") or "").strip()
         s["caption"] = " ".join(str(s.get("caption") or "").split())[:60]
@@ -439,10 +504,23 @@ def _normalize(data: dict) -> dict:
         s["sfx"] = str(s.get("sfx") or "none").strip().lower()
         s["prop"] = str(s.get("prop") or "none").strip().lower()
         try:
-            s["duration"] = max(3.0, min(float(s.get("duration") or 4.8), 6.5))
+            s["duration"] = max(4.0, min(float(s.get("duration") or 4.8), 6.0))
         except (TypeError, ValueError):
             s["duration"] = 4.8
     data["scenes"] = scenes
+    scenes = _vary_settings(scenes, str(data.get("title") or ""))
+    warnings = []
+    fixed = []
+    for index, scene in enumerate(scenes, start=1):
+        scene, scene_warnings = consistency.fix_scene(scene)
+        warnings.extend(f"scene {index}: {w}" for w in scene_warnings)
+        fixed.append(scene)
+    scenes = fixed
+    data["scenes"] = scenes
+    data["consistency_warnings"] = warnings
+    if warnings:
+        print(f"[story] consistency: {len(warnings)} warning(s)", flush=True)
+
     if not (data.get("voiceover") or "").strip():
         data["voiceover"] = " ".join(s["narration"] for s in scenes)
 
@@ -481,6 +559,9 @@ def _normalize(data: dict) -> dict:
     data["series"] = config.STORY_SERIES
     data["beats"] = [s["caption"] for s in scenes if s["caption"]]
     data["world"] = _normalize_world(data.get("world"))
+    world, world_warnings = consistency.fix_world(data["world"])
+    data["world"] = world
+    data.setdefault("consistency_warnings", []).extend(world_warnings)
     return data
 
 
@@ -521,7 +602,7 @@ def next_episode() -> dict:
         used=used,
         theme=theme,
         recent=recent,
-        target=max(60, int(config.STORY_TARGET_SEC)),
+        target=max(60, int(config.STORY_MAX_SEC)),
     )
     try:
         client = GeminiClient()
@@ -535,6 +616,9 @@ def next_episode() -> dict:
         print(f"[story] Gemini unavailable, using fallback episode: {e}", flush=True)
         data = _normalize(_fallback_episode())
     data["world"] = _generate_world(data)
+    world, world_warnings = consistency.fix_world(data["world"])
+    data["world"] = world
+    data.setdefault("consistency_warnings", []).extend(world_warnings)
     return data
 
 

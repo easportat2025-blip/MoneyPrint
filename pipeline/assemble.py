@@ -716,14 +716,14 @@ def build_short_thumb(video: Path, title: str, out: Path) -> Path:
     raise RuntimeError("short thumbnail all variants failed: " + " | ".join(errs))
 
 
-def verify_short(path: Path) -> dict:
+def verify_short(path: Path, cap: float = 61.0) -> dict:
     info = probe(path)
     w, h, d = info["width"], info["height"], info["duration"]
     problems = []
     if h <= w:
         problems.append(f"not vertical ({w}x{h})")
-    if d > 61:
-        problems.append(f"too long ({d:.1f}s > 60s, not a Short)")
+    if d > cap:
+        problems.append(f"too long ({d:.1f}s > {cap - 1:.0f}s, not a Short)")
     if problems:
         raise RuntimeError("short verify failed: " + "; ".join(problems))
     return info
@@ -740,15 +740,16 @@ def assemble(
     kind: str,
     beats: list | None = None,
     allow_variant: bool = True,
+    cap_override: float | None = None,
 ) -> tuple[Path, Path]:
     if kind == "short":
-        w, h, fps, cap, fade = (
+        w, h, fps, fade = (
             config.SHORT_W,
             config.SHORT_H,
             config.SHORT_FPS,
-            float(config.SHORT_MAX_SEC),
             FADE,
         )
+        cap = float(cap_override or config.SHORT_MAX_SEC)
     else:
         w, h, fps, cap, fade = (
             config.LONG_W,
@@ -811,7 +812,7 @@ def assemble(
     for c in clips:
         c.unlink(missing_ok=True)
     if kind == "short":
-        verify_short(final)
+        verify_short(final, cap=cap)
     return final, cc
 
 
