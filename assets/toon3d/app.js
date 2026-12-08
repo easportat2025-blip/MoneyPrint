@@ -9,6 +9,7 @@ const SCENES = job.scenes;
 const CAST = job.cast;
 const OVERLAY = job.overlay || {};
 const WORLD = job.world && job.world.enabled ? job.world : null;
+const ROBLOX = true;
 
 const SFX = {
   pop: 'BỐP!', whoosh: 'VÙ!', boom: 'RẦM!', ding: 'TING!',
@@ -30,6 +31,8 @@ let setGroup;
 let charGroup;
 let propGroup;
 let currentScene = -1;
+let currentSetIsWorld = false;
+const settingUses = new Map();
 let currentProp = null;
 let currentPropBaseY = 0;
 let speakerX = 0;
@@ -106,8 +109,8 @@ function init() {
 function material(color, opts = {}) {
   return new THREE.MeshStandardMaterial({
     color,
-    roughness: opts.roughness ?? 0.9,
-    metalness: opts.metalness ?? 0.02,
+    roughness: opts.roughness ?? (ROBLOX ? 0.52 : 0.9),
+    metalness: opts.metalness ?? (ROBLOX ? 0.0 : 0.02),
     flatShading: opts.flatShading ?? true,
     emissive: opts.emissive ?? 0x000000,
     emissiveIntensity: opts.emissiveIntensity ?? 0,
@@ -124,6 +127,7 @@ function mesh(geo, color, opts = {}) {
 }
 
 function addOutline(target, scale = 1.045) {
+  if (ROBLOX) return null;
   const outline = new THREE.Mesh(
     target.geometry,
     new THREE.MeshBasicMaterial({ color: 0x241b16, side: THREE.BackSide }),
@@ -181,9 +185,21 @@ function clearGroup(group) {
   }
 }
 
+function addStuds(y = 0) {
+  if (!ROBLOX) return;
+  for (let x = -5.4; x <= 5.4; x += 1.2) {
+    for (let z = -5.4; z <= 5.4; z += 1.2) {
+      addCyl(setGroup, 0x8bdc86, x, y + 0.025, z, 0.13, 0.13, 0.05, {
+        segments: 8, castShadow: false, roughness: 0.6,
+      });
+    }
+  }
+}
+
 function addGround(color = 0x7ccf78, y = 0, size = 40) {
   const g = addBox(setGroup, color, 0, y - 0.1, 0, size, 0.2, size, { roughness: 1 });
   g.receiveShadow = true;
+  addStuds(y);
   return g;
 }
 
@@ -350,41 +366,50 @@ function buildClassroom() {
   });
 }
 
-function buildShop() {
-  addRoom(0xb88755, 0xf6e3b4);
-  addClock(3.6, 3.3, -4.45);
-  addPlant(-4.7, -2.7, 1.0);
+function buildShop(variant = 0) {
+  const shift = ((variant % 3) - 1) * 0.35;
+  const tone = (variant + EP_SEED) % 3;
+  const walls = [0xf6e3b4, 0xf0dcc0, 0xe8d2b0];
+  addRoom(0xb88755, walls[tone]);
+  addPoster(-4.6, 2.65, -4.45, [0x7ccf78, 0x5fb5e8, 0xf2c94c][tone]);
+  addClock(3.6 + shift, 3.3, -4.45);
+  addPlant(-4.7 + shift, -2.7 + (variant % 2) * 0.35, 1.0);
   for (const y of [1.0, 2.05, 3.1]) {
-    addBox(setGroup, 0x8a5a34, 0, y, -4.35, 8.5, 0.16, 0.55, { roughness: 0.9 });
+    addBox(setGroup, 0x8a5a34, shift, y, -4.35, 8.5, 0.16, 0.55, { roughness: 0.9 });
     for (let i = 0; i < 7; i += 1) {
       const colors = [0xef6c5a, 0x5fb5e8, 0xf2c94c, 0x7ccf78, 0xd98ad9];
-      addBox(setGroup, colors[i % colors.length], -3.0 + i * 1.0, y + 0.3, -4.15, 0.45, 0.55, 0.3, {
+      addBox(setGroup, colors[(i + tone) % colors.length], shift - 3.0 + i * 1.0, y + 0.3, -4.15, 0.45, 0.55, 0.3, {
         roughness: 0.7,
       });
     }
   }
-  addBox(setGroup, 0x9a6338, 0, 0.95, -1.35, 5.6, 0.22, 1.1, { roughness: 0.9 });
-  addBox(setGroup, 0x7a4b2a, 0, 0.45, -1.35, 5.2, 0.9, 0.9, { roughness: 0.9 });
-  addBox(setGroup, 0x3a3f47, 1.9, 1.25, -1.35, 0.65, 0.4, 0.5, { metalness: 0.3, roughness: 0.5 });
-  addBox(setGroup, 0xffe9a8, 0, 3.65, -4.48, 2.4, 0.5, 0.06, {
+  addBox(setGroup, 0x9a6338, shift * 0.5, 0.95, -1.35, 5.6, 0.22, 1.1, { roughness: 0.9 });
+  addBox(setGroup, 0x7a4b2a, shift * 0.5, 0.45, -1.35, 5.2, 0.9, 0.9, { roughness: 0.9 });
+  addBox(setGroup, 0x3a3f47, 1.9 + shift, 1.25, -1.35, 0.65, 0.4, 0.5, { metalness: 0.3, roughness: 0.5 });
+  addBox(setGroup, 0xffe9a8, shift, 3.65, -4.48, 2.4, 0.5, 0.06, {
     emissive: 0xffd54f, emissiveIntensity: 0.35, castShadow: false,
   });
+  addBox(setGroup, 0xb9854e, -4.8 + shift, 0.4, 1.8, 0.8, 0.8, 0.8, { roughness: 0.9 });
 }
 
-function buildHouse() {
-  addRoom(0x9f7048, 0xf2d9c8);
-  addRug(0, 0.3, 3.0, 2.0, 0x7a3d43);
-  addPlant(-4.8, -2.8, 0.9);
-  addPoster(4.7, 2.8, -4.45, 0x5fb5e8);
-  addBox(setGroup, 0xd94f4f, -2.1, 0.85, -2.5, 3.2, 0.8, 1.3, { roughness: 0.95 });
-  addBox(setGroup, 0xd94f4f, -2.1, 1.65, -3.1, 3.2, 0.9, 0.35, { roughness: 0.95 });
-  addBox(setGroup, 0xf2c94c, -2.1, 1.12, -2.35, 3.0, 0.22, 0.8, { roughness: 0.9 });
-  addBox(setGroup, 0x5a4030, 1.6, 0.55, -1.2, 2.1, 0.16, 1.0, { roughness: 0.9 });
-  addBox(setGroup, 0x2e3440, 2.6, 1.0, -4.45, 2.6, 1.5, 0.12, { metalness: 0.3, roughness: 0.4 });
-  addBox(setGroup, 0x7ed6ff, 2.6, 1.0, -4.37, 2.35, 1.28, 0.03, {
+function buildHouse(variant = 0) {
+  const shift = ((variant % 3) - 1) * 0.3;
+  const tone = (variant + EP_SEED) % 3;
+  const walls = [0xf2d9c8, 0xeed6c4, 0xe8cdb8];
+  addRoom(0x9f7048, walls[tone]);
+  addRug(shift, 0.3, 3.0, 2.0, [0x7a3d43, 0x4a6b8a, 0x7a6b3d][tone]);
+  addPlant(-4.8 + shift, -2.8, 0.9);
+  addPoster(4.7 - shift, 2.8, -4.45, [0x5fb5e8, 0x7ccf78, 0xf2c94c][tone]);
+  addBox(setGroup, 0xd94f4f, -2.1 + shift, 0.85, -2.5, 3.2, 0.8, 1.3, { roughness: 0.95 });
+  addBox(setGroup, 0xd94f4f, -2.1 + shift, 1.65, -3.1, 3.2, 0.9, 0.35, { roughness: 0.95 });
+  addBox(setGroup, 0xf2c94c, -2.1 + shift, 1.12, -2.35, 3.0, 0.22, 0.8, { roughness: 0.9 });
+  addBox(setGroup, 0x5a4030, 1.6 + shift, 0.55, -1.2, 2.1, 0.16, 1.0, { roughness: 0.9 });
+  addBox(setGroup, 0x2e3440, 2.6 - shift, 1.0, -4.45, 2.6, 1.5, 0.12, { metalness: 0.3, roughness: 0.4 });
+  addBox(setGroup, 0x7ed6ff, 2.6 - shift, 1.0, -4.37, 2.35, 1.28, 0.03, {
     emissive: 0x3b9dca, emissiveIntensity: 0.5, castShadow: false,
   });
-  addBox(setGroup, 0xb46a3c, 0, 0.02, 0.4, 4.2, 0.06, 2.4, { roughness: 1 });
+  addBox(setGroup, 0xb46a3c, shift, 0.02, 0.4, 4.2, 0.06, 2.4, { roughness: 1 });
+  addBox(setGroup, 0x8a5a34, -4.4 + shift, 0.5, 1.6, 0.9, 0.7, 0.9, { roughness: 0.9 });
 }
 
 function buildKitchen() {
@@ -813,6 +838,9 @@ function buildSet(setting, sceneIndex = 0) {
   clearGroup(propGroup);
   currentProp = null;
   rainGroup = null;
+  currentSetIsWorld = false;
+  const use = (settingUses.get(setting) || 0) + 1;
+  settingUses.set(setting, use);
   const outdoor = ['town_street', 'market', 'school', 'park', 'alley', 'sky'].includes(setting);
   if (WORLD) {
     applyWorldAtmosphere(outdoor, sceneIndex);
@@ -822,14 +850,17 @@ function buildSet(setting, sceneIndex = 0) {
     scene.background = new THREE.Color(bg);
     scene.fog = outdoor ? new THREE.Fog(bg, 18, 42) : null;
   }
-  if (WORLD && ['town_street', 'market', 'school', 'park', 'alley'].includes(setting)) {
+  // One generated district for the opening street; later outdoor beats use
+  // distinct built-in locations so every scene does not reuse the same map.
+  if (WORLD && setting === 'town_street' && use === 1) {
     buildWorld();
+    currentSetIsWorld = true;
+    setGroup.rotation.y = 0;
     return;
   }
-
   if (setting === 'classroom') buildClassroom();
-  else if (setting === 'shop') buildShop();
-  else if (setting === 'house') buildHouse();
+  else if (setting === 'shop') buildShop(use);
+  else if (setting === 'house') buildHouse(use);
   else if (setting === 'kitchen') buildKitchen();
   else if (setting === 'bedroom') buildBedroom();
   else if (setting === 'market') buildMarket();
@@ -838,6 +869,9 @@ function buildSet(setting, sceneIndex = 0) {
   else if (setting === 'alley') buildAlley();
   else if (setting === 'sky') buildSky();
   else buildTownStreet();
+  if (outdoor) {
+    setGroup.rotation.y = use % 2 === 0 ? 0.14 : -0.1;
+  }
   if (WORLD && ['shop', 'house', 'kitchen', 'bedroom', 'classroom'].includes(setting)) {
     addIndoorWorldProps();
   }
@@ -856,7 +890,13 @@ function normName(name) {
 
 function makeArm(side, shirt, skin) {
   const pivot = new THREE.Group();
-  pivot.position.set(side * 0.63, 1.72, 0);
+  pivot.position.set(side * (ROBLOX ? 0.7 : 0.63), 1.72, 0);
+  if (ROBLOX) {
+    addBox(pivot, shirt, 0, -0.36, 0, 0.28, 0.72, 0.3, { roughness: 0.52 });
+    addBox(pivot, skin, 0, -0.78, 0, 0.3, 0.18, 0.32, { roughness: 0.52 });
+    pivot.rotation.z = side * 0.06;
+    return pivot;
+  }
   const arm = addBox(pivot, shirt, 0, -0.3, 0, 0.32, 0.6, 0.32, { roughness: 0.9 });
   arm.castShadow = true;
   addOutline(arm, 1.07);
@@ -883,7 +923,12 @@ function makeWatch(pivot) {
 
 function makeLeg(side, pants, shoe) {
   const pivot = new THREE.Group();
-  pivot.position.set(side * 0.26, 0.94, 0);
+  pivot.position.set(side * (ROBLOX ? 0.22 : 0.26), ROBLOX ? 1.02 : 0.94, 0);
+  if (ROBLOX) {
+    addBox(pivot, pants, 0, -0.42, 0, 0.34, 0.78, 0.36, { roughness: 0.52 });
+    addBox(pivot, shoe, 0, -0.86, 0.12, 0.36, 0.18, 0.56, { roughness: 0.52 });
+    return pivot;
+  }
   const leg = addBox(pivot, pants, 0, -0.36, 0, 0.34, 0.68, 0.34, { roughness: 0.9 });
   addOutline(leg, 1.07);
   const foot = addBox(pivot, shoe, 0, -0.74, 0.1, 0.36, 0.2, 0.5, { roughness: 0.8 });
@@ -924,28 +969,47 @@ function makeCharacter(key, role, prop) {
   const root = new THREE.Group();
   root.userData = { key, role };
 
-  const body = addBox(root, c.shirt, 0, 1.42, 0, 1.12, 0.9, 0.68, { roughness: 0.9 });
+  const body = mesh(
+    ROBLOX ? new THREE.BoxGeometry(1.0, 1.15, 0.6) : new THREE.BoxGeometry(1.12, 0.9, 0.68),
+    c.shirt,
+  );
+  body.position.y = ROBLOX ? 1.4 : 1.42;
   body.castShadow = true;
   addOutline(body, 1.045);
+  root.add(body);
 
-  const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
-  neck.castShadow = true;
-  addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
+  if (ROBLOX) {
+    addBox(root, c.skin, 0, 1.94, 0, 0.34, 0.18, 0.34, { roughness: 0.52 });
+  } else {
+    const neck = addCyl(root, c.skin, 0, 1.92, 0, 0.18, 0.2, 0.24, { segments: 10 });
+    neck.castShadow = true;
+    addBox(root, c.shirt, 0, 1.96, 0.03, 0.5, 0.09, 0.38, { roughness: 0.9 });
+  }
 
   const head = new THREE.Group();
   head.position.set(0, 2.56, 0);
   root.add(head);
-  const skull = addBox(head, c.skin, 0, 0, 0, 1.34, 1.38, 1.26, { roughness: 0.9 });
+  const skull = ROBLOX
+    ? addBox(head, c.skin, 0, 0, 0, 1.3, 1.15, 1.1, { roughness: 0.52 })
+    : addBox(head, c.skin, 0, 0, 0, 1.34, 1.38, 1.26, { roughness: 0.9 });
   skull.castShadow = true;
   addOutline(skull, 1.04);
-  // Oversized head: widened and heightened, depth left alone so the eye,
-  // brow and mouth planes still sit proud of the face.
+  // Oversized head: widened and heightened, depth left alone so the eye, brow
+  // and mouth planes still sit proud of the face.
   head.scale.set(1.1, 1.1, 1);
-  for (const sx of [-0.7, 0.7]) {
-    addBox(head, c.skin, sx, -0.02, 0, 0.16, 0.3, 0.22, { roughness: 0.9 });
+  if (!ROBLOX) {
+    for (const sx of [-0.7, 0.7]) {
+      addBox(head, c.skin, sx, -0.02, 0, 0.16, 0.3, 0.22, { roughness: 0.9 });
+    }
   }
 
-  const hairCap = addBox(head, c.hair, 0, 0.7, 0, 1.42, 0.2, 1.34, { roughness: 0.95 });
+  const hairCap = mesh(
+    ROBLOX
+      ? new THREE.BoxGeometry(1.34, 0.26, 1.14)
+      : new THREE.BoxGeometry(1.42, 0.2, 1.34),
+    c.hair, { roughness: 0.95 },
+  );
+  hairCap.position.y = ROBLOX ? 0.53 : 0.7;
   hairCap.castShadow = true;
   addOutline(hairCap, 1.03);
   makeHair(head, c);
@@ -953,29 +1017,37 @@ function makeCharacter(key, role, prop) {
   const eyes = [];
   const pupils = [];
   for (const sx of [-0.24, 0.24]) {
-    const white = addSphere(head, 0xffffff, sx, 0.06, 0.62, 0.17, { width: 14, height: 10 });
+    const white = ROBLOX
+      ? addBox(head, 0xffffff, sx, 0.06, 0.58, 0.24, 0.24, 0.04, { castShadow: false })
+      : addSphere(head, 0xffffff, sx, 0.06, 0.62, 0.17, { width: 14, height: 10 });
     white.castShadow = false;
-    const pupil = addSphere(head, 0x17110d, sx, 0.06, 0.76, 0.075, { width: 10, height: 8 });
+    const pupil = ROBLOX
+      ? addBox(head, 0x17110d, sx, 0.06, 0.61, 0.11, 0.13, 0.035, { castShadow: false })
+      : addSphere(head, 0x17110d, sx, 0.06, 0.76, 0.075, { width: 10, height: 8 });
     pupil.castShadow = false;
-    const shine = addSphere(head, 0xffffff, sx + 0.02, 0.1, 0.82, 0.026, {
-      width: 8, height: 6, castShadow: false,
-    });
-    shine.castShadow = false;
+    if (!ROBLOX) {
+      const shine = addSphere(head, 0xffffff, sx + 0.02, 0.1, 0.82, 0.026, {
+        width: 8, height: 6, castShadow: false,
+      });
+      shine.castShadow = false;
+    }
     eyes.push(white);
     pupils.push(pupil);
   }
 
   const brows = [];
   for (const sx of [-0.24, 0.24]) {
-    const brow = addBox(head, c.hair, sx, 0.25, 0.78, 0.28, 0.055, 0.05, { castShadow: false });
+    const brow = addBox(head, c.hair, sx, 0.25, ROBLOX ? 0.6 : 0.78, 0.28, 0.055, 0.05, { castShadow: false });
     brows.push(brow);
   }
 
-  const mouth = addBox(head, 0x5a1717, 0, -0.26, 0.69, 0.25, 0.08, 0.04, { castShadow: false });
-  const nose = addCone(head, c.skin, 0, -0.1, 0.73, 0.075, 0.2, {
-    rx: Math.PI / 2, segments: 8, castShadow: false,
-  });
-  nose.rotation.x = Math.PI / 2;
+  const mouth = addBox(head, 0x5a1717, 0, -0.26, ROBLOX ? 0.6 : 0.69, 0.25, 0.08, 0.04, { castShadow: false });
+  if (!ROBLOX) {
+    const nose = addCone(head, c.skin, 0, -0.1, 0.73, 0.075, 0.2, {
+      rx: Math.PI / 2, segments: 8, castShadow: false,
+    });
+    nose.rotation.x = Math.PI / 2;
+  }
 
   const tears = new THREE.Group();
   for (const sx of [-0.24, 0.24]) {
@@ -1198,6 +1270,14 @@ function addProp(key, s) {
   currentProp = group;
 }
 
+function episodeSeed() {
+  let seed = 0;
+  for (const ch of String(OVERLAY.title || '')) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+  return seed;
+}
+
+const EP_SEED = episodeSeed();
+
 function buildScene(index) {
   const s = SCENES[index];
   currentScene = index;
@@ -1208,8 +1288,9 @@ function buildScene(index) {
   const other = s.other ? normName(s.other) : '';
   if (s.shot !== 'pov') addCharacters(s, speaker, other);
   addProp(s.prop, s);
-  const customWorld = WORLD && ['town_street', 'market', 'school', 'park', 'alley', 'shop'].includes(s.setting);
-  document.getElementById('location').textContent = customWorld ? (WORLD.name || s.label || '') : (s.label || '');
+  document.getElementById('location').textContent = currentSetIsWorld
+    ? (WORLD.name || s.label || '')
+    : (s.label || '');
   document.getElementById('watermark').textContent = OVERLAY.watermark || '';
   document.getElementById('watermark').style.display = OVERLAY.watermark ? 'block' : 'none';
   document.getElementById('hook').textContent = OVERLAY.hook || '';
@@ -1251,6 +1332,10 @@ function updateCamera(s, local, p, t) {
   let z = b.z;
   let tx = 0;
   let ty = b.ty;
+  const jitter = ((currentScene * 7 + EP_SEED) % 5) - 2;
+  x += jitter * 0.08;
+  z += ((currentScene % 3) - 1) * 0.08;
+  tx += jitter * 0.025;
   if (s.camera === 'zoom_in') z -= 0.95 * p;
   else if (s.camera === 'zoom_out') z += 0.95 * p;
   else if (s.camera === 'pan_left') { x = 0.85 * p; tx = -0.25 * p; }

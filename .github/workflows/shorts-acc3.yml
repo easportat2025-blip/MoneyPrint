@@ -2,8 +2,6 @@
 
 on:
   workflow_dispatch:
-  push:
-    branches: [preview]
     inputs:
       count:
         description: How many shorts
@@ -11,6 +9,9 @@ on:
       skip_upload:
         description: Render only, do not upload
         default: "true"
+
+  push:
+    branches: [preview]
 
 permissions:
   contents: write

@@ -150,17 +150,21 @@ Yêu cầu bắt buộc:
 - 20-70 giây: thị trấn coi luật là bình thường; một tổ chức/người kiếm lời từ luật.
 - 70-120 giây: nhân vật thử phá luật hoặc dùng kẽ hở; cái giá lộ dần.
 - 120-155 giây: twist đổi nghĩa toàn bộ luật.
-- 155-{target} giây: kết bằng twist HOẶC một bài học ngắn rút ra từ câu chuyện;
-  tránh câu giảng đạo dài dòng.
+- 155-{target} giây: kết bằng twist HOẶC một hình ảnh/câu nói cảm xúc.
+- TUYỆT ĐỐI KHÔNG kết bằng "bài học là...", "hãy...", hay câu giảng đạo.
 - Không dùng lại dàn nhân vật Mít/Tí/Hùng/Bà Tư. Tạo 2-4 nhân vật mới.
 - Phải có 1 vật thể/chi tiết cụ thể làm linh hồn câu chuyện.
 - Phải có ít nhất một con số, ngày tháng, giá tiền hoặc thời hạn cụ thể.
 - Ưu tiên twist thuộc một trong các loại:
   hidden_sacrifice, identity, system, protection, loop, memory, rescue, transfer.
-- Tiêu đề 3-5 từ, là danh từ/cụm danh từ cụ thể; KHÔNG bắt đầu bằng "Luật",
-  KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
+- Tiêu đề 3-5 từ, là danh từ/cụm danh từ cụ thể, đọc tự nhiên như tên truyện ngắn;
+  KHÔNG ghép từ rời, KHÔNG bắt đầu bằng "Luật", KHÔNG dùng "POV", KHÔNG dùng câu hỏi.
 - Hình ảnh 3D toon: mỗi scene chọn setting/shot/camera/prop/expression/pose
   trong đúng danh sách; thêm "other" nếu two_shot.
+- Bắt buộc dùng ÍT NHẤT 4 bối cảnh khác nhau trong cả tập (ví dụ:
+  town_street, shop, house, alley, market, kitchen, park, school, classroom,
+  bedroom). Không quá 3 scene liên tiếp cùng một bối cảnh; phải có ít nhất
+  một ngoại cảnh và một nội cảnh.
 - Không bạo lực máu me, không tục tĩu, không chính trị, an toàn 13+.
 - Tránh trùng ý tưởng với các tập gần đây:
 {recent}
@@ -486,6 +490,35 @@ def _vary_settings(scenes: list, title: str = "") -> list:
     return scenes
 
 
+SETTING_POOL = [
+    "town_street", "shop", "house", "alley", "market",
+    "kitchen", "park", "school", "classroom", "bedroom",
+]
+
+
+def _diversify_settings(scenes: list[dict]) -> None:
+    counts = {}
+    for scene in scenes:
+        key = str(scene.get("setting") or "town_street")
+        counts[key] = counts.get(key, 0) + 1
+    if len(counts) >= 3 and max(counts.values()) <= max(4, len(scenes) // 3):
+        return
+    dominant = max(counts, key=counts.get)
+    plan = [
+        "town_street", dominant, "alley", "house", "market", dominant,
+        "house", "alley", "town_street", dominant, "market", "house",
+        "alley", "town_street", "house",
+    ]
+    for index, scene in enumerate(scenes):
+        # A bed only belongs in a room, and a scene whose narration names a
+        # place must keep that place - same rules as _vary_settings.
+        if index == 0 or str(scene.get("prop") or "") == "bed":
+            continue
+        if consistency.mentions_setting(scene.get("narration") or ""):
+            continue
+        scene["setting"] = plan[index % len(plan)]
+
+
 def _normalize(data: dict) -> dict:
     scenes = [s for s in (data.get("scenes") or []) if isinstance(s, dict)]
     if len(scenes) < 8:
@@ -508,7 +541,12 @@ def _normalize(data: dict) -> dict:
         except (TypeError, ValueError):
             s["duration"] = 4.8
     data["scenes"] = scenes
+    # Two variety passes came out of the merge. Ours moves only scenes whose
+    # narration does not name a place; upstream's blunt plan is the last resort
+    # when an episode still sits in one or two backdrops.
     scenes = _vary_settings(scenes, str(data.get("title") or ""))
+    if len({str(s.get("setting") or "") for s in scenes}) < 3:
+        _diversify_settings(scenes)
     warnings = []
     fixed = []
     for index, scene in enumerate(scenes, start=1):
