@@ -1,20 +1,18 @@
-# Daily ping 07/12/2026
+# Daily ping 08/12/2026
 
-Total views (all tracked): **5667** (+-87438 vs snapshot truoc)
+Total views (all tracked): **9489** (+3822 vs snapshot truoc)
 
 ## Theo kenh
-- Slot 2 (seigh): 4 video, 1948 views (top: How Hannibal’s Final Betrayal Mocked the Entire Ro - 872)
-- Slot 3 (rescey): 9 video, 3719 views (top: Lý do nhắm 1 mắt trước khi vào tối giúp bạn nhìn r - 1089)
+- Slot 2 (seigh): 5 video, 2456 views (top: How Hannibal’s Final Betrayal Mocked the Entire Ro - 870)
+- Slot 3 (rescey): 9 video, 7033 views (top: Khi Kẻ Ngọng Đi Nịnh Người - 2021)
 
-## Video moi (7)
-- [3] Luật ăn nhanh ở thị trấn Bún (done) https://www.youtube.com/watch?v=KbGUQjVdDww
-- [3] Luật Câm Điện Thoại Ở Thị Trấn Bún (done) https://www.youtube.com/watch?v=QLCR4ON4_vE
-- [3] Đi Muộn Một Giây Thành Ca Sĩ (done) https://www.youtube.com/watch?v=INLN-hRde-o
-- [3] Khi Kẻ Ngọng Đi Nịnh Người (done) https://www.youtube.com/watch?v=IpSgZUrIMx8
-- [3] Nói ngọng làm mũi dài hai mét (done) https://www.youtube.com/watch?v=E7ZPzmgqd8k
-- [2] How Emperor Nero’s Traitorous Trap Destroyed His Mother (done) https://www.youtube.com/watch?v=6eqkfcE-YPw
-- [2] The King Who Lost His Entire Army to Hiccups (done) https://www.youtube.com/watch?v=-2cz98xAQVU
+## Video moi (0)
 
 ## Fail (0)
 
 ## Top tang truong
+- +1360: Khi Kẻ Ngọng Đi Nịnh Người
+- +950: Nói ngọng làm mũi dài hai mét
+- +570: Lý do nhắm 1 mắt trước khi vào tối giúp bạn nhìn rõ nga
+- +429: Tại sao bấm "Chấp nhận Cookie" âm thầm khiến bạn tốn ti
+- +34: How Emperor Nero’s Traitorous Trap Destroyed His Mother
